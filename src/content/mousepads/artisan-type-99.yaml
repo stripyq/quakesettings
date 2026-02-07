@@ -1,0 +1,15 @@
+name: "Artisan Type-99"
+brand: "Artisan"
+surface: "Polyester"
+speed: "Balanced"
+note: "FX version has stitched edges"
+variants:
+  - base: "Mid"
+    thickness: "3mm"
+    sizes: ["L", "XL", "XXL"]
+  - base: "Soft"
+    thickness: "3mm"
+    sizes: ["L", "XL", "XXL"]
+  - base: "XSoft"
+    thickness: "4mm"
+    sizes: ["L", "XL", "XXL"]
