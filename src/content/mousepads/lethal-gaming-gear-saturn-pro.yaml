@@ -2,6 +2,13 @@ name: "Lethal Gaming Gear Saturn Pro"
 brand: "Lethal Gaming Gear"
 surface: "Cloth"
 speed: "Balanced"
-dimensions: "500 x 500 x 4mm"
-thickness: "4mm"
-base: "Rubber"
+variants:
+  - base: "Firm"
+    thickness: "4mm"
+    sizes: ["XL", "XL Square", "XXL"]
+  - base: "Soft"
+    thickness: "4mm"
+    sizes: ["XL", "XL Square", "XXL"]
+  - base: "XSoft"
+    thickness: "4mm"
+    sizes: ["XL", "XL Square", "XXL"]
