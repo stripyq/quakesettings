@@ -5173,6 +5173,11 @@
       "brand": "ASUS"
     },
     {
+      "slug": "asus-rog-strix-oled-xg32uqwms",
+      "name": "ASUS ROG Strix OLED XG32UQWMS",
+      "brand": "ASUS"
+    },
+    {
       "slug": "asus-rog-strix-oled-xg34wcdms",
       "name": "ASUS ROG Strix OLED XG34WCDMS",
       "brand": "ASUS"
@@ -5193,6 +5198,11 @@
       "brand": "ASUS"
     },
     {
+      "slug": "asus-rog-swift-oled-pg259qws-ace",
+      "name": "ASUS ROG Swift OLED PG259QWS Ace",
+      "brand": "ASUS"
+    },
+    {
       "slug": "asus-rog-swift-oled-pg27ucwm",
       "name": "ASUS ROG Swift OLED PG27UCWM",
       "brand": "ASUS"
@@ -5205,6 +5215,11 @@
     {
       "slug": "asus-rog-swift-oled-pg32ucdp",
       "name": "ASUS ROG Swift OLED PG32UCDP",
+      "brand": "ASUS"
+    },
+    {
+      "slug": "asus-rog-swift-oled-pg32ucwm",
+      "name": "ASUS ROG Swift OLED PG32UCWM",
       "brand": "ASUS"
     },
     {
@@ -5338,8 +5353,18 @@
       "brand": "Dell"
     },
     {
+      "slug": "dell-alienware-aw2725d",
+      "name": "Dell Alienware AW2725D",
+      "brand": "Dell"
+    },
+    {
       "slug": "dell-alienware-aw2725df",
       "name": "Dell Alienware AW2725DF",
+      "brand": "Dell"
+    },
+    {
+      "slug": "dell-alienware-aw2726dm",
+      "name": "Dell Alienware AW2726DM",
       "brand": "Dell"
     },
     {
@@ -5358,8 +5383,23 @@
       "brand": "Gigabyte"
     },
     {
+      "slug": "gigabyte-aorus-elite-fo32u24g",
+      "name": "Gigabyte Aorus Elite FO32U24G",
+      "brand": "Gigabyte"
+    },
+    {
       "slug": "gigabyte-m28u",
       "name": "Gigabyte M28U",
+      "brand": "Gigabyte"
+    },
+    {
+      "slug": "gigabyte-mo27q28g",
+      "name": "Gigabyte MO27Q28G",
+      "brand": "Gigabyte"
+    },
+    {
+      "slug": "gigabyte-mo27q28gr",
+      "name": "Gigabyte MO27Q28GR",
       "brand": "Gigabyte"
     },
     {
@@ -5381,6 +5421,11 @@
       "slug": "hp-omen",
       "name": "HP Omen",
       "brand": "HP"
+    },
+    {
+      "slug": "hyperx-omen-27q",
+      "name": "HyperX Omen 27Q",
+      "brand": "HyperX"
     },
     {
       "slug": "iiyama-g-master-gb2470hsu-b1",
