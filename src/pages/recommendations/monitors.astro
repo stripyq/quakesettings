@@ -25,10 +25,20 @@ players.forEach(p => {
 // Map recommendation names to hardware slugs
 const monitorSlugMap: Record<string, string[]> = {
   "Asus ROG Swift PG27AQDP": ["asus-rog-swift-pg27aqdp"],
-  "Asus PG27AQWP-W": ["asus-pg27aqwp-w", "asus-rog-swift-pg27aqwp"],
+  "Asus ROG Swift PG27AQWP-W": ["asus-pg27aqwp-w", "asus-rog-swift-pg27aqwp"],
+  "Asus ROG Swift OLED PG259QWS Ace": ["asus-rog-swift-oled-pg259qws-ace"],
+  "LG 27GX790B": ["lg-ultragear-27gx790b"],
+  "MSI MAG 272QP X50 / MPG 271QR X50": ["msi-mag-272qp-qd-oled-x50"],
+  "G-Sync Pulsar 360Hz (Asus XG27AQNGV / MSI MPG 272QRF X36)": ["asus-rog-strix-pulsar-xg27aqngv", "msi-mpg-272qrf-x36"],
+  "Asus ROG Strix XG32UQWMS": ["asus-rog-strix-oled-xg32uqwms"],
+  "Gigabyte Aorus Elite FO32U24G": ["gigabyte-aorus-elite-fo32u24g"],
+  "Asus ROG Swift PG32UCWM": ["asus-rog-swift-oled-pg32ucwm"],
+  "Gigabyte MO27Q28GR / MO27Q28G": ["gigabyte-mo27q28gr", "gigabyte-mo27q28g"],
+  "Dell Alienware AW2725D": ["dell-alienware-aw2725d"],
+  "Dell Alienware AW2726DM": ["dell-alienware-aw2726dm"],
+  "HyperX Omen 27Q": ["hyperx-omen-27q"],
   "BenQ Zowie XL2586X+": ["benq-zowie-xl2586x"],
   "Alienware AW2725DF": ["alienware-aw2725df", "dell-alienware-aw2725df"],
-  "AOC Q27G3XMN": ["aoc-q27g3xmn"],
   "MSI MAG 271QPX": ["msi-mag-271qpx"],
   "LG 27GS95QE": ["lg-27gs95qe", "lg-ultragear-27gs95qe"],
   "ViewSonic XG2431": ["viewsonic-xg2431"],
@@ -70,6 +80,7 @@ function shortRes(r?: string): string | null {
     '3840x2160': '4K',
     '2560x1440': '1440p',
     '1920x1080': '1080p',
+    '1280x720': '720p',
     '3440x1440': '1440p UW',
     '5120x1440': '1440p SUW',
   };
@@ -95,9 +106,10 @@ function fmtHz(data: any): string {
   return data.refreshRate2 ? `${data.refreshRate}/${data.refreshRate2}` : data.refreshRate;
 }
 
+// Dual-mode monitors sort by their fastest mode.
 function hzSortVal(data: any): number {
   if (!data || !data.refreshRate || data.refreshRate === 'Unknown') return 0;
-  return parseInt(data.refreshRate) || 0;
+  return Math.max(parseInt(data.refreshRate) || 0, parseInt(data.refreshRate2 || '') || 0);
 }
 
 function sizeSortVal(data: any): number {
@@ -106,23 +118,33 @@ function sizeSortVal(data: any): number {
 }
 
 const monitorData = [
-  { name: "Asus ROG Swift PG27AQDP", price: "$$$$", mu: true, ot: false, tft: false, rt: true, tl: false },
-  { name: "Asus PG27AQWP-W", price: "$$$$", mu: false, ot: true, tft: false, rt: false, tl: false },
+  { name: "Asus ROG Swift OLED PG259QWS Ace", price: "$$$$", mu: false, ot: true, tft: false, rt: false, tl: false },
+  { name: "Asus ROG Swift PG27AQWP-W", price: "$$$$", mu: true, ot: true, tft: true, rt: true, tl: false },
+  { name: "LG 27GX790B", price: "$$$$", mu: false, ot: false, tft: false, rt: true, tl: false },
   { name: "BenQ Zowie XL2586X+", price: "$$$", mu: true, ot: false, tft: false, rt: true, tl: false },
-  { name: "Alienware AW2725DF", price: "$$$", mu: false, ot: true, tft: false, rt: false, tl: false },
-  { name: "AOC Q27G3XMN", price: "$$", mu: false, ot: true, tft: false, rt: false, tl: true },
+  { name: "MSI MAG 272QP X50 / MPG 271QR X50", price: "$$$", mu: true, ot: false, tft: true, rt: false, tl: false },
+  { name: "Asus ROG Swift PG27AQDP", price: "$$$$", mu: true, ot: false, tft: false, rt: true, tl: false },
+  { name: "Asus ROG Strix XG32UQWMS", price: "$$$", mu: true, ot: false, tft: true, rt: false, tl: true },
+  { name: "Gigabyte Aorus Elite FO32U24G", price: "$$$", mu: true, ot: false, tft: false, rt: false, tl: false },
+  { name: "Asus ROG Swift PG32UCWM", price: "$$$$", mu: false, ot: true, tft: true, rt: false, tl: false },
+  { name: "G-Sync Pulsar 360Hz (Asus XG27AQNGV / MSI MPG 272QRF X36)", price: "$$", mu: true, ot: false, tft: false, rt: false, tl: false },
+  { name: "Alienware AW2725DF", price: "$$$", mu: false, ot: true, tft: false, rt: true, tl: false },
   { name: "MSI MAG 271QPX", price: "$$", mu: false, ot: false, tft: false, rt: false, tl: true },
+  { name: "Gigabyte MO27Q28GR / MO27Q28G", price: "$$", mu: true, ot: false, tft: true, rt: false, tl: false },
+  { name: "Dell Alienware AW2725D", price: "$$", mu: true, ot: false, tft: false, rt: false, tl: false },
+  { name: "Dell Alienware AW2726DM", price: "$", mu: true, ot: false, tft: false, rt: true, tl: false },
+  { name: "HyperX Omen 27Q", price: "$$", mu: false, ot: false, tft: false, rt: true, tl: false },
   { name: "LG 27GS95QE", price: "$$$$", mu: false, ot: false, tft: false, rt: false, tl: true },
   { name: "ViewSonic XG2431", price: "$", mu: false, ot: false, tft: false, rt: false, tl: true },
 ];
 
-// Sort by reviewer count, then by player count
-const sortedMonitors = monitorData.sort((a, b) => {
-  const aReviewers = (a.mu ? 1 : 0) + (a.ot ? 1 : 0) + (a.tft ? 1 : 0) + (a.rt ? 1 : 0) + (a.tl ? 1 : 0);
-  const bReviewers = (b.mu ? 1 : 0) + (b.ot ? 1 : 0) + (b.tft ? 1 : 0) + (b.rt ? 1 : 0) + (b.tl ? 1 : 0);
-  if (bReviewers !== aReviewers) return bReviewers - aReviewers;
-  return getPlayerCount(b.name) - getPlayerCount(a.name);
-});
+// Quake is a refresh-rate game: default order is fastest mode first, then reviewer count, then player count.
+const reviewerCount = (m: { mu: boolean; ot: boolean; tft: boolean; rt: boolean; tl: boolean }) =>
+  (m.mu ? 1 : 0) + (m.ot ? 1 : 0) + (m.tft ? 1 : 0) + (m.rt ? 1 : 0) + (m.tl ? 1 : 0);
+const sortedMonitors = monitorData.sort((a, b) =>
+  hzSortVal(getMonitorData(b.name)) - hzSortVal(getMonitorData(a.name)) ||
+  reviewerCount(b) - reviewerCount(a) ||
+  getPlayerCount(b.name) - getPlayerCount(a.name));
 
 const schema = {
   "@context": "https://schema.org",
@@ -133,10 +155,10 @@ const schema = {
 };
 ---
 
-<BaseLayout title="Monitor Recommendations" description="Best gaming monitors for Quake Live. High refresh rate 240Hz-500Hz displays used by competitive players." schema={schema} ogImage="/images/og/recommendations.jpg">
+<BaseLayout title="Monitor Recommendations" description="Best gaming monitors for Quake Live. High refresh rate displays from 240Hz to 720Hz used by competitive players." schema={schema} ogImage="/images/og/recommendations.jpg">
   <div class="page-header">
     <h1>Monitor Recommendations</h1>
-    <p>Recommended monitors from top reviewers (2025)</p>
+    <p>Recommended monitors from top reviewers (2025-2026), fastest first</p>
   </div>
 
   <div class="reviewer-legend">
