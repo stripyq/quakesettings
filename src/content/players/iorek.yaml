@@ -10,18 +10,18 @@ team2024: CTF4
 team2026: Le Cubanitos
 team2026Shortname: CUBA
 category: duel
-hoqCtfRating: 26.7698917388916
-hoqCtfGames: 2342
-ctfRatingUpdated: "2026-11-10"
+hoqCtfRating: 27.60387420654297
+hoqCtfGames: 2388
+ctfRatingUpdated: "2026-11-28"
 qllrCtfRating: 27.14
 qllrCtfGames: 144
 
 
 dataSource: player
 lastUpdated: 2026-02
-ctfRating: 26.77
+ctfRating: 27.6
 duelRating: 987
-ctfGames: 2342
+ctfGames: 2388
 duelGames: 30
 dpi: 800
 sensitivity: 1.8

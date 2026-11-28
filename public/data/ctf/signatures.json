@@ -3,14 +3,14 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 2.54,
-      "value": 51.86
+      "z": 2.51,
+      "value": 51.74
     },
     "secondary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 1.87,
-      "value": 62.68
+      "z": 1.86,
+      "value": 62.6
     }
   },
   "76561198279892880": {
@@ -18,13 +18,13 @@
       "key": "impressives_per_game",
       "label": "Turret",
       "z": 1.75,
-      "value": 19.02
+      "value": 19
     },
     "secondary": {
       "key": "dmg_per_game",
       "label": "DPS Machine",
-      "z": 1.21,
-      "value": 10377.74
+      "z": 1.22,
+      "value": 10377.22
     }
   },
   "76561197961473367": {
@@ -37,7 +37,7 @@
     "secondary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 2.05,
+      "z": 2.06,
       "value": 63.96
     }
   },
@@ -45,14 +45,14 @@
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 2.59,
-      "value": 15.83
+      "z": 2.62,
+      "value": 15.9
     },
     "secondary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 2.22,
-      "value": 1.64
+      "z": 2.27,
+      "value": 1.65
     }
   },
   "76561198105088252": {
@@ -73,14 +73,14 @@
     "primary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 1.47,
+      "z": 1.49,
       "value": 0.76
     },
     "secondary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
       "z": 1.3,
-      "value": 45.43
+      "value": 45.45
     }
   },
   "76561198013356693": {
@@ -88,7 +88,7 @@
       "key": "defends_per_game",
       "label": "Defensive Anchor",
       "z": 2.05,
-      "value": 14.44
+      "value": 14.43
     },
     "secondary": {
       "key": "kd",
@@ -101,14 +101,14 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.06,
-      "value": 44.2
+      "z": 1.05,
+      "value": 44.15
     },
     "secondary": {
       "key": "impressives_per_game",
       "label": "Turret",
       "z": 0.92,
-      "value": 14.69
+      "value": 14.64
     }
   },
   "76561198002515349": {
@@ -129,8 +129,8 @@
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 1.19,
-      "value": 12.19
+      "z": 1.18,
+      "value": 12.18
     },
     "secondary": {
       "key": "acc_lg",
@@ -157,14 +157,14 @@
     "primary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 1.05,
-      "value": 57.12
+      "z": 1.09,
+      "value": 57.39
     },
     "secondary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 0.8,
-      "value": 37.05
+      "z": 0.83,
+      "value": 37.19
     }
   },
   "76561198122684842": {
@@ -177,52 +177,52 @@
   },
   "76561198062139103": {
     "primary": {
-      "key": "dmg_per_game",
-      "label": "DPS Machine",
-      "z": 1.98,
-      "value": 11552.95
-    },
-    "secondary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.98,
+      "z": 1.99,
       "value": 6.35
+    },
+    "secondary": {
+      "key": "dmg_per_game",
+      "label": "DPS Machine",
+      "z": 1.99,
+      "value": 11552.95
     }
   },
   "76561198007335390": {
     "primary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 2.27,
-      "value": 21.71
+      "z": 2.26,
+      "value": 21.68
     },
     "secondary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.6,
-      "value": 5.84
+      "z": 1.59,
+      "value": 5.82
     }
   },
   "76561198042268423": {
     "primary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 2.12,
+      "z": 2.15,
       "value": 0.9
     },
     "secondary": {
       "key": "dmg_per_game",
       "label": "DPS Machine",
-      "z": 1.05,
-      "value": 10134.5
+      "z": 1.06,
+      "value": 10132.8
     }
   },
   "76561198146434639": {
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 1.19,
-      "value": 12.19
+      "z": 1.18,
+      "value": 12.18
     }
   },
   "76561198255736445": {
@@ -237,14 +237,14 @@
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 1.29,
-      "value": 12.46
+      "z": 1.41,
+      "value": 12.78
     },
     "secondary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.04,
-      "value": 44.07
+      "z": 1.03,
+      "value": 44.05
     }
   },
   "76561198033439430": {
@@ -252,7 +252,7 @@
       "key": "impressives_per_game",
       "label": "Turret",
       "z": 2.94,
-      "value": 25.22
+      "value": 25.23
     },
     "secondary": {
       "key": "excellents_per_game",
@@ -265,22 +265,22 @@
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 1.22,
-      "value": 12.27
+      "z": 1.28,
+      "value": 12.43
     },
     "secondary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 1.15,
-      "value": 38.83
+      "z": 1.13,
+      "value": 38.72
     }
   },
   "76561198257433093": {
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 2.78,
-      "value": 16.34
+      "z": 2.79,
+      "value": 16.36
     }
   },
   "76561198006274665": {
@@ -288,20 +288,20 @@
       "key": "acc_lg",
       "label": "Shafter",
       "z": 1.33,
-      "value": 39.7
+      "value": 39.71
     },
     "secondary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.26,
-      "value": 5.38
+      "z": 1.29,
+      "value": 5.4
     }
   },
   "76561198001355736": {
     "primary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 2.78,
+      "z": 2.8,
       "value": 1.04
     }
   },
@@ -323,13 +323,13 @@
     "primary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 1.26,
-      "value": 58.57
+      "z": 1.27,
+      "value": 58.59
     },
     "secondary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 1.03,
+      "z": 1.04,
       "value": 0.67
     }
   },
@@ -337,7 +337,7 @@
     "primary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 1.7,
+      "z": 1.71,
       "value": 0.81
     }
   },
@@ -353,7 +353,7 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 2.82,
+      "z": 2.83,
       "value": 1.82
     },
     "secondary": {
@@ -367,7 +367,7 @@
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 2.6,
+      "z": 2.61,
       "value": 15.87
     },
     "secondary": {
@@ -381,14 +381,14 @@
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 1.66,
-      "value": 13.42
+      "z": 1.67,
+      "value": 13.45
     },
     "secondary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 0.85,
-      "value": 1.22
+      "z": 0.87,
+      "value": 1.23
     }
   },
   "76561198032236208": {
@@ -401,7 +401,7 @@
     "secondary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 2.09,
+      "z": 2.1,
       "value": 43.55
     }
   },
@@ -410,7 +410,7 @@
       "key": "defends_per_game",
       "label": "Defensive Anchor",
       "z": 1.7,
-      "value": 13.53
+      "value": 13.52
     },
     "secondary": {
       "key": "kd",
@@ -423,28 +423,28 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 5.26,
-      "value": 2.57
+      "z": 5.24,
+      "value": 2.56
     },
     "secondary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 2.83,
-      "value": 16.45
+      "z": 2.8,
+      "value": 16.37
     }
   },
   "76561198117978344": {
     "primary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 3.32,
-      "value": 27.24
+      "z": 3.34,
+      "value": 27.29
     },
     "secondary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
       "z": 2.39,
-      "value": 66.23
+      "value": 66.24
     }
   },
   "76561199559373528": {
@@ -458,7 +458,7 @@
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
       "z": 1.59,
-      "value": 5.82
+      "value": 5.81
     }
   },
   "76561198077156894": {
@@ -472,7 +472,7 @@
       "key": "acc_rl",
       "label": "Rocket Jockey",
       "z": 1.12,
-      "value": 44.51
+      "value": 44.53
     }
   },
   "76561198039145005": {
@@ -485,7 +485,7 @@
     "secondary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 2,
+      "z": 2.01,
       "value": 1.57
     }
   },
@@ -499,8 +499,8 @@
     "secondary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 1.9,
-      "value": 19.79
+      "z": 1.89,
+      "value": 19.7
     }
   },
   "76561198275956025": {
@@ -516,14 +516,14 @@
       "key": "dmg_per_game",
       "label": "DPS Machine",
       "z": 1.16,
-      "value": 10296.73
+      "value": 10296.03
     }
   },
   "76561198140092774": {
     "primary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 2.11,
+      "z": 2.12,
       "value": 0.89
     }
   },
@@ -532,26 +532,26 @@
       "key": "defends_per_game",
       "label": "Defensive Anchor",
       "z": 1.68,
-      "value": 13.48
+      "value": 13.47
     },
     "secondary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.07,
-      "value": 5.12
+      "z": 1.09,
+      "value": 5.13
     }
   },
   "76561198149540641": {
     "primary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.73,
-      "value": 6.02
+      "z": 1.75,
+      "value": 6.03
     },
     "secondary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 1.44,
+      "z": 1.45,
       "value": 1.4
     }
   },
@@ -565,7 +565,7 @@
     "secondary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.48,
+      "z": 1.49,
       "value": 5.68
     }
   },
@@ -587,14 +587,14 @@
     "primary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 1.75,
+      "z": 1.77,
       "value": 0.82
     },
     "secondary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 0.84,
-      "value": 4.8
+      "z": 0.83,
+      "value": 4.79
     }
   },
   "76561198107461408": {
@@ -615,13 +615,13 @@
     "primary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 1.64,
+      "z": 1.65,
       "value": 41.29
     },
     "secondary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 1.55,
+      "z": 1.56,
       "value": 60.56
     }
   },
@@ -637,14 +637,14 @@
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 1.85,
-      "value": 13.92
+      "z": 1.84,
+      "value": 13.89
     },
     "secondary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 1.33,
-      "value": 1.37
+      "z": 1.32,
+      "value": 1.36
     }
   },
   "76561198098777141": {
@@ -665,7 +665,7 @@
     "secondary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 1.76,
+      "z": 1.77,
       "value": 61.99
     }
   },
@@ -673,13 +673,13 @@
     "primary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.95,
+      "z": 1.96,
       "value": 6.31
     },
     "secondary": {
       "key": "dmg_per_game",
       "label": "DPS Machine",
-      "z": 1.86,
+      "z": 1.87,
       "value": 11372.02
     }
   },
@@ -687,7 +687,7 @@
     "primary": {
       "key": "dmg_per_game",
       "label": "DPS Machine",
-      "z": 1.16,
+      "z": 1.17,
       "value": 10302.12
     },
     "secondary": {
@@ -701,7 +701,7 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 2.6,
+      "z": 2.61,
       "value": 1.75
     },
     "secondary": {
@@ -729,7 +729,7 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 1.43,
+      "z": 1.44,
       "value": 1.4
     },
     "secondary": {
@@ -749,7 +749,7 @@
     "secondary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.63,
+      "z": 1.64,
       "value": 5.88
     }
   },
@@ -757,7 +757,7 @@
     "primary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 1.5,
+      "z": 1.51,
       "value": 40.59
     },
     "secondary": {
@@ -771,7 +771,7 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 3.61,
+      "z": 3.62,
       "value": 2.06
     },
     "secondary": {
@@ -791,7 +791,7 @@
     "secondary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 1.68,
+      "z": 1.69,
       "value": 18.65
     }
   },
@@ -799,7 +799,7 @@
     "primary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 1,
+      "z": 1.01,
       "value": 38.07
     },
     "secondary": {
@@ -819,7 +819,7 @@
     "secondary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 1.53,
+      "z": 1.54,
       "value": 0.77
     }
   },
@@ -827,7 +827,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.33,
+      "z": 1.32,
       "value": 45.6
     },
     "secondary": {
@@ -847,7 +847,7 @@
     "secondary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 1.94,
+      "z": 1.95,
       "value": 1.55
     }
   },
@@ -855,21 +855,21 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 1.98,
-      "value": 1.57
+      "z": 1.93,
+      "value": 1.55
     },
     "secondary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 1.81,
-      "value": 13.81
+      "z": 1.79,
+      "value": 13.76
     }
   },
   "76561198081117111": {
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.03,
+      "z": 1.02,
       "value": 44.04
     }
   },
@@ -891,21 +891,21 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 2.14,
-      "value": 49.82
+      "z": 2.09,
+      "value": 49.57
     },
     "secondary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 1.52,
-      "value": 0.77
+      "z": 1.45,
+      "value": 0.75
     }
   },
   "76561199025422032": {
     "primary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 1.45,
+      "z": 1.46,
       "value": 40.34
     }
   },
@@ -921,14 +921,14 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 1.84,
+      "z": 1.83,
       "value": 1.52
     },
     "secondary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 1.36,
-      "value": 12.65
+      "z": 1.35,
+      "value": 12.6
     }
   },
   "76561198122207599": {
@@ -957,8 +957,8 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.16,
-      "value": 44.69
+      "z": 1.06,
+      "value": 44.2
     }
   },
   "76561198122384360": {
@@ -973,7 +973,7 @@
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 2.71,
+      "z": 2.72,
       "value": 16.16
     },
     "secondary": {
@@ -987,7 +987,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.73,
+      "z": 1.72,
       "value": 47.66
     }
   },
@@ -995,13 +995,13 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 1.21,
+      "z": 1.22,
       "value": 1.33
     },
     "secondary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 0.83,
+      "z": 0.84,
       "value": 37.22
     }
   },
@@ -1023,7 +1023,7 @@
     "primary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.9,
+      "z": 1.91,
       "value": 6.24
     },
     "secondary": {
@@ -1045,13 +1045,13 @@
     "primary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 2.52,
+      "z": 2.53,
       "value": 23.06
     },
     "secondary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 2.18,
+      "z": 2.19,
       "value": 64.84
     }
   },
@@ -1073,7 +1073,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.65,
+      "z": 1.64,
       "value": 47.24
     }
   },
@@ -1087,7 +1087,7 @@
     "secondary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.12,
+      "z": 1.11,
       "value": 44.51
     }
   },
@@ -1101,7 +1101,7 @@
     "secondary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 1.08,
+      "z": 1.09,
       "value": 1.29
     }
   },
@@ -1131,7 +1131,7 @@
     "primary": {
       "key": "dmg_per_game",
       "label": "DPS Machine",
-      "z": 2.44,
+      "z": 2.45,
       "value": 12257.66
     },
     "secondary": {
@@ -1173,7 +1173,7 @@
     "secondary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 1.97,
+      "z": 1.98,
       "value": 20.19
     }
   },
@@ -1209,7 +1209,7 @@
     "primary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 1.39,
+      "z": 1.4,
       "value": 40.03
     }
   },
@@ -1239,7 +1239,7 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 1.58,
+      "z": 1.59,
       "value": 1.44
     },
     "secondary": {
@@ -1259,7 +1259,7 @@
     "secondary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 0.95,
+      "z": 0.96,
       "value": 1.25
     }
   },
@@ -1267,7 +1267,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 2.04,
+      "z": 2.03,
       "value": 49.28
     }
   },
@@ -1289,7 +1289,7 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 2.79,
+      "z": 2.8,
       "value": 1.81
     },
     "secondary": {
@@ -1303,13 +1303,13 @@
     "primary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 1.35,
+      "z": 1.36,
       "value": 0.73
     },
     "secondary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 0.81,
+      "z": 0.8,
       "value": 42.88
     }
   },
@@ -1317,7 +1317,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.46,
+      "z": 1.45,
       "value": 46.26
     },
     "secondary": {
@@ -1337,7 +1337,7 @@
     "secondary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 1.43,
+      "z": 1.44,
       "value": 59.75
     }
   },
@@ -1345,7 +1345,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 2.02,
+      "z": 2.01,
       "value": 49.18
     },
     "secondary": {
@@ -1367,7 +1367,7 @@
     "primary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 2.4,
+      "z": 2.41,
       "value": 6.92
     },
     "secondary": {
@@ -1395,13 +1395,13 @@
     "primary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 2.59,
+      "z": 2.6,
       "value": 46.07
     },
     "secondary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 2,
+      "z": 2.01,
       "value": 20.33
     }
   },
@@ -1417,7 +1417,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 2.96,
+      "z": 2.95,
       "value": 54.07
     }
   },
@@ -1431,7 +1431,7 @@
     "secondary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.65,
+      "z": 1.66,
       "value": 5.91
     }
   },
@@ -1439,13 +1439,13 @@
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 3.21,
+      "z": 3.22,
       "value": 17.46
     },
     "secondary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 3.17,
+      "z": 3.18,
       "value": 1.93
     }
   },
@@ -1475,7 +1475,7 @@
     "primary": {
       "key": "dmg_per_game",
       "label": "DPS Machine",
-      "z": 2.16,
+      "z": 2.17,
       "value": 11826.46
     },
     "secondary": {
@@ -1489,7 +1489,7 @@
     "primary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 1.39,
+      "z": 1.4,
       "value": 17.15
     },
     "secondary": {
@@ -1525,7 +1525,7 @@
     "primary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 1.09,
+      "z": 1.1,
       "value": 15.57
     }
   },
@@ -1577,13 +1577,13 @@
     "primary": {
       "key": "defends_per_game",
       "label": "Defensive Anchor",
-      "z": 2.98,
+      "z": 2.99,
       "value": 16.85
     },
     "secondary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 2.65,
+      "z": 2.66,
       "value": 1.77
     }
   },
@@ -1591,7 +1591,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 2.08,
+      "z": 2.07,
       "value": 49.5
     },
     "secondary": {
@@ -1605,7 +1605,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.14,
+      "z": 1.13,
       "value": 44.59
     }
   },
@@ -1613,7 +1613,7 @@
     "primary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 2.23,
+      "z": 2.24,
       "value": 0.92
     }
   },
@@ -1637,7 +1637,7 @@
     "primary": {
       "key": "caps_per_game",
       "label": "Flag Runner",
-      "z": 1.32,
+      "z": 1.33,
       "value": 0.73
     },
     "secondary": {
@@ -1661,12 +1661,12 @@
       "value": 39.26
     }
   },
-  "76561198174507790": {
+  "76561197966348358": {
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.02,
-      "value": 43.98
+      "z": 1.48,
+      "value": 46.4
     }
   }
 }

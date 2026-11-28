@@ -8,8 +8,8 @@ team2026Shortname: SHREK
 country: "NO"
 team: SHREKTALIKA
 category: ctf
-hoqCtfRating: 44.29533004760742
-hoqCtfGames: 2882
+hoqCtfRating: 44.1801643371582
+hoqCtfGames: 2887
 hoqTdmRating: 35.36933517456055
 hoqTdmGames: 197
 lastUpdated: 2025-01
@@ -17,8 +17,8 @@ duelRating: 1345
 duelRatingUpdated: "2026-01-31"
 tdmRating: 35.37
 tdmRatingUpdated: "2026-04-29"
-ctfRating: 44.3
-ctfRatingUpdated: "2026-11-10"
+ctfRating: 44.18
+ctfRatingUpdated: "2026-11-28"
 qllrCtfRating: 35.15
 qllrCtfGames: 82
 dataSource: player
@@ -50,7 +50,7 @@ enemyModel: Keel
 crosshairColor: Green, White
 gpuBrand: NVIDIA
 cpuBrand: Intel
-ctfGames: 2882
+ctfGames: 2887
 tdmGames: 197
 qlrace:
   mode: 3

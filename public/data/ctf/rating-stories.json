@@ -14,7 +14,7 @@
     {
       "sid": "76561198151319268",
       "nick": "CUBA artemis4",
-      "games": 1852,
+      "games": 1864,
       "swingGames": 1713,
       "peakFirst": false,
       "stddev": 0.14,
@@ -36,7 +36,7 @@
     {
       "sid": "76561197960736529",
       "nick": "CUBA iOio_",
-      "games": 2342,
+      "games": 2388,
       "swingGames": 1596,
       "peakFirst": false,
       "stddev": 0.14,
@@ -56,9 +56,20 @@
       "trough": 13.94
     },
     {
+      "sid": "76561198132293228",
+      "nick": "SodaJoe",
+      "games": 738,
+      "swingGames": 395,
+      "peakFirst": true,
+      "stddev": 0.29,
+      "range": 20.45,
+      "peak": 22.67,
+      "trough": 2.22
+    },
+    {
       "sid": "76561198007335390",
       "nick": "lihensior",
-      "games": 1689,
+      "games": 1703,
       "swingGames": 1144,
       "peakFirst": false,
       "stddev": 0.14,
@@ -91,24 +102,13 @@
     {
       "sid": "76561198346024921",
       "nick": "APH3X",
-      "games": 6622,
+      "games": 6688,
       "swingGames": 3736,
       "peakFirst": false,
       "stddev": 0.11,
       "range": 18.35,
       "peak": 39.1,
       "trough": 20.75
-    },
-    {
-      "sid": "76561198004545167",
-      "nick": "Morda",
-      "games": 1066,
-      "swingGames": 454,
-      "peakFirst": false,
-      "stddev": 0.19,
-      "range": 16.16,
-      "peak": 12.86,
-      "trough": -3.3
     }
   ]
 }

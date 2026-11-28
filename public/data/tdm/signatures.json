@@ -45,7 +45,7 @@
     "secondary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.9,
+      "z": 1.89,
       "value": 4.71
     }
   },
@@ -104,13 +104,13 @@
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
       "z": 1.12,
-      "value": 3.89
+      "value": 3.88
     },
     "secondary": {
       "key": "dmg_per_game",
       "label": "DPS Machine",
-      "z": 0.97,
-      "value": 8145.99
+      "z": 0.96,
+      "value": 8143.32
     }
   },
   "76561198075079469": {
@@ -131,7 +131,7 @@
     "secondary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.8,
+      "z": 1.81,
       "value": 4.61
     }
   },
@@ -181,7 +181,7 @@
     "primary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.61,
+      "z": 1.62,
       "value": 4.41
     },
     "secondary": {
@@ -223,14 +223,14 @@
     "primary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 1.7,
-      "value": 40
+      "z": 1.68,
+      "value": 39.89
     },
     "secondary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 1.25,
-      "value": 57.35
+      "z": 1.3,
+      "value": 57.61
     }
   },
   "76561198106787712": {
@@ -238,13 +238,13 @@
       "key": "impressives_per_game",
       "label": "Turret",
       "z": 2.21,
-      "value": 9.15
+      "value": 9.16
     },
     "secondary": {
       "key": "dmg_per_game",
       "label": "DPS Machine",
       "z": 1.87,
-      "value": 9260.25
+      "value": 9260.08
     }
   },
   "76561198000485856": {
@@ -307,7 +307,7 @@
     "secondary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 1.15,
+      "z": 1.16,
       "value": 37.83
     }
   },
@@ -321,7 +321,7 @@
     "secondary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 1.14,
+      "z": 1.13,
       "value": 6.73
     }
   },
@@ -371,7 +371,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.82,
+      "z": 1.81,
       "value": 52.62
     },
     "secondary": {
@@ -400,13 +400,13 @@
       "key": "acc_lg",
       "label": "Shafter",
       "z": 1.56,
-      "value": 39.42
+      "value": 39.41
     },
     "secondary": {
       "key": "dmg_per_game",
       "label": "DPS Machine",
-      "z": 1.32,
-      "value": 8588.2
+      "z": 1.33,
+      "value": 8589.07
     }
   },
   "76561198144940773": {
@@ -441,14 +441,14 @@
     "primary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 1.33,
-      "value": 7.17
+      "z": 1.31,
+      "value": 7.12
     },
     "secondary": {
-      "key": "excellents_per_game",
-      "label": "Multi-Frag Specialist",
-      "z": 0.98,
-      "value": 3.73
+      "key": "dmg_per_game",
+      "label": "DPS Machine",
+      "z": 0.95,
+      "value": 8122.81
     }
   },
   "76561198005628397": {
@@ -505,7 +505,7 @@
     "primary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 1.8,
+      "z": 1.81,
       "value": 60.5
     },
     "secondary": {
@@ -837,7 +837,7 @@
     "primary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 1.8,
+      "z": 1.81,
       "value": 40.4
     },
     "secondary": {
@@ -881,8 +881,8 @@
     "primary": {
       "key": "impressives_per_game",
       "label": "Turret",
-      "z": 1.11,
-      "value": 6.68
+      "z": 1.1,
+      "value": 6.65
     }
   },
   "76561198166188119": {
@@ -931,7 +931,7 @@
     "primary": {
       "key": "excellents_per_game",
       "label": "Multi-Frag Specialist",
-      "z": 1.47,
+      "z": 1.48,
       "value": 4.26
     },
     "secondary": {
@@ -1131,7 +1131,7 @@
     "secondary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 2.55,
+      "z": 2.56,
       "value": 64.78
     }
   },
@@ -1303,7 +1303,7 @@
     "primary": {
       "key": "kd",
       "label": "Fragger",
-      "z": 1.54,
+      "z": 1.53,
       "value": 1.31
     },
     "secondary": {
@@ -1345,7 +1345,7 @@
     "primary": {
       "key": "acc_rl",
       "label": "Rocket Jockey",
-      "z": 1.45,
+      "z": 1.44,
       "value": 50.79
     }
   },
@@ -1425,13 +1425,13 @@
     "primary": {
       "key": "acc_lg",
       "label": "Shafter",
-      "z": 3.16,
+      "z": 3.17,
       "value": 45.81
     },
     "secondary": {
       "key": "acc_rg",
       "label": "Rail Sniper",
-      "z": 1.99,
+      "z": 2,
       "value": 61.58
     }
   },

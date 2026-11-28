@@ -1,12 +1,12 @@
 [
   {
     "map": "japanesecastles",
-    "games": 7531,
+    "games": 7584,
     "pct_of_total": 26.6,
-    "avg_duration_sec": 1238,
+    "avg_duration_sec": 1239,
     "avg_total_score": 5,
-    "blue_win_rate_pct": 50.2,
-    "red_win_rate_pct": 49.8,
+    "blue_win_rate_pct": 50.1,
+    "red_win_rate_pct": 49.9,
     "top_performer_metric": "win_rate",
     "top_performer_min_games": 37,
     "top_performers": [
@@ -29,15 +29,6 @@
         "avg_frags": 43.4
       },
       {
-        "sid": "76561198037564581",
-        "nick": "eki22",
-        "games": 123,
-        "wins": 74,
-        "win_rate_pct": 60.2,
-        "avg_score": 432.1,
-        "avg_frags": 42.4
-      },
-      {
         "sid": "76561197995384039",
         "nick": "shiieeet",
         "games": 40,
@@ -54,16 +45,25 @@
         "win_rate_pct": 59.3,
         "avg_score": 550.4,
         "avg_frags": 55.2
+      },
+      {
+        "sid": "76561198008234329",
+        "nick": "MAKIE",
+        "games": 753,
+        "wins": 444,
+        "win_rate_pct": 59,
+        "avg_score": 467.3,
+        "avg_frags": 58.2
       }
     ]
   },
   {
     "map": "q3wcp9",
-    "games": 7043,
+    "games": 7090,
     "pct_of_total": 24.8,
-    "avg_duration_sec": 1245,
+    "avg_duration_sec": 1244,
     "avg_total_score": 5,
-    "blue_win_rate_pct": 49.3,
+    "blue_win_rate_pct": 49.4,
     "red_win_rate_pct": 50.6,
     "top_performer_metric": "win_rate",
     "top_performer_min_games": 35,
@@ -80,11 +80,11 @@
       {
         "sid": "76561198239142044",
         "nick": "SPART1E",
-        "games": 410,
-        "wins": 257,
+        "games": 415,
+        "wins": 260,
         "win_rate_pct": 62.7,
-        "avg_score": 527.8,
-        "avg_frags": 67.3
+        "avg_score": 526.9,
+        "avg_frags": 67.2
       },
       {
         "sid": "76561197977412349",
@@ -117,7 +117,7 @@
   },
   {
     "map": "ironworks",
-    "games": 5580,
+    "games": 5633,
     "pct_of_total": 19.7,
     "avg_duration_sec": 1218,
     "avg_total_score": 5,
@@ -175,8 +175,8 @@
   },
   {
     "map": "infinity",
-    "games": 3783,
-    "pct_of_total": 13.3,
+    "games": 3820,
+    "pct_of_total": 13.4,
     "avg_duration_sec": 1230,
     "avg_total_score": 5,
     "blue_win_rate_pct": 51.9,
@@ -233,12 +233,12 @@
   },
   {
     "map": "troubledwaters",
-    "games": 2121,
+    "games": 2134,
     "pct_of_total": 7.5,
     "avg_duration_sec": 1235,
     "avg_total_score": 4,
-    "blue_win_rate_pct": 50.7,
-    "red_win_rate_pct": 49.3,
+    "blue_win_rate_pct": 50.6,
+    "red_win_rate_pct": 49.4,
     "top_performer_metric": "win_rate",
     "top_performer_min_games": 30,
     "top_performers": [
@@ -250,6 +250,15 @@
         "win_rate_pct": 65.7,
         "avg_score": 361.4,
         "avg_frags": 50
+      },
+      {
+        "sid": "76561198037564581",
+        "nick": "eki22",
+        "games": 51,
+        "wins": 33,
+        "win_rate_pct": 64.7,
+        "avg_score": 264.5,
+        "avg_frags": 52.5
       },
       {
         "sid": "76561197971148249",
@@ -272,31 +281,22 @@
       {
         "sid": "76561198004545167",
         "nick": "Morda",
-        "games": 119,
-        "wins": 75,
-        "win_rate_pct": 63,
-        "avg_score": 313.5,
-        "avg_frags": 45
-      },
-      {
-        "sid": "76561198000088567",
-        "nick": "nvc",
-        "games": 91,
-        "wins": 57,
-        "win_rate_pct": 62.6,
-        "avg_score": 337.7,
-        "avg_frags": 66.3
+        "games": 126,
+        "wins": 79,
+        "win_rate_pct": 62.7,
+        "avg_score": 314.2,
+        "avg_frags": 45.7
       }
     ]
   },
   {
     "map": "courtyard",
-    "games": 994,
+    "games": 995,
     "pct_of_total": 3.5,
     "avg_duration_sec": 1250,
     "avg_total_score": 4,
-    "blue_win_rate_pct": 53,
-    "red_win_rate_pct": 47,
+    "blue_win_rate_pct": 53.1,
+    "red_win_rate_pct": 46.9,
     "top_performer_metric": "win_rate",
     "top_performer_min_games": 30,
     "top_performers": [
@@ -349,15 +349,24 @@
   },
   {
     "map": "shiningforces",
-    "games": 508,
+    "games": 510,
     "pct_of_total": 1.8,
-    "avg_duration_sec": 1270,
+    "avg_duration_sec": 1269,
     "avg_total_score": 4,
-    "blue_win_rate_pct": 49,
-    "red_win_rate_pct": 51,
+    "blue_win_rate_pct": 49.2,
+    "red_win_rate_pct": 50.8,
     "top_performer_metric": "win_rate",
     "top_performer_min_games": 30,
     "top_performers": [
+      {
+        "sid": "76561198098137308",
+        "nick": "Have Hugs☻",
+        "games": 30,
+        "wins": 21,
+        "win_rate_pct": 70,
+        "avg_score": 339.1,
+        "avg_frags": 38.2
+      },
       {
         "sid": "76561198031267126",
         "nick": "sno",
@@ -393,15 +402,6 @@
         "win_rate_pct": 59,
         "avg_score": 444.2,
         "avg_frags": 59
-      },
-      {
-        "sid": "76561198049631090",
-        "nick": "rashtafari",
-        "games": 56,
-        "wins": 33,
-        "win_rate_pct": 58.9,
-        "avg_score": 359.1,
-        "avg_frags": 57.8
       }
     ]
   },

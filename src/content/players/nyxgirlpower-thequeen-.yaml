@@ -3,15 +3,15 @@ steamId: "76561198256080242"
 country: SI
 team: ""
 category: ctf
-hoqCtfRating: 15.247332572937012
-hoqCtfGames: 3046
+hoqCtfRating: 14.769332885742188
+hoqCtfGames: 3057
 lastUpdated: 2025-01
 duelRating: null
 duelRatingUpdated: ""
 tdmRating: 17.62
 tdmRatingUpdated: 2026-01-31T00:00:00.000Z
-ctfRating: 15.25
-ctfRatingUpdated: "2026-11-10"
+ctfRating: 14.77
+ctfRatingUpdated: "2026-11-28"
 dataSource: player
 source: ""
 sourceUrl: ""
@@ -48,7 +48,7 @@ gpuBrand: NVIDIA
 crosshairColor: Pink
 enemyModel: Keel
 skates: Stock
-ctfGames: 3046
+ctfGames: 3057
 qlrace:
   mode: 2
   records: 1
