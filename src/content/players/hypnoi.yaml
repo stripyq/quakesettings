@@ -10,8 +10,8 @@ team2026Shortname: OSQ
 published: false
 ctfRating: 26.14
 ctfGames: 230
-tdmRating: 22.76
-tdmGames: 539
+tdmRating: 23.05
+tdmGames: 553
 qlrace:
   mode: 2
   records: 190
@@ -38,7 +38,7 @@ qlrace:
 ctfRatingUpdated: "2026-04-29"
 qllrCtfRating: 21.72
 qllrCtfGames: 25
-tdmRatingUpdated: "2026-04-29"
+tdmRatingUpdated: "2026-11-28"
 favorite_map: purgatory
 favorite_gametype: Team Deathmatch
 favorite_weapon: Railgun
@@ -47,5 +47,5 @@ accuracy_rg: 53
 accuracy_lg: 34
 hoqCtfRating: 26.140064239501953
 hoqCtfGames: 230
-hoqTdmRating: 22.760435104370117
-hoqTdmGames: 539
+hoqTdmRating: 23.05235481262207
+hoqTdmGames: 553

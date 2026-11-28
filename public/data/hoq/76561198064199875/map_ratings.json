@@ -4,9 +4,9 @@
 {"gametype_short":"ctf","map_name":"stonekeep","rating":28.2592,"games":35,"win_pct":60,"percentile":81},
 {"gametype_short":"ctf","map_name":"troubledwaters","rating":27.4459,"games":202,"win_pct":48.5,"percentile":69},
 {"gametype_short":"ctf","map_name":"q3wcp9","rating":26.0861,"games":833,"win_pct":47.8,"percentile":70},
-{"gametype_short":"ctf","map_name":"japanesecastles","rating":25.5017,"games":835,"win_pct":47.1,"percentile":71},
+{"gametype_short":"ctf","map_name":"japanesecastles","rating":25.5017,"games":835,"win_pct":47.1,"percentile":72},
 {"gametype_short":"ctf","map_name":"courtyard","rating":24.7609,"games":106,"win_pct":49.1,"percentile":43},
-{"gametype_short":"ctf","map_name":"shiningforces","rating":21.8451,"games":74,"win_pct":44.6,"percentile":20},
+{"gametype_short":"ctf","map_name":"shiningforces","rating":21.8451,"games":74,"win_pct":44.6,"percentile":21},
 {"gametype_short":"ctf","map_name":"thedukesgarden","rating":19.2717,"games":38,"win_pct":39.5,"percentile":11},
 {"gametype_short":"ctf","map_name":"pillbox","rating":18.866,"games":15,"win_pct":33.3,"percentile":9},
 {"gametype_short":"ctf","map_name":"siberia","rating":18.7252,"games":14,"win_pct":35.7,"percentile":8},
@@ -21,6 +21,6 @@
 {"gametype_short":"tdm","map_name":"limbus","rating":27.8869,"games":144,"win_pct":52.8,"percentile":72},
 {"gametype_short":"tdm","map_name":"tornado","rating":25.0568,"games":20,"win_pct":50,"percentile":47},
 {"gametype_short":"tdm","map_name":"ragnarok","rating":24.5638,"games":116,"win_pct":44.8,"percentile":43},
-{"gametype_short":"tdm","map_name":"deepinside","rating":24.5388,"games":48,"win_pct":47.9,"percentile":41},
+{"gametype_short":"tdm","map_name":"deepinside","rating":24.5388,"games":48,"win_pct":47.9,"percentile":42},
 {"gametype_short":"tdm","map_name":"dreadfulplace","rating":23.5245,"games":185,"win_pct":43.2,"percentile":40}
 ]

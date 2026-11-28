@@ -4,13 +4,13 @@
     "nicks": [
       "Eteto"
     ],
-    "games": 5344,
-    "wins": 2705,
-    "losses": 2638,
+    "games": 5364,
+    "wins": 2715,
+    "losses": 2648,
     "win_rate_pct": 50.6,
     "avg_frags": 40.9,
     "avg_deaths": 43,
-    "avg_dmg_dealt": 7653,
+    "avg_dmg_dealt": 7652,
     "avg_dmg_taken": 6792,
     "weapon_acc_pct": {
       "gt": null,
@@ -22,23 +22,23 @@
       "pg": 13.4
     },
     "peak_rating": 35.51,
-    "last_rating": 25.65,
+    "last_rating": 25.54,
     "first_ts": 1556564775,
-    "last_ts": 1793563767
+    "last_ts": 1795818613
   },
   {
     "sid": "76561198284683846",
     "nicks": [
       "ne_raketa"
     ],
-    "games": 4626,
+    "games": 4629,
     "wins": 2324,
-    "losses": 2302,
+    "losses": 2305,
     "win_rate_pct": 50.2,
     "avg_frags": 37.1,
     "avg_deaths": 42.5,
-    "avg_dmg_dealt": 6780,
-    "avg_dmg_taken": 6566,
+    "avg_dmg_dealt": 6779,
+    "avg_dmg_taken": 6565,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 37.4,
@@ -49,9 +49,9 @@
       "pg": 13.6
     },
     "peak_rating": 32.96,
-    "last_rating": 21.95,
+    "last_rating": 21.38,
     "first_ts": 1556564775,
-    "last_ts": 1793911818
+    "last_ts": 1795295974
   },
   {
     "sid": "76561198380825290",
@@ -59,14 +59,14 @@
       "DimebaG",
       "Dime"
     ],
-    "games": 4161,
-    "wins": 2132,
-    "losses": 2028,
-    "win_rate_pct": 51.2,
-    "avg_frags": 40.3,
+    "games": 4197,
+    "wins": 2152,
+    "losses": 2044,
+    "win_rate_pct": 51.3,
+    "avg_frags": 40.4,
     "avg_deaths": 41.8,
-    "avg_dmg_dealt": 7335,
-    "avg_dmg_taken": 6455,
+    "avg_dmg_dealt": 7341,
+    "avg_dmg_taken": 6458,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 31,
@@ -77,9 +77,9 @@
       "pg": 12.3
     },
     "peak_rating": 27.04,
-    "last_rating": 22.44,
+    "last_rating": 23.42,
     "first_ts": 1585856204,
-    "last_ts": 1794086340
+    "last_ts": 1795809621
   },
   {
     "sid": "76561198079788427",
@@ -140,14 +140,14 @@
     "nicks": [
       "PETERROR"
     ],
-    "games": 3372,
-    "wins": 1715,
-    "losses": 1657,
+    "games": 3386,
+    "wins": 1724,
+    "losses": 1662,
     "win_rate_pct": 50.9,
     "avg_frags": 38.7,
     "avg_deaths": 39.3,
     "avg_dmg_dealt": 7178,
-    "avg_dmg_taken": 6391,
+    "avg_dmg_taken": 6390,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 28.2,
@@ -158,9 +158,9 @@
       "pg": 12.3
     },
     "peak_rating": 25.81,
-    "last_rating": 22.71,
+    "last_rating": 23.49,
     "first_ts": 1564341338,
-    "last_ts": 1794086340
+    "last_ts": 1795815509
   },
   {
     "sid": "76561197965308771",
@@ -302,14 +302,14 @@
     "nicks": [
       "Bolland"
     ],
-    "games": 2642,
-    "wins": 1273,
-    "losses": 1369,
+    "games": 2646,
+    "wins": 1276,
+    "losses": 1370,
     "win_rate_pct": 48.2,
     "avg_frags": 31.6,
     "avg_deaths": 43.2,
     "avg_dmg_dealt": 5839,
-    "avg_dmg_taken": 6589,
+    "avg_dmg_taken": 6590,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 30.6,
@@ -320,9 +320,9 @@
       "pg": 12.8
     },
     "peak_rating": 32.95,
-    "last_rating": 14.52,
+    "last_rating": 14.84,
     "first_ts": 1557350138,
-    "last_ts": 1793911818
+    "last_ts": 1795649448
   },
   {
     "sid": "76561198166603978",
@@ -356,14 +356,14 @@
     "nicks": [
       "pecka"
     ],
-    "games": 2587,
-    "wins": 1301,
-    "losses": 1286,
+    "games": 2596,
+    "wins": 1306,
+    "losses": 1290,
     "win_rate_pct": 50.3,
     "avg_frags": 46.4,
     "avg_deaths": 41.4,
-    "avg_dmg_dealt": 8146,
-    "avg_dmg_taken": 6792,
+    "avg_dmg_dealt": 8143,
+    "avg_dmg_taken": 6791,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 36.2,
@@ -374,9 +374,9 @@
       "pg": 15.2
     },
     "peak_rating": 31.53,
-    "last_rating": 29.54,
+    "last_rating": 29.55,
     "first_ts": 1560102215,
-    "last_ts": 1792874538
+    "last_ts": 1795649448
   },
   {
     "sid": "76561198257437671",
@@ -410,27 +410,55 @@
     "nicks": [
       "☢️biohazzard"
     ],
-    "games": 2366,
-    "wins": 1175,
-    "losses": 1190,
+    "games": 2385,
+    "wins": 1185,
+    "losses": 1199,
     "win_rate_pct": 49.7,
-    "avg_frags": 32.3,
+    "avg_frags": 32.4,
     "avg_deaths": 43.1,
-    "avg_dmg_dealt": 6026,
-    "avg_dmg_taken": 6588,
+    "avg_dmg_dealt": 6032,
+    "avg_dmg_taken": 6595,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 29.3,
-      "sg": 24.2,
+      "sg": 24.3,
       "gl": 13.4,
       "rl": 44.1,
       "rg": 42.3,
       "pg": 13
     },
     "peak_rating": 29.25,
-    "last_rating": 22.13,
+    "last_rating": 22.14,
     "first_ts": 1556566441,
-    "last_ts": 1793911818
+    "last_ts": 1795637719
+  },
+  {
+    "sid": "76561199189134869",
+    "nicks": [
+      "ay",
+      "d777"
+    ],
+    "games": 2382,
+    "wins": 1190,
+    "losses": 1192,
+    "win_rate_pct": 50,
+    "avg_frags": 35.2,
+    "avg_deaths": 45.4,
+    "avg_dmg_dealt": 6262,
+    "avg_dmg_taken": 6647,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 31.8,
+      "sg": 28.3,
+      "gl": 19.1,
+      "rl": 45.1,
+      "rg": 44.9,
+      "pg": 14.9
+    },
+    "peak_rating": 22.21,
+    "last_rating": 13.71,
+    "first_ts": 1632421922,
+    "last_ts": 1795818613
   },
   {
     "sid": "76561198068047395",
@@ -460,59 +488,31 @@
     "last_ts": 1783025843
   },
   {
-    "sid": "76561199189134869",
-    "nicks": [
-      "ay",
-      "d777"
-    ],
-    "games": 2354,
-    "wins": 1176,
-    "losses": 1178,
-    "win_rate_pct": 50,
-    "avg_frags": 35.2,
-    "avg_deaths": 45.5,
-    "avg_dmg_dealt": 6265,
-    "avg_dmg_taken": 6648,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 31.9,
-      "sg": 28.3,
-      "gl": 19.1,
-      "rl": 45.2,
-      "rg": 45,
-      "pg": 14.9
-    },
-    "peak_rating": 22.21,
-    "last_rating": 13.87,
-    "first_ts": 1632421922,
-    "last_ts": 1794086340
-  },
-  {
     "sid": "76561198067064946",
     "nicks": [
       "Steve Jobs"
     ],
-    "games": 2291,
-    "wins": 1069,
-    "losses": 1222,
-    "win_rate_pct": 46.7,
+    "games": 2301,
+    "wins": 1076,
+    "losses": 1225,
+    "win_rate_pct": 46.8,
     "avg_frags": 28.5,
-    "avg_deaths": 44.4,
-    "avg_dmg_dealt": 5519,
-    "avg_dmg_taken": 6107,
+    "avg_deaths": 44.5,
+    "avg_dmg_dealt": 5517,
+    "avg_dmg_taken": 6110,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 24.1,
       "sg": 24.7,
-      "gl": 14.5,
-      "rl": 39.2,
+      "gl": 14.6,
+      "rl": 39.1,
       "rg": 38.6,
       "pg": 12.1
     },
     "peak_rating": 30.03,
-    "last_rating": 7.9,
+    "last_rating": 8.73,
     "first_ts": 1558023361,
-    "last_ts": 1794086340
+    "last_ts": 1795815509
   },
   {
     "sid": "76561198035671947",
@@ -548,13 +548,13 @@
     "nicks": [
       "tough maf"
     ],
-    "games": 2262,
-    "wins": 1127,
-    "losses": 1134,
+    "games": 2269,
+    "wins": 1129,
+    "losses": 1139,
     "win_rate_pct": 49.8,
     "avg_frags": 39.2,
     "avg_deaths": 42.5,
-    "avg_dmg_dealt": 7032,
+    "avg_dmg_dealt": 7028,
     "avg_dmg_taken": 6556,
     "weapon_acc_pct": {
       "gt": null,
@@ -566,18 +566,18 @@
       "pg": 12.8
     },
     "peak_rating": 29.49,
-    "last_rating": 17.93,
+    "last_rating": 17.49,
     "first_ts": 1556568316,
-    "last_ts": 1788374839
+    "last_ts": 1794696336
   },
   {
     "sid": "76561198053186404",
     "nicks": [
       "Furtzilla"
     ],
-    "games": 2201,
-    "wins": 1116,
-    "losses": 1085,
+    "games": 2210,
+    "wins": 1121,
+    "losses": 1089,
     "win_rate_pct": 50.7,
     "avg_frags": 42.8,
     "avg_deaths": 45.5,
@@ -593,9 +593,9 @@
       "pg": 14.6
     },
     "peak_rating": 38.45,
-    "last_rating": 25.35,
+    "last_rating": 25.49,
     "first_ts": 1557345625,
-    "last_ts": 1793653795
+    "last_ts": 1795295974
   },
   {
     "sid": "76561198285680726",
@@ -657,14 +657,14 @@
       "vendigo",
       "ven"
     ],
-    "games": 1998,
-    "wins": 1018,
-    "losses": 980,
+    "games": 2032,
+    "wins": 1037,
+    "losses": 995,
     "win_rate_pct": 51,
-    "avg_frags": 46.7,
+    "avg_frags": 46.8,
     "avg_deaths": 43.3,
-    "avg_dmg_dealt": 8170,
-    "avg_dmg_taken": 6662,
+    "avg_dmg_dealt": 8180,
+    "avg_dmg_taken": 6661,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 34.3,
@@ -675,9 +675,9 @@
       "pg": 14.8
     },
     "peak_rating": 28.06,
-    "last_rating": 26.98,
+    "last_rating": 27.32,
     "first_ts": 1558558710,
-    "last_ts": 1794086340
+    "last_ts": 1795818613
   },
   {
     "sid": "76561198237293132",
@@ -711,14 +711,14 @@
     "nicks": [
       "randall"
     ],
-    "games": 1878,
-    "wins": 962,
-    "losses": 915,
-    "win_rate_pct": 51.2,
+    "games": 1888,
+    "wins": 965,
+    "losses": 922,
+    "win_rate_pct": 51.1,
     "avg_frags": 51.4,
     "avg_deaths": 41.9,
     "avg_dmg_dealt": 9260,
-    "avg_dmg_taken": 6917,
+    "avg_dmg_taken": 6915,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 37.6,
@@ -729,9 +729,9 @@
       "pg": 15.4
     },
     "peak_rating": 39.83,
-    "last_rating": 32.95,
+    "last_rating": 32.31,
     "first_ts": 1558208419,
-    "last_ts": 1793218841
+    "last_ts": 1795556902
   },
   {
     "sid": "76561198257420521",
@@ -761,6 +761,33 @@
     "last_ts": 1756160664
   },
   {
+    "sid": "76561199756237860",
+    "nicks": [
+      "St3f4N"
+    ],
+    "games": 1849,
+    "wins": 971,
+    "losses": 878,
+    "win_rate_pct": 52.5,
+    "avg_frags": 42.6,
+    "avg_deaths": 40.9,
+    "avg_dmg_dealt": 7810,
+    "avg_dmg_taken": 7054,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 34.9,
+      "sg": 27.9,
+      "gl": 15.3,
+      "rl": 45.9,
+      "rg": 53.8,
+      "pg": 15.2
+    },
+    "peak_rating": 27.12,
+    "last_rating": 25.42,
+    "first_ts": 1728753324,
+    "last_ts": 1795818613
+  },
+  {
     "sid": "76561198256352933",
     "nicks": [
       "om3n"
@@ -786,33 +813,6 @@
     "last_rating": 35.58,
     "first_ts": 1557351971,
     "last_ts": 1789683081
-  },
-  {
-    "sid": "76561199756237860",
-    "nicks": [
-      "St3f4N"
-    ],
-    "games": 1827,
-    "wins": 962,
-    "losses": 865,
-    "win_rate_pct": 52.7,
-    "avg_frags": 42.6,
-    "avg_deaths": 40.9,
-    "avg_dmg_dealt": 7812,
-    "avg_dmg_taken": 7050,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 34.9,
-      "sg": 27.9,
-      "gl": 15.3,
-      "rl": 45.9,
-      "rg": 53.8,
-      "pg": 15.2
-    },
-    "peak_rating": 27.12,
-    "last_rating": 26.03,
-    "first_ts": 1728753324,
-    "last_ts": 1793563767
   },
   {
     "sid": "76561197961473367",
@@ -978,6 +978,33 @@
     "last_ts": 1714850726
   },
   {
+    "sid": "76561197994123047",
+    "nicks": [
+      "JohnWick"
+    ],
+    "games": 1412,
+    "wins": 705,
+    "losses": 707,
+    "win_rate_pct": 49.9,
+    "avg_frags": 43,
+    "avg_deaths": 35.3,
+    "avg_dmg_dealt": 7789,
+    "avg_dmg_taken": 6324,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 32.5,
+      "sg": 29,
+      "gl": 9.7,
+      "rl": 40.1,
+      "rg": 50.9,
+      "pg": 15.9
+    },
+    "peak_rating": 30.57,
+    "last_rating": 26.54,
+    "first_ts": 1558037399,
+    "last_ts": 1795818613
+  },
+  {
     "sid": "76561198121842688",
     "nicks": [
       "^demonio"
@@ -1005,6 +1032,34 @@
     "last_ts": 1678994612
   },
   {
+    "sid": "76561198007653853",
+    "nicks": [
+      "RedCat",
+      "onytnelaV"
+    ],
+    "games": 1391,
+    "wins": 692,
+    "losses": 699,
+    "win_rate_pct": 49.7,
+    "avg_frags": 36,
+    "avg_deaths": 43.5,
+    "avg_dmg_dealt": 6572,
+    "avg_dmg_taken": 6644,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 30.9,
+      "sg": 28.5,
+      "gl": 13.5,
+      "rl": 47,
+      "rg": 48.6,
+      "pg": 15.1
+    },
+    "peak_rating": 27.6,
+    "last_rating": 18.98,
+    "first_ts": 1566855947,
+    "last_ts": 1795649448
+  },
+  {
     "sid": "76561198000485856",
     "nicks": [
       "Drebin"
@@ -1030,61 +1085,6 @@
     "last_rating": 26.27,
     "first_ts": 1558208419,
     "last_ts": 1782421436
-  },
-  {
-    "sid": "76561197994123047",
-    "nicks": [
-      "JohnWick"
-    ],
-    "games": 1379,
-    "wins": 690,
-    "losses": 689,
-    "win_rate_pct": 50,
-    "avg_frags": 43,
-    "avg_deaths": 35.2,
-    "avg_dmg_dealt": 7778,
-    "avg_dmg_taken": 6315,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 32.5,
-      "sg": 29,
-      "gl": 9.7,
-      "rl": 40.2,
-      "rg": 50.8,
-      "pg": 15.9
-    },
-    "peak_rating": 30.57,
-    "last_rating": 26.97,
-    "first_ts": 1558037399,
-    "last_ts": 1794086340
-  },
-  {
-    "sid": "76561198007653853",
-    "nicks": [
-      "RedCat",
-      "onytnelaV"
-    ],
-    "games": 1372,
-    "wins": 682,
-    "losses": 690,
-    "win_rate_pct": 49.7,
-    "avg_frags": 36,
-    "avg_deaths": 43.5,
-    "avg_dmg_dealt": 6567,
-    "avg_dmg_taken": 6641,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 30.9,
-      "sg": 28.4,
-      "gl": 13.5,
-      "rl": 47,
-      "rg": 48.5,
-      "pg": 15
-    },
-    "peak_rating": 27.6,
-    "last_rating": 19.33,
-    "first_ts": 1566855947,
-    "last_ts": 1793386429
   },
   {
     "sid": "76561198881954793",
@@ -1337,8 +1337,8 @@
       "Grandbolus",
       "bolus"
     ],
-    "games": 1111,
-    "wins": 533,
+    "games": 1112,
+    "wins": 534,
     "losses": 578,
     "win_rate_pct": 48,
     "avg_frags": 34.3,
@@ -1355,9 +1355,9 @@
       "pg": 14.7
     },
     "peak_rating": 36.61,
-    "last_rating": 20.79,
+    "last_rating": 20.98,
     "first_ts": 1562868495,
-    "last_ts": 1792963645
+    "last_ts": 1794510896
   },
   {
     "sid": "76561198149540641",
@@ -1392,14 +1392,14 @@
       "DkH matr1x",
       "ANGRY matr1x"
     ],
-    "games": 1011,
-    "wins": 557,
+    "games": 1013,
+    "wins": 559,
     "losses": 454,
-    "win_rate_pct": 55.1,
+    "win_rate_pct": 55.2,
     "avg_frags": 39.6,
     "avg_deaths": 38.1,
-    "avg_dmg_dealt": 6922,
-    "avg_dmg_taken": 6307,
+    "avg_dmg_dealt": 6926,
+    "avg_dmg_taken": 6309,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 31.9,
@@ -1410,9 +1410,9 @@
       "pg": 14.3
     },
     "peak_rating": 26.83,
-    "last_rating": 26.3,
+    "last_rating": 26.79,
     "first_ts": 1607732380,
-    "last_ts": 1791307307
+    "last_ts": 1795807633
   },
   {
     "sid": "76561198030173590",
@@ -1554,14 +1554,14 @@
     "nicks": [
       "spooky"
     ],
-    "games": 777,
+    "games": 778,
     "wins": 371,
-    "losses": 406,
+    "losses": 407,
     "win_rate_pct": 47.7,
     "avg_frags": 47.5,
     "avg_deaths": 47.2,
-    "avg_dmg_dealt": 8588,
-    "avg_dmg_taken": 7242,
+    "avg_dmg_dealt": 8589,
+    "avg_dmg_taken": 7243,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 39.4,
@@ -1572,9 +1572,9 @@
       "pg": 14.6
     },
     "peak_rating": 27.52,
-    "last_rating": 25.45,
+    "last_rating": 25.2,
     "first_ts": 1557861147,
-    "last_ts": 1780698873
+    "last_ts": 1795384434
   },
   {
     "sid": "76561198019672639",
@@ -1739,6 +1739,33 @@
     "last_ts": 1786912139
   },
   {
+    "sid": "76561198038897947",
+    "nicks": [
+      "jericho"
+    ],
+    "games": 681,
+    "wins": 350,
+    "losses": 330,
+    "win_rate_pct": 51.4,
+    "avg_frags": 30.1,
+    "avg_deaths": 39.4,
+    "avg_dmg_dealt": 5581,
+    "avg_dmg_taken": 5763,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 25.4,
+      "sg": 20.6,
+      "gl": 11.7,
+      "rl": 34.4,
+      "rg": 40.7,
+      "pg": 11
+    },
+    "peak_rating": 15.83,
+    "last_rating": 13.65,
+    "first_ts": 1710791788,
+    "last_ts": 1795294190
+  },
+  {
     "sid": "76561198216026276",
     "nicks": [
       "hiri"
@@ -1764,33 +1791,6 @@
     "last_rating": 14.37,
     "first_ts": 1571862372,
     "last_ts": 1793218841
-  },
-  {
-    "sid": "76561198038897947",
-    "nicks": [
-      "jericho"
-    ],
-    "games": 675,
-    "wins": 347,
-    "losses": 327,
-    "win_rate_pct": 51.4,
-    "avg_frags": 30.1,
-    "avg_deaths": 39.4,
-    "avg_dmg_dealt": 5581,
-    "avg_dmg_taken": 5762,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 25.5,
-      "sg": 20.6,
-      "gl": 11.7,
-      "rl": 34.4,
-      "rg": 40.7,
-      "pg": 11
-    },
-    "peak_rating": 15.83,
-    "last_rating": 13.72,
-    "first_ts": 1710791788,
-    "last_ts": 1792961160
   },
   {
     "sid": "76561197969854990",
@@ -2009,6 +2009,33 @@
     "last_ts": 1703187322
   },
   {
+    "sid": "76561198017950870",
+    "nicks": [
+      "Shinobbi"
+    ],
+    "games": 588,
+    "wins": 291,
+    "losses": 296,
+    "win_rate_pct": 49.5,
+    "avg_frags": 42,
+    "avg_deaths": 41.3,
+    "avg_dmg_dealt": 7479,
+    "avg_dmg_taken": 6938,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 32.4,
+      "sg": 31.1,
+      "gl": 14.5,
+      "rl": 46.9,
+      "rg": 51.3,
+      "pg": 14.2
+    },
+    "peak_rating": 28.15,
+    "last_rating": 22.55,
+    "first_ts": 1558210193,
+    "last_ts": 1795465352
+  },
+  {
     "sid": "76561198060015931",
     "nicks": [
       "liveth"
@@ -2034,33 +2061,6 @@
     "last_rating": 11.37,
     "first_ts": 1574280591,
     "last_ts": 1783024009
-  },
-  {
-    "sid": "76561198017950870",
-    "nicks": [
-      "Shinobbi"
-    ],
-    "games": 582,
-    "wins": 288,
-    "losses": 293,
-    "win_rate_pct": 49.5,
-    "avg_frags": 42.1,
-    "avg_deaths": 41.3,
-    "avg_dmg_dealt": 7487,
-    "avg_dmg_taken": 6936,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 32.5,
-      "sg": 31.1,
-      "gl": 14.6,
-      "rl": 47,
-      "rg": 51.3,
-      "pg": 14.2
-    },
-    "peak_rating": 28.15,
-    "last_rating": 22.56,
-    "first_ts": 1558210193,
-    "last_ts": 1794086340
   },
   {
     "sid": "76561198079031282",
@@ -2171,6 +2171,33 @@
     "last_ts": 1772757418
   },
   {
+    "sid": "76561198141767332",
+    "nicks": [
+      "R34.hypnoi"
+    ],
+    "games": 553,
+    "wins": 272,
+    "losses": 281,
+    "win_rate_pct": 49.2,
+    "avg_frags": 46.8,
+    "avg_deaths": 42.7,
+    "avg_dmg_dealt": 8123,
+    "avg_dmg_taken": 6655,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 36,
+      "sg": 30.2,
+      "gl": 17.1,
+      "rl": 41.8,
+      "rg": 53.3,
+      "pg": 15.1
+    },
+    "peak_rating": 29.62,
+    "last_rating": 23.05,
+    "first_ts": 1576886934,
+    "last_ts": 1795809621
+  },
+  {
     "sid": "76561198257377273",
     "nicks": [
       "hodlkroy"
@@ -2196,33 +2223,6 @@
     "last_rating": 28.55,
     "first_ts": 1556931368,
     "last_ts": 1767191406
-  },
-  {
-    "sid": "76561198141767332",
-    "nicks": [
-      "R34.hypnoi"
-    ],
-    "games": 539,
-    "wins": 264,
-    "losses": 275,
-    "win_rate_pct": 49,
-    "avg_frags": 47,
-    "avg_deaths": 42.8,
-    "avg_dmg_dealt": 8155,
-    "avg_dmg_taken": 6668,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 36.1,
-      "sg": 30.3,
-      "gl": 17.1,
-      "rl": 41.9,
-      "rg": 53.3,
-      "pg": 15.1
-    },
-    "peak_rating": 29.62,
-    "last_rating": 22.76,
-    "first_ts": 1576886934,
-    "last_ts": 1772047956
   },
   {
     "sid": "76561198257852304",
@@ -2473,27 +2473,27 @@
       "KACHOK",
       "KACHOK174"
     ],
-    "games": 455,
-    "wins": 219,
-    "losses": 236,
-    "win_rate_pct": 48.1,
+    "games": 458,
+    "wins": 221,
+    "losses": 237,
+    "win_rate_pct": 48.3,
     "avg_frags": 39.7,
     "avg_deaths": 39.6,
-    "avg_dmg_dealt": 7556,
-    "avg_dmg_taken": 6660,
+    "avg_dmg_dealt": 7551,
+    "avg_dmg_taken": 6658,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 31.5,
       "sg": 24.9,
-      "gl": 14.2,
+      "gl": 14.1,
       "rl": 39.7,
       "rg": 48.1,
       "pg": 12.6
     },
     "peak_rating": 27.3,
-    "last_rating": 23.48,
+    "last_rating": 23.68,
     "first_ts": 1581898783,
-    "last_ts": 1792880290
+    "last_ts": 1795818613
   },
   {
     "sid": "76561198256393746",
@@ -2608,27 +2608,27 @@
     "nicks": [
       "SPART1E"
     ],
-    "games": 415,
-    "wins": 216,
+    "games": 417,
+    "wins": 218,
     "losses": 199,
-    "win_rate_pct": 52,
-    "avg_frags": 47.4,
-    "avg_deaths": 32.3,
-    "avg_dmg_dealt": 8611,
-    "avg_dmg_taken": 6363,
+    "win_rate_pct": 52.3,
+    "avg_frags": 47.5,
+    "avg_deaths": 32.2,
+    "avg_dmg_dealt": 8616,
+    "avg_dmg_taken": 6361,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 41,
       "sg": 32.2,
-      "gl": 15.9,
+      "gl": 15.8,
       "rl": 51,
       "rg": 59,
       "pg": 17.3
     },
     "peak_rating": 36.9,
-    "last_rating": 35.57,
+    "last_rating": 35.98,
     "first_ts": 1558980872,
-    "last_ts": 1785106929
+    "last_ts": 1794698028
   },
   {
     "sid": "76561198256203867",
@@ -2691,27 +2691,27 @@
       "pavel",
       "EGB PAVEL"
     ],
-    "games": 403,
-    "wins": 242,
+    "games": 404,
+    "wins": 243,
     "losses": 161,
-    "win_rate_pct": 60,
+    "win_rate_pct": 60.1,
     "avg_frags": 47.9,
     "avg_deaths": 31.2,
-    "avg_dmg_dealt": 8136,
-    "avg_dmg_taken": 6167,
+    "avg_dmg_dealt": 8140,
+    "avg_dmg_taken": 6170,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 34.9,
       "sg": 30.4,
       "gl": 13.5,
       "rl": 42.5,
-      "rg": 51.5,
+      "rg": 51.6,
       "pg": 13.2
     },
     "peak_rating": 38.17,
-    "last_rating": 37.19,
+    "last_rating": 37.46,
     "first_ts": 1578940761,
-    "last_ts": 1780514850
+    "last_ts": 1795809621
   },
   {
     "sid": "76561198264657389",
@@ -3045,27 +3045,27 @@
     "nicks": [
       "xgo"
     ],
-    "games": 358,
+    "games": 362,
     "wins": 183,
-    "losses": 175,
-    "win_rate_pct": 51.1,
+    "losses": 179,
+    "win_rate_pct": 50.6,
     "avg_frags": 29.6,
     "avg_deaths": 39.2,
-    "avg_dmg_dealt": 5705,
-    "avg_dmg_taken": 6194,
+    "avg_dmg_dealt": 5697,
+    "avg_dmg_taken": 6193,
     "weapon_acc_pct": {
       "gt": null,
       "mg": 29.4,
-      "sg": 24.1,
+      "sg": 24.2,
       "gl": 11.7,
       "rl": 33.6,
-      "rg": 40.2,
+      "rg": 40.3,
       "pg": 13.9
     },
     "peak_rating": 16.26,
-    "last_rating": 14.42,
+    "last_rating": 13.5,
     "first_ts": 1674418547,
-    "last_ts": 1792097206
+    "last_ts": 1794948504
   },
   {
     "sid": "76561198969267099",
@@ -3559,27 +3559,27 @@
     "nicks": [
       "Have Hugs☻"
     ],
-    "games": 277,
-    "wins": 147,
+    "games": 279,
+    "wins": 149,
     "losses": 130,
-    "win_rate_pct": 53.1,
-    "avg_frags": 29.5,
-    "avg_deaths": 46.2,
-    "avg_dmg_dealt": 5727,
-    "avg_dmg_taken": 6897,
+    "win_rate_pct": 53.4,
+    "avg_frags": 29.6,
+    "avg_deaths": 46.3,
+    "avg_dmg_dealt": 5737,
+    "avg_dmg_taken": 6907,
     "weapon_acc_pct": {
       "gt": null,
-      "mg": 28.3,
+      "mg": 28.2,
       "sg": 25.7,
       "gl": 16.1,
-      "rl": 42.5,
-      "rg": 54.5,
+      "rl": 42.6,
+      "rg": 54.6,
       "pg": 13.1
     },
     "peak_rating": 20.89,
-    "last_rating": 12.99,
+    "last_rating": 13.45,
     "first_ts": 1643475066,
-    "last_ts": 1793386429
+    "last_ts": 1795559253
   },
   {
     "sid": "76561198023589138",
@@ -3852,6 +3852,33 @@
     "last_ts": 1660676209
   },
   {
+    "sid": "76561198026248899",
+    "nicks": [
+      "zanes"
+    ],
+    "games": 234,
+    "wins": 112,
+    "losses": 122,
+    "win_rate_pct": 47.9,
+    "avg_frags": 41.2,
+    "avg_deaths": 38.1,
+    "avg_dmg_dealt": 7294,
+    "avg_dmg_taken": 5968,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 35.7,
+      "sg": 30.8,
+      "gl": 14.7,
+      "rl": 45.7,
+      "rg": 54,
+      "pg": 15
+    },
+    "peak_rating": 33.95,
+    "last_rating": 23.29,
+    "first_ts": 1556564775,
+    "last_ts": 1794771665
+  },
+  {
     "sid": "76561198256176051",
     "nicks": [
       "sombre"
@@ -3877,33 +3904,6 @@
     "last_rating": 18.66,
     "first_ts": 1570973120,
     "last_ts": 1690226648
-  },
-  {
-    "sid": "76561198026248899",
-    "nicks": [
-      "zanes"
-    ],
-    "games": 232,
-    "wins": 111,
-    "losses": 121,
-    "win_rate_pct": 47.8,
-    "avg_frags": 41.3,
-    "avg_deaths": 38.1,
-    "avg_dmg_dealt": 7315,
-    "avg_dmg_taken": 5982,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 35.7,
-      "sg": 30.8,
-      "gl": 14.6,
-      "rl": 45.6,
-      "rg": 54,
-      "pg": 15.1
-    },
-    "peak_rating": 33.95,
-    "last_rating": 23.28,
-    "first_ts": 1556564775,
-    "last_ts": 1793218841
   },
   {
     "sid": "76561198048532604",
@@ -4879,6 +4879,33 @@
     "last_ts": 1784491822
   },
   {
+    "sid": "76561199111248834",
+    "nicks": [
+      "Buv0"
+    ],
+    "games": 156,
+    "wins": 76,
+    "losses": 80,
+    "win_rate_pct": 48.7,
+    "avg_frags": 30.8,
+    "avg_deaths": 38.2,
+    "avg_dmg_dealt": 5423,
+    "avg_dmg_taken": 5763,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 25.2,
+      "sg": 23.9,
+      "gl": 11.1,
+      "rl": 45.3,
+      "rg": 36.3,
+      "pg": 12.6
+    },
+    "peak_rating": 29.23,
+    "last_rating": 13.79,
+    "first_ts": 1608582526,
+    "last_ts": 1795818613
+  },
+  {
     "sid": "76561197960928741",
     "nicks": [
       "czm"
@@ -5066,6 +5093,33 @@
     "last_rating": 21.77,
     "first_ts": 1567359667,
     "last_ts": 1759358217
+  },
+  {
+    "sid": "76561198331212053",
+    "nicks": [
+      "dmk1n"
+    ],
+    "games": 147,
+    "wins": 72,
+    "losses": 75,
+    "win_rate_pct": 49,
+    "avg_frags": 36.7,
+    "avg_deaths": 37.2,
+    "avg_dmg_dealt": 6416,
+    "avg_dmg_taken": 6294,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 29,
+      "sg": 27.7,
+      "gl": 13.7,
+      "rl": 41.2,
+      "rg": 46.3,
+      "pg": 12.5
+    },
+    "peak_rating": 26.8,
+    "last_rating": 18.82,
+    "first_ts": 1558373971,
+    "last_ts": 1795818613
   },
   {
     "sid": "76561197991806608",
@@ -5340,31 +5394,32 @@
     "last_ts": 1601923430
   },
   {
-    "sid": "76561199111248834",
+    "sid": "76561198135845109",
     "nicks": [
-      "Buv0"
+      "cleric",
+      "NOVAUNION cleric"
     ],
     "games": 131,
-    "wins": 67,
-    "losses": 64,
-    "win_rate_pct": 51.1,
-    "avg_frags": 30.2,
-    "avg_deaths": 38.7,
-    "avg_dmg_dealt": 5390,
-    "avg_dmg_taken": 5803,
+    "wins": 73,
+    "losses": 58,
+    "win_rate_pct": 55.7,
+    "avg_frags": 38.7,
+    "avg_deaths": 41.8,
+    "avg_dmg_dealt": 7060,
+    "avg_dmg_taken": 6345,
     "weapon_acc_pct": {
       "gt": null,
-      "mg": 24.5,
-      "sg": 23.3,
-      "gl": 11.3,
-      "rl": 45.1,
-      "rg": 35.4,
-      "pg": 12.6
+      "mg": 39.6,
+      "sg": 29.2,
+      "gl": 16.7,
+      "rl": 41.4,
+      "rg": 57.6,
+      "pg": 14.3
     },
-    "peak_rating": 29.23,
-    "last_rating": 14.94,
-    "first_ts": 1608582526,
-    "last_ts": 1612993370
+    "peak_rating": 24.88,
+    "last_rating": 23.86,
+    "first_ts": 1742415419,
+    "last_ts": 1795644192
   },
   {
     "sid": "76561198071790408",
@@ -5527,34 +5582,6 @@
     "last_rating": 22.85,
     "first_ts": 1570900833,
     "last_ts": 1776694437
-  },
-  {
-    "sid": "76561198135845109",
-    "nicks": [
-      "cleric",
-      "NOVAUNION cleric"
-    ],
-    "games": 125,
-    "wins": 71,
-    "losses": 54,
-    "win_rate_pct": 56.8,
-    "avg_frags": 39,
-    "avg_deaths": 41.8,
-    "avg_dmg_dealt": 7112,
-    "avg_dmg_taken": 6343,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 39.6,
-      "sg": 29.2,
-      "gl": 16.7,
-      "rl": 41.1,
-      "rg": 57.4,
-      "pg": 14.2
-    },
-    "peak_rating": 24.88,
-    "last_rating": 24.24,
-    "first_ts": 1742415419,
-    "last_ts": 1793911818
   },
   {
     "sid": "76561198336074607",
@@ -5989,33 +6016,6 @@
     "last_rating": 32.39,
     "first_ts": 1556569779,
     "last_ts": 1685571054
-  },
-  {
-    "sid": "76561198331212053",
-    "nicks": [
-      "dmk1n"
-    ],
-    "games": 111,
-    "wins": 54,
-    "losses": 57,
-    "win_rate_pct": 48.6,
-    "avg_frags": 36,
-    "avg_deaths": 37.6,
-    "avg_dmg_dealt": 6336,
-    "avg_dmg_taken": 6303,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 28.3,
-      "sg": 27.5,
-      "gl": 14.4,
-      "rl": 41.1,
-      "rg": 45,
-      "pg": 12.4
-    },
-    "peak_rating": 26.8,
-    "last_rating": 19,
-    "first_ts": 1558373971,
-    "last_ts": 1794086340
   },
   {
     "sid": "76561198251690480",
@@ -8236,6 +8236,33 @@
     "last_ts": 1629735450
   },
   {
+    "sid": "76561198755295815",
+    "nicks": [
+      "softtan"
+    ],
+    "games": 45,
+    "wins": 22,
+    "losses": 23,
+    "win_rate_pct": 48.9,
+    "avg_frags": 25.4,
+    "avg_deaths": 32,
+    "avg_dmg_dealt": 4586,
+    "avg_dmg_taken": 5078,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 31.3,
+      "sg": 28.4,
+      "gl": 25.2,
+      "rl": 46.8,
+      "rg": 51.4,
+      "pg": 14.8
+    },
+    "peak_rating": 11.17,
+    "last_rating": 7.26,
+    "first_ts": 1783020064,
+    "last_ts": 1795041767
+  },
+  {
     "sid": "76561198049631090",
     "nicks": [
       "rashtafari"
@@ -8342,33 +8369,6 @@
     "last_rating": 13.88,
     "first_ts": 1660685327,
     "last_ts": 1662848042
-  },
-  {
-    "sid": "76561198755295815",
-    "nicks": [
-      "softtan"
-    ],
-    "games": 44,
-    "wins": 22,
-    "losses": 22,
-    "win_rate_pct": 50,
-    "avg_frags": 25.6,
-    "avg_deaths": 31.8,
-    "avg_dmg_dealt": 4594,
-    "avg_dmg_taken": 5063,
-    "weapon_acc_pct": {
-      "gt": null,
-      "mg": 31.2,
-      "sg": 28.5,
-      "gl": 25.2,
-      "rl": 47.1,
-      "rg": 51.4,
-      "pg": 14.8
-    },
-    "peak_rating": 11.17,
-    "last_rating": 7.74,
-    "first_ts": 1783020064,
-    "last_ts": 1791746927
   },
   {
     "sid": "76561197993861011",
@@ -10449,6 +10449,34 @@
     "last_rating": 30.21,
     "first_ts": 1562356210,
     "last_ts": 1590929375
+  },
+  {
+    "sid": "76561198393572497",
+    "nicks": [
+      "R34.Angryi",
+      "Angryi"
+    ],
+    "games": 24,
+    "wins": 12,
+    "losses": 12,
+    "win_rate_pct": 50,
+    "avg_frags": 38.1,
+    "avg_deaths": 45.8,
+    "avg_dmg_dealt": 7017,
+    "avg_dmg_taken": 6771,
+    "weapon_acc_pct": {
+      "gt": null,
+      "mg": 37.1,
+      "sg": 27.5,
+      "gl": 16.9,
+      "rl": 41.3,
+      "rg": 52,
+      "pg": 14.7
+    },
+    "peak_rating": 24.4,
+    "last_rating": 17.84,
+    "first_ts": 1792097206,
+    "last_ts": 1795817235
   },
   {
     "sid": "76561198022643879",

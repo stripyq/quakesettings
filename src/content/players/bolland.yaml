@@ -2,13 +2,13 @@ name: Bolland
 steamId: "76561198354200908"
 country: Unknown
 category: tdm
-hoqTdmRating: 14.519649505615234
-hoqTdmGames: 2640
+hoqTdmRating: 14.840115547180176
+hoqTdmGames: 2644
 lastUpdated: 2025-01
 duelRating: 1521
 duelRatingUpdated: "2026-01-31"
-tdmRating: 14.52
-tdmRatingUpdated: "2026-11-10"
+tdmRating: 14.84
+tdmRatingUpdated: "2026-11-28"
 dataSource: player
 dpi: 850
 sensitivity: 6.5
@@ -35,7 +35,7 @@ enemyModel: Keel
 crosshairColor: White
 gpuBrand: NVIDIA
 cpuBrand: Intel
-tdmGames: 2640
+tdmGames: 2644
 qlrace: null
 favorite_map: purgatory
 favorite_gametype: Team Deathmatch

@@ -1,7 +1,7 @@
 [
   {
     "map": "purgatory",
-    "games": 5445,
+    "games": 5457,
     "avg_duration_sec": 1178,
     "avg_total_score": 288,
     "blue_win_rate_pct": 49.6,
@@ -41,7 +41,7 @@
   },
   {
     "map": "hiddenfortress",
-    "games": 4723,
+    "games": 4731,
     "avg_duration_sec": 1147,
     "avg_total_score": 378,
     "blue_win_rate_pct": 50.1,
@@ -81,11 +81,11 @@
   },
   {
     "map": "dreadfulplace",
-    "games": 3747,
+    "games": 3760,
     "avg_duration_sec": 1158,
     "avg_total_score": 301,
-    "blue_win_rate_pct": 50.4,
-    "red_win_rate_pct": 49.6,
+    "blue_win_rate_pct": 50.3,
+    "red_win_rate_pct": 49.7,
     "top_performers": [
       {
         "sid": "76561198136963513",
@@ -121,11 +121,11 @@
   },
   {
     "map": "limbus",
-    "games": 3077,
+    "games": 3084,
     "avg_duration_sec": 1170,
     "avg_total_score": 300,
     "blue_win_rate_pct": 51.1,
-    "red_win_rate_pct": 48.8,
+    "red_win_rate_pct": 48.9,
     "top_performers": [
       {
         "sid": "76561198048532604",
@@ -161,10 +161,10 @@
   },
   {
     "map": "ragnarok",
-    "games": 2170,
+    "games": 2176,
     "avg_duration_sec": 1157,
     "avg_total_score": 300,
-    "blue_win_rate_pct": 48.7,
+    "blue_win_rate_pct": 48.8,
     "red_win_rate_pct": 51.2,
     "top_performers": [
       {
@@ -201,11 +201,11 @@
   },
   {
     "map": "deepinside",
-    "games": 1114,
-    "avg_duration_sec": 1158,
+    "games": 1117,
+    "avg_duration_sec": 1157,
     "avg_total_score": 258,
-    "blue_win_rate_pct": 49.3,
-    "red_win_rate_pct": 50.7,
+    "blue_win_rate_pct": 49.2,
+    "red_win_rate_pct": 50.8,
     "top_performers": [
       {
         "sid": "76561198028376914",
@@ -321,11 +321,11 @@
   },
   {
     "map": "tornado",
-    "games": 245,
-    "avg_duration_sec": 1127,
+    "games": 246,
+    "avg_duration_sec": 1126,
     "avg_total_score": 287,
-    "blue_win_rate_pct": 49.4,
-    "red_win_rate_pct": 50.6,
+    "blue_win_rate_pct": 49.6,
+    "red_win_rate_pct": 50.4,
     "top_performers": [
       {
         "sid": "76561198084461653",
@@ -441,11 +441,11 @@
   },
   {
     "map": "terminatria",
-    "games": 103,
-    "avg_duration_sec": 1132,
-    "avg_total_score": 266,
-    "blue_win_rate_pct": 48.5,
-    "red_win_rate_pct": 51.5,
+    "games": 104,
+    "avg_duration_sec": 1133,
+    "avg_total_score": 267,
+    "blue_win_rate_pct": 49,
+    "red_win_rate_pct": 51,
     "top_performers": [
       {
         "sid": "76561198149540641",

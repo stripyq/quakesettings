@@ -2,11 +2,11 @@ name: tenbit
 country: GB
 steamId: "76561197966348358"
 dataSource: player
-hoqCtfRating: -5.036667823791504
-ctfRatingUpdated: "2026-11-10"
-ctfRating: -5.04
-hoqCtfGames: 32
-ctfGames: 32
+hoqCtfRating: 2.764986515045166
+hoqCtfGames: 98
+ctfRatingUpdated: "2026-11-28"
+ctfRating: 2.76
+ctfGames: 98
 lastUpdated: "2026-11-10"
 mouse: logitech-g305-x-superlight
 monitor: samsung-odyssey-oled-g60sd
@@ -39,3 +39,23 @@ zoom: enter
 gpuBrand: AMD
 cpuBrand: AMD
 published: true
+qlrace:
+  mode: 2
+  records: 3
+  wrs: 0
+  medals:
+    gold: 0
+    silver: 0
+    bronze: 0
+  average_rank_pct: 29
+  best_record:
+    map: overkill_race
+    rank: 6
+    total: 32
+    time: 32031
+    rank_pct: 18.8
+  top_maps:
+    - {map: overkill_race, rank: 6, total: 32, time: 32031, rank_pct: 18.8}
+    - {map: actf10, rank: 14, total: 58, time: 13868, rank_pct: 24.1}
+    - {map: df_bardoklick, rank: 11, total: 25, time: 48710, rank_pct: 44}
+  fetched_at: '2026-11-28'

@@ -4,13 +4,13 @@ country: Unknown
 category: tdm
 hoqCtfRating: 11.436339378356934
 hoqCtfGames: 1
-hoqTdmRating: 26.975786209106445
-hoqTdmGames: 1993
+hoqTdmRating: 27.3166561126709
+hoqTdmGames: 2027
 lastUpdated: 2025-01
 duelRating: 1465
 duelRatingUpdated: "2026-01-31"
-tdmRating: 26.98
-tdmRatingUpdated: "2026-11-10"
+tdmRating: 27.32
+tdmRatingUpdated: "2026-11-28"
 ctfRating: 11.44
 ctfRatingUpdated: "2026-04-29"
 dataSource: player
@@ -39,7 +39,7 @@ crosshairColor: Yellow
 gpuBrand: NVIDIA
 cpuBrand: AMD
 ctfGames: 1
-tdmGames: 1993
+tdmGames: 2027
 qlrace: null
 favorite_map: hiddenfortress
 favorite_gametype: Team Deathmatch

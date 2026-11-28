@@ -8,11 +8,11 @@ team2026Shortname: CZE
 country: CZ
 team: Czesnecka
 category: ctf
-hoqCtfRating: 22.076658248901367
-hoqCtfGames: 2151
+hoqCtfRating: 21.314191818237305
+hoqCtfGames: 2198
 lastUpdated: "2026-07-12"
-ctfRating: 22.08
-ctfRatingUpdated: "2026-11-10"
+ctfRating: 21.31
+ctfRatingUpdated: "2026-11-28"
 qllrCtfRating: 14.1
 qllrCtfGames: 27
 
@@ -51,7 +51,7 @@ enemyModel: Keel
 crosshairColor: Pink
 gpuBrand: NVIDIA
 cpuBrand: AMD
-ctfGames: 2151
+ctfGames: 2198
 qlrace:
   mode: 3
   records: 2
