@@ -45,6 +45,8 @@ const mousepadPrefixes: Record<string, string[]> = {
   "LGG Saturn": ["lethal-gaming-gear-saturn"],
   "Razer Gigantus V2": ["razer-gigantus-v2"],
   "Padsmith Temple of Dreams": ["padsmith-temple"],
+  "Pulsar Hyperion": ["pulsar-hyperion", "pulsar-es-hyperion", "lethal-gaming-gear-hyperion"],
+  "Aeperion Chrysolite": ["aeperion-chrysolite"],
 };
 
 function getPlayerCount(name: string): number {
@@ -76,6 +78,9 @@ const mousepadData = [
   { name: "LGG Saturn", surface: "Cloth", speed: "Control", price: "$$", bz: false, tl: true, ju: false },
   { name: "Razer Gigantus V2", surface: "Cloth", speed: "Control", price: "$", bz: false, tl: true, ju: false },
   { name: "Padsmith Temple of Dreams", surface: "Cloth", speed: "Control", price: "$$", bz: false, tl: false, ju: true },
+  // Techless "gear I keep coming back to" (Nov 2026)
+  { name: "Pulsar Hyperion", surface: "Cloth", speed: "Balanced", price: "$$", bz: false, tl: true, ju: false },
+  { name: "Aeperion Chrysolite", surface: "Cloth", speed: "Control", price: "$$", bz: false, tl: true, ju: false },
 ];
 
 // Sort by reviewer count, then by player count
@@ -98,7 +103,7 @@ const schema = {
 <BaseLayout title="Mousepad Recommendations" description="Best mousepads for Quake Live. Speed, control, and hybrid pads recommended by competitive players." schema={schema} ogImage="/images/og/recommendations.jpg">
   <div class="page-header">
     <h1>Mousepad Recommendations</h1>
-    <p>Recommended mousepads from top reviewers (2025)</p>
+    <p>Recommended mousepads from top reviewers (2025-2026)</p>
   </div>
 
   <div class="reviewer-legend">

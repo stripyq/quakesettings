@@ -38,6 +38,16 @@ const mouseSlugMap: Record<string, string> = {
   "MCHOSE A5": "mchose-a5",
   "Asus ROG Harpe Ace 2": "asus-rog-harpe-ace-2",
   "MelGeek Horus": "melgeek-horus",
+  "Pulsar X2N CrazyLight Mini": "pulsar-x2n-crazylight-mini",
+  "VAXEE NP-01 Ergo": "vaxee-np-01-ergo",
+  "Razer Viper V4 Pro": "razer-viper-v4-pro",
+  "VXE R1S": "vxe-r1-s",
+  "Scyrox V6 / V8 / V12": "scyrox-v8",
+  "Teevolution Terra Pro": "teevolution-terra-pro",
+  "Razer Viper V3 Pro SE": "razer-viper-v3-pro-se",
+  "Ninjutso Sora V3": "ninjutso-sora-v3",
+  "Pulsar X2 CrazyLight Mini": "pulsar-x2-crazylight-mini",
+  "Pwnage Ultra Custom Pro Symm 3": "pwnage-ultra-custom-pro-symm-3",
 };
 
 function getPlayerCount(name: string): number {
@@ -91,9 +101,24 @@ const mouseData: Array<{ mouse: string; price: string; dl: boolean; tl: boolean;
   { mouse: "Razer Viper V4 Pro", price: "$$$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
   { mouse: "Rapoo VT3 Max Gen 2", price: "$", dl: true, tl: false, bz: false, ju: false, shape: "Ergonomic", conn: "Wireless" },
   { mouse: "MCHOSE L7 Pro", price: "$$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
-  { mouse: "VXE R1 SE", price: "$", dl: true, tl: false, bz: false, ju: false, shape: "Ergonomic", conn: "Wireless", weight: "57g" },
   { mouse: "MelGeek Horus", price: "$$", dl: true, tl: false, bz: false, ju: false, shape: "Ambidextrous", conn: "Wireless", weight: "49g" },
-  { mouse: "XBAB Tech XA25", price: "$$$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless", weight: "25g" },
+  { mouse: "XBAB Tech XA25", price: "$$$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wired", weight: "25g" },
+  // Diamond Lobby "best mouse for every budget" (Nov 2026). R1S replaces the R1 SE, which he now advises against.
+  { mouse: "VXE R1S", price: "$", dl: true, tl: false, bz: false, ju: false, conn: "Wireless" },
+  { mouse: "Rapoo VT2", price: "$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
+  { mouse: "Rapoo VT7", price: "$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
+  { mouse: "Scyrox V6 / V8 / V12", price: "$$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
+  { mouse: "Teevolution Terra Pro", price: "$$", dl: true, tl: false, bz: false, ju: false, shape: "Ergonomic", conn: "Wireless" },
+  { mouse: "Ninjutso Ten", price: "$$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
+  { mouse: "Razer Viper V3 Pro SE", price: "$$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
+  { mouse: "Ninjutso Sora V3", price: "$$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
+  { mouse: "Lamzu Thorn V2", price: "$$", dl: true, tl: false, bz: false, ju: false, shape: "Ergonomic", conn: "Wireless" },
+  { mouse: "Lamzu Maya X V2", price: "$$", dl: true, tl: false, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
+  // Techless "gear I keep coming back to" (Nov 2026)
+  { mouse: "Pulsar X2 CrazyLight Mini", price: "$$", dl: false, tl: true, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
+  { mouse: "ATK Zero", price: "$", dl: false, tl: true, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
+  { mouse: "Pwnage Trinity CF", price: "$$", dl: false, tl: true, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
+  { mouse: "Pwnage Ultra Custom Pro Symm 3", price: "$$", dl: false, tl: true, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
 ];
 
 // Sort by reviewer count, then by player count

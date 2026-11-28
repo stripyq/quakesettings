@@ -34,6 +34,7 @@ const keyboardSlugMap: Record<string, string[]> = {
   "VXE ATK68": ["vxe-atk68"],
   "NuPhy Halo 65HE": ["nuphy-halo65-he", "nuphy-halo-65he"],
   "Asus ROG Falchion Split": ["asus-rog-falchion-split"],
+  "MCHOSE Ace 68 GT": ["mchose-ace-68-gt"],
 };
 
 function getPlayerCount(name: string): number {
@@ -83,6 +84,8 @@ const keyboardData = [
   { name: "VXE ATK68", price: "$", dl: false, tl: false, ju: true },
   { name: "NuPhy Halo 65HE", price: "$$", dl: false, tl: true, ju: false },
   { name: "Asus ROG Falchion Split", price: "$$$", dl: false, tl: true, ju: false },
+  // Techless "gear I keep coming back to" (Nov 2026)
+  { name: "MCHOSE Ace 68 GT", price: "$$", dl: false, tl: true, ju: false },
 ];
 
 // Sort by reviewer count, then by player count
@@ -105,7 +108,7 @@ const schema = {
 <BaseLayout title="Keyboard Recommendations" description="Best gaming keyboards for Quake Live. Mechanical switches, TKL layouts, and keyboards used by competitive players." schema={schema} ogImage="/images/og/recommendations.jpg">
   <div class="page-header">
     <h1>Keyboard Recommendations</h1>
-    <p>Recommended keyboards from top reviewers (2025)</p>
+    <p>Recommended keyboards from top reviewers (2025-2026)</p>
   </div>
 
   <div class="reviewer-legend">
