@@ -11,6 +11,6 @@
 {"gametype_short":"tdm","map_name":"purgatory","rating":28.5028,"games":97,"win_pct":53.6,"percentile":82},
 {"gametype_short":"tdm","map_name":"hiddenfortress","rating":28.3567,"games":78,"win_pct":53.8,"percentile":79},
 {"gametype_short":"tdm","map_name":"dreadfulplace","rating":27.0598,"games":54,"win_pct":40.7,"percentile":71},
-{"gametype_short":"tdm","map_name":"limbus","rating":26.6795,"games":50,"win_pct":48,"percentile":61},
-{"gametype_short":"tdm","map_name":"ragnarok","rating":23.6986,"games":33,"win_pct":33.3,"percentile":34}
+{"gametype_short":"tdm","map_name":"limbus","rating":26.6795,"games":50,"win_pct":48,"percentile":62},
+{"gametype_short":"tdm","map_name":"ragnarok","rating":23.6986,"games":33,"win_pct":33.3,"percentile":35}
 ]

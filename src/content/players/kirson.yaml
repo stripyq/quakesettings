@@ -9,7 +9,7 @@ team2026: wAnnaBees
 team2026Shortname: wB
 lastUpdated: 2026-02
 ctfRating: 30.84
-ctfGames: 1458
+ctfGames: 1466
 tdmRating: 29.16
 tdmGames: 212
 mouse: logitech-g-pro-x-superlight-ii
@@ -32,8 +32,8 @@ back: s
 left: a
 right: d
 dataSource: player
-hoqCtfRating: 30.843854904174805
-hoqCtfGames: 1458
+hoqCtfRating: 30.835243225097656
+hoqCtfGames: 1466
 hoqTdmRating: 29.156415939331055
 hoqTdmGames: 212
 ctfRatingUpdated: "2026-11-05"
