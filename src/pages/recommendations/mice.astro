@@ -121,13 +121,28 @@ const mouseData: Array<{ mouse: string; price: string; dl: boolean; tl: boolean;
   { mouse: "Pwnage Ultra Custom Pro Symm 3", price: "$$", dl: false, tl: true, bz: false, ju: false, shape: "Symmetrical", conn: "Wireless" },
 ];
 
-// Sort by reviewer count, then by player count
-const sortedMice = mouseData.sort((a, b) => {
-  const aReviewers = (a.dl ? 1 : 0) + (a.tl ? 1 : 0) + (a.bz ? 1 : 0) + (a.ju ? 1 : 0);
-  const bReviewers = (b.dl ? 1 : 0) + (b.tl ? 1 : 0) + (b.bz ? 1 : 0) + (b.ju ? 1 : 0);
-  if (bReviewers !== aReviewers) return bReviewers - aReviewers;
-  return getPlayerCount(b.mouse) - getPlayerCount(a.mouse);
-});
+const reviewerCount = (m: { dl: boolean; tl: boolean; bz: boolean; ju: boolean }) =>
+  (m.dl ? 1 : 0) + (m.tl ? 1 : 0) + (m.bz ? 1 : 0) + (m.ju ? 1 : 0);
+
+// Default view: grouped by price tier; inside a tier by reviewer count, then player count, then name.
+const tiers = [
+  { key: "$", label: "Budget", hint: "up to about $50" },
+  { key: "$$", label: "Mid-range", hint: "about $60 to $140" },
+  { key: "$$$", label: "Premium", hint: "about $150 and up" },
+];
+const groupedMice = tiers.map((t, i) => ({
+  ...t,
+  index: i,
+  mice: mouseData
+    .filter(m => m.price === t.key)
+    .sort((a, b) =>
+      reviewerCount(b) - reviewerCount(a) ||
+      getPlayerCount(b.mouse) - getPlayerCount(a.mouse) ||
+      a.mouse.localeCompare(b.mouse)),
+}));
+
+// "Ambidextrous" and "Symmetrical" are the same thing for filtering.
+const shapeGroup = (shape?: string) => (shape === 'Ergonomic' ? 'ergo' : shape ? 'symm' : '');
 
 const schema = {
   "@context": "https://schema.org",
@@ -144,25 +159,35 @@ const schema = {
     <p>Recommended mice from top reviewers (2025-2026)</p>
   </div>
 
-  <div class="reviewer-legend">
-    <span class="legend-item"><span class="badge dl">DL</span> Diamond Lobby</span>
-    <span class="legend-item"><span class="badge tl">TL</span> Techless</span>
-    <span class="legend-item"><span class="badge bz">BZ</span> Boardzy</span>
-    <span class="legend-item"><span class="badge ju">JU</span> jakeu</span>
-  </div>
-
-  <div class="price-legend">
-    <span>$ = Budget</span>
-    <span>$$ = Mid-range</span>
-    <span>$$$ = Premium</span>
+  <div class="filters" id="rec-filters">
+    <div class="filter-row">
+      <span class="filter-label">Picked by</span>
+      <button type="button" class="chip rev" data-filter="rev" data-value="dl" aria-pressed="false"><span class="badge dl">DL</span> Diamond Lobby</button>
+      <button type="button" class="chip rev" data-filter="rev" data-value="tl" aria-pressed="false"><span class="badge tl">TL</span> Techless</button>
+      <button type="button" class="chip rev" data-filter="rev" data-value="bz" aria-pressed="false"><span class="badge bz">BZ</span> Boardzy</button>
+      <button type="button" class="chip rev" data-filter="rev" data-value="ju" aria-pressed="false"><span class="badge ju">JU</span> jakeu</button>
+    </div>
+    <div class="filter-row">
+      <span class="filter-label">Price</span>
+      {tiers.map((t, i) => (
+        <button type="button" class="chip" data-filter="tier" data-value={String(i)} aria-pressed="false" title={t.hint}>{t.key} {t.label}</button>
+      ))}
+      <span class="filter-label second">Shape</span>
+      <button type="button" class="chip" data-filter="shape" data-value="symm" aria-pressed="false">Symmetrical</button>
+      <button type="button" class="chip" data-filter="shape" data-value="ergo" aria-pressed="false">Ergonomic</button>
+    </div>
+    <div class="filter-row status">
+      <span id="rec-count" aria-live="polite">{mouseData.length} mice</span>
+      <button type="button" class="link-btn" id="rec-reset" hidden>Reset filters and sorting</button>
+    </div>
   </div>
 
   <div class="table-container">
     <table class="rec-table reviewer-table" id="rec-table">
       <thead>
         <tr>
-          <th>Mouse</th>
-          <th class="num">Price</th>
+          <th class="sortable" data-sort="name" data-type="str">Mouse</th>
+          <th class="sortable num" data-sort="tier" data-type="num">Price</th>
           <th class="sortable" data-sort="shape" data-type="str">Shape</th>
           <th class="sortable" data-sort="conn" data-type="str">Conn</th>
           <th class="sortable num" data-sort="weight" data-type="num">Weight</th>
@@ -170,16 +195,28 @@ const schema = {
           <th class="rev-col">TL</th>
           <th class="rev-col">BZ</th>
           <th class="rev-col">JU</th>
-          <th class="num">Players</th>
+          <th class="sortable num" data-sort="players" data-type="num" data-first="desc">Players</th>
         </tr>
       </thead>
       <tbody>
-        {sortedMice.map(m => {
+        {groupedMice.map(g => (
+          <>
+            <tr class="group-row" data-group={g.index}>
+              <td colspan="10"><span class="group-name">{g.label}</span> <span class="group-price">{g.key}</span> <span class="group-hint">{g.hint}</span></td>
+            </tr>
+            {g.mice.map(m => {
           const playerCount = getPlayerCount(m.mouse);
           const slug = mouseSlugMap[m.mouse];
           const spec = getSpecs(m);
           return (
             <tr
+              class="mouse-row"
+              data-name={m.mouse}
+              data-tier={g.index}
+              data-players={playerCount}
+              data-recs={reviewerCount(m)}
+              data-rev={[m.dl && 'dl', m.tl && 'tl', m.bz && 'bz', m.ju && 'ju'].filter(Boolean).join(' ')}
+              data-shapegroup={shapeGroup(spec.shape)}
               data-shape={spec.shape || ''}
               data-conn={spec.conn || ''}
               data-weight={weightSortVal(spec.weight)}
@@ -210,6 +247,8 @@ const schema = {
             </tr>
           );
         })}
+          </>
+        ))}
       </tbody>
     </table>
   </div>
@@ -220,29 +259,85 @@ const schema = {
 </BaseLayout>
 
 <style>
-  .reviewer-legend {
+  .filters {
     display: flex;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    margin-bottom: 1rem;
-    padding: 1rem;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-bottom: 1.25rem;
+    padding: 0.9rem 1rem;
     background: var(--bg-secondary, #12121a);
     border-radius: var(--radius-md);
   }
 
-  .legend-item {
+  .filter-row {
     display: flex;
     align-items: center;
     gap: 0.5rem;
+    flex-wrap: wrap;
     font-size: 0.875rem;
+  }
+
+  .filter-label {
+    min-width: 4.5rem;
+    color: var(--text-secondary, #888);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  .filter-label.second {
+    min-width: 0;
+    margin-left: 1rem;
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.65rem;
+    border: 1px solid var(--border-color, #2a2a3a);
+    border-radius: 999px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-size: 0.8125rem;
+    cursor: pointer;
+  }
+
+  .chip:hover {
+    border-color: var(--accent-primary, #ff6b35);
+  }
+
+  .chip[aria-pressed="true"] {
+    border-color: var(--accent-primary, #ff6b35);
+    background: rgba(255, 107, 53, 0.15);
+  }
+
+  .filter-row.status {
+    justify-content: space-between;
+    color: var(--text-secondary, #888);
+    font-size: 0.8125rem;
+  }
+
+  .link-btn {
+    border: 0;
+    background: none;
+    padding: 0;
+    color: var(--accent-primary, #ff6b35);
+    font: inherit;
+    cursor: pointer;
+  }
+
+  .link-btn:hover {
+    text-decoration: underline;
   }
 
   .badge {
     display: inline-block;
-    padding: 0.25rem 0.5rem;
+    padding: 0.15rem 0.4rem;
     border-radius: var(--radius-sm);
     font-weight: 600;
-    font-size: 0.75rem;
+    font-size: 0.6875rem;
   }
 
   .badge.dl { background: #4a9eff; color: #000; }
@@ -250,12 +345,54 @@ const schema = {
   .badge.bz { background: #ffd93d; color: #000; }
   .badge.ju { background: #6bcb77; color: #000; }
 
-  .price-legend {
-    display: flex;
-    gap: 1.5rem;
-    margin-bottom: 1.5rem;
-    font-size: 0.875rem;
+  /* Price tier headings inside the table; hidden while a column sort is active */
+  .reviewer-table tr.group-row td {
+    padding-top: 1.25rem;
+    background: var(--bg-primary, #0a0a0f);
+    border-bottom: 1px solid var(--accent-primary, #ff6b35);
+    text-align: left;
+  }
+
+  .group-name {
+    font-weight: 700;
+    font-size: 1rem;
+  }
+
+  .group-price {
+    color: var(--accent-primary, #ff6b35);
+    font-weight: 600;
+    margin-left: 0.25rem;
+  }
+
+  .group-hint {
+    margin-left: 0.75rem;
     color: var(--text-secondary, #888);
+    font-size: 0.8125rem;
+  }
+
+  .reviewer-table tr[hidden] {
+    display: none;
+  }
+
+  .reviewer-table th[data-sort="name"] {
+    text-align: left;
+  }
+
+  @media (max-width: 768px) {
+    .reviewer-table tr.group-row {
+      border: 0;
+      background: none;
+      padding: 0.5rem 0 0;
+      margin-bottom: 0.5rem;
+    }
+
+    .reviewer-table tr.group-row td::before {
+      content: none;
+    }
+
+    .filter-label.second {
+      margin-left: 0;
+    }
   }
 
   /* Table layout, mobile stacking and the player dropdown are shared in global.css (.reviewer-table) */
@@ -287,26 +424,96 @@ const schema = {
 
 <script>
   const table = document.getElementById('rec-table');
-  if (table) {
-    const headers = table.querySelectorAll('th.sortable');
+  const filtersEl = document.getElementById('rec-filters');
+  if (table && filtersEl) {
     const tbody = table.querySelector('tbody');
+    const headers = Array.from(table.querySelectorAll('th.sortable'));
+    const chips = Array.from(filtersEl.querySelectorAll('.chip'));
+    const countEl = document.getElementById('rec-count');
+    const resetBtn = document.getElementById('rec-reset');
+    const allRows = Array.from(tbody.querySelectorAll('tr'));
+    const groupRows = allRows.filter(r => r.classList.contains('group-row'));
+    const mouseRows = allRows.filter(r => r.classList.contains('mouse-row'));
+    // Server-rendered order: tier headings with their mice underneath
+    const defaultOrder = allRows.slice();
+    let sortKey = null;
+    let sortDir = 1;
+
+    const active = name => chips
+      .filter(c => c.dataset.filter === name && c.getAttribute('aria-pressed') === 'true')
+      .map(c => c.dataset.value);
+
+    function matches(row) {
+      const revs = active('rev');
+      const tierSel = active('tier');
+      const shapeSel = active('shape');
+      const rowRevs = (row.dataset.rev || '').split(' ');
+      // Reviewers combine with AND (picked by all selected); tiers and shapes with OR.
+      if (revs.length && !revs.every(r => rowRevs.includes(r))) return false;
+      if (tierSel.length && !tierSel.includes(row.dataset.tier)) return false;
+      if (shapeSel.length && !shapeSel.includes(row.dataset.shapegroup)) return false;
+      return true;
+    }
+
+    function render() {
+      let shown = 0;
+      mouseRows.forEach(r => {
+        const ok = matches(r);
+        r.hidden = !ok;
+        if (ok) shown++;
+      });
+
+      if (sortKey) {
+        const type = headers.find(h => h.dataset.sort === sortKey).dataset.type;
+        const sorted = mouseRows.slice().sort((a, b) => {
+          const av = a.dataset[sortKey] || '';
+          const bv = b.dataset[sortKey] || '';
+          const cmp = type === 'num' ? parseFloat(av) - parseFloat(bv) : av.localeCompare(bv);
+          return cmp * sortDir || a.dataset.name.localeCompare(b.dataset.name);
+        });
+        groupRows.forEach(g => { g.hidden = true; });
+        sorted.forEach(r => tbody.appendChild(r));
+      } else {
+        defaultOrder.forEach(r => tbody.appendChild(r));
+        groupRows.forEach(g => {
+          g.hidden = !mouseRows.some(r => !r.hidden && r.dataset.tier === g.dataset.group);
+        });
+      }
+
+      const total = mouseRows.length;
+      countEl.textContent = shown === total ? `${total} mice` : `Showing ${shown} of ${total} mice`;
+      const filtered = chips.some(c => c.getAttribute('aria-pressed') === 'true');
+      resetBtn.hidden = !(filtered || sortKey);
+    }
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        chip.setAttribute('aria-pressed', chip.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+        render();
+      });
+    });
+
     headers.forEach(th => {
       th.addEventListener('click', () => {
         const key = th.dataset.sort;
-        const type = th.dataset.type;
-        const isAsc = th.classList.contains('asc');
+        if (sortKey === key) {
+          sortDir = -sortDir;
+        } else {
+          sortKey = key;
+          sortDir = th.dataset.first === 'desc' ? -1 : 1;
+        }
         headers.forEach(h => h.classList.remove('asc', 'desc'));
-        th.classList.add(isAsc ? 'desc' : 'asc');
-        const dir = isAsc ? -1 : 1;
-        const rows = Array.from(tbody.querySelectorAll('tr'));
-        rows.sort((a, b) => {
-          const av = a.dataset[key] || '';
-          const bv = b.dataset[key] || '';
-          if (type === 'num') return (parseFloat(av) - parseFloat(bv)) * dir;
-          return av.localeCompare(bv) * dir;
-        });
-        rows.forEach(r => tbody.appendChild(r));
+        th.classList.add(sortDir === 1 ? 'asc' : 'desc');
+        render();
       });
+    });
+
+    resetBtn.addEventListener('click', () => {
+      chips.forEach(c => c.setAttribute('aria-pressed', 'false'));
+      headers.forEach(h => h.classList.remove('asc', 'desc'));
+      sortKey = null;
+      sortDir = 1;
+      render();
     });
   }
 </script>
