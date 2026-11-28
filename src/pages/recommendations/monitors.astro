@@ -138,13 +138,14 @@ const monitorData = [
   { name: "ViewSonic XG2431", price: "$", mu: false, ot: false, tft: false, rt: false, tl: true },
 ];
 
-// Quake is a refresh-rate game: default order is fastest mode first, then reviewer count, then player count.
+// Default order: screen size (small to large), then price tier (cheap to expensive), then fastest mode first.
 const reviewerCount = (m: { mu: boolean; ot: boolean; tft: boolean; rt: boolean; tl: boolean }) =>
   (m.mu ? 1 : 0) + (m.ot ? 1 : 0) + (m.tft ? 1 : 0) + (m.rt ? 1 : 0) + (m.tl ? 1 : 0);
 const sortedMonitors = monitorData.sort((a, b) =>
+  sizeSortVal(getMonitorData(a.name)) - sizeSortVal(getMonitorData(b.name)) ||
+  a.price.length - b.price.length ||
   hzSortVal(getMonitorData(b.name)) - hzSortVal(getMonitorData(a.name)) ||
-  reviewerCount(b) - reviewerCount(a) ||
-  getPlayerCount(b.name) - getPlayerCount(a.name));
+  reviewerCount(b) - reviewerCount(a));
 
 const schema = {
   "@context": "https://schema.org",
@@ -158,7 +159,7 @@ const schema = {
 <BaseLayout title="Monitor Recommendations" description="Best gaming monitors for Quake Live. High refresh rate displays from 240Hz to 720Hz used by competitive players." schema={schema} ogImage="/images/og/recommendations.jpg">
   <div class="page-header">
     <h1>Monitor Recommendations</h1>
-    <p>Recommended monitors from top reviewers (2025-2026), fastest first</p>
+    <p>Recommended monitors from top reviewers (2025-2026), by size, then price</p>
   </div>
 
   <div class="reviewer-legend">
@@ -181,7 +182,7 @@ const schema = {
       <thead>
         <tr>
           <th>Monitor</th>
-          <th class="num">Price</th>
+          <th class="sortable num" data-sort="price" data-type="num">Price</th>
           <th class="sortable num" data-sort="size" data-type="num">Size</th>
           <th class="sortable" data-sort="res" data-type="str">Res</th>
           <th class="sortable num" data-sort="hz" data-type="num">Hz</th>
@@ -201,6 +202,7 @@ const schema = {
           const md = getMonitorData(m.name);
           return (
             <tr
+              data-price={m.price.length}
               data-size={sizeSortVal(md)}
               data-res={fmtRes(md)}
               data-hz={hzSortVal(md)}
