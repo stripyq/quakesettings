@@ -6,13 +6,13 @@
   "startTs": 1790812800000,
   "endTs": "Infinity",
   "source": "hoqstats.vercel.app via public/data/archive (sync-hoqstats-archive.cjs)",
-  "generatedAt": "2026-11-10T17:40:40.715Z",
+  "generatedAt": "2026-11-28T11:54:51.365Z",
   "matches": {
-    "ctf": 541,
-    "tdm": 56
+    "ctf": 750,
+    "tdm": 107
   },
   "players": {
-    "ctf": 103,
-    "tdm": 55
+    "ctf": 111,
+    "tdm": 61
   }
 }

@@ -1,9 +1,9 @@
 [
-{"gametype_short":"ctf","map_name":"courtyard","rating":33.2235,"games":15,"win_pct":73.3,"percentile":97},
-{"gametype_short":"ctf","map_name":"shiningforces","rating":32.463,"games":12,"win_pct":66.7,"percentile":94},
-{"gametype_short":"ctf","map_name":"infinity","rating":26.4242,"games":65,"win_pct":53.8,"percentile":65},
-{"gametype_short":"ctf","map_name":"ironworks","rating":24.6315,"games":86,"win_pct":52.3,"percentile":52},
-{"gametype_short":"ctf","map_name":"troubledwaters","rating":22.3351,"games":29,"win_pct":41.4,"percentile":18},
-{"gametype_short":"ctf","map_name":"q3wcp9","rating":20.673,"games":88,"win_pct":45.5,"percentile":26},
-{"gametype_short":"ctf","map_name":"japanesecastles","rating":19.2875,"games":103,"win_pct":41.7,"percentile":27}
+{"gametype_short":"ctf","map_name":"courtyard","rating":33.6536,"games":16,"win_pct":75,"percentile":97},
+{"gametype_short":"ctf","map_name":"shiningforces","rating":31.4736,"games":13,"win_pct":61.5,"percentile":91},
+{"gametype_short":"ctf","map_name":"infinity","rating":25.5045,"games":72,"win_pct":51.4,"percentile":57},
+{"gametype_short":"ctf","map_name":"ironworks","rating":24.9768,"games":96,"win_pct":53.1,"percentile":57},
+{"gametype_short":"ctf","map_name":"troubledwaters","rating":24.0956,"games":32,"win_pct":46.9,"percentile":34},
+{"gametype_short":"ctf","map_name":"q3wcp9","rating":21.5072,"games":96,"win_pct":47.9,"percentile":31},
+{"gametype_short":"ctf","map_name":"japanesecastles","rating":18.9171,"games":113,"win_pct":40.7,"percentile":24}
 ]

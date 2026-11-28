@@ -5,16 +5,16 @@ qlstatsNick: ""
 country: CH
 team: ""
 category: ctf
-hoqCtfRating: 9.436363220214844
-hoqCtfGames: 6895
+hoqCtfRating: 8.961579322814941
+hoqCtfGames: 6927
 hoqTdmRating: 16.724321365356445
 hoqTdmGames: 807
 lastUpdated: 2025-01
 duelRatingUpdated: ""
 tdmRating: 16.72
 tdmRatingUpdated: "2026-07-04"
-ctfRating: 9.44
-ctfRatingUpdated: "2026-11-10"
+ctfRating: 8.96
+ctfRatingUpdated: "2026-11-28"
 dataSource: player
 source: ""
 sourceUrl: ""
@@ -48,7 +48,7 @@ enemyModel: Keel
 crosshairColor: Pink
 gpuBrand: NVIDIA
 cpuBrand: Intel
-ctfGames: 6895
+ctfGames: 6927
 tdmGames: 807
 qlrace:
   mode: 2

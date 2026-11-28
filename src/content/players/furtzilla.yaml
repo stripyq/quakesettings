@@ -4,11 +4,11 @@ country: Unknown
 category: tdm
 hoqCtfRating: 22.545732498168945
 hoqCtfGames: 176
-hoqTdmRating: 25.345558166503906
-hoqTdmGames: 2197
+hoqTdmRating: 25.491283416748047
+hoqTdmGames: 2206
 lastUpdated: 2025-01
-tdmRating: 25.35
-tdmRatingUpdated: "2026-11-05"
+tdmRating: 25.49
+tdmRatingUpdated: "2026-11-28"
 ctfRating: 22.55
 ctfRatingUpdated: "2026-04-29"
 dataSource: player
@@ -37,7 +37,7 @@ crosshairColor: Yellow
 gpuBrand: NVIDIA
 cpuBrand: AMD
 ctfGames: 176
-tdmGames: 2197
+tdmGames: 2206
 qlrace: null
 favorite_map: purgatory
 favorite_gametype: Team Deathmatch

@@ -4,13 +4,13 @@
 {"gametype_short":"ctf","map_name":"ironworks","rating":29.5362,"games":150,"win_pct":56.7,"percentile":87},
 {"gametype_short":"ctf","map_name":"pillbox","rating":28.3972,"games":17,"win_pct":58.8,"percentile":69},
 {"gametype_short":"ctf","map_name":"q3wcp9","rating":25.8411,"games":137,"win_pct":51.8,"percentile":69},
-{"gametype_short":"ctf","map_name":"japanesecastles","rating":23.5897,"games":165,"win_pct":43,"percentile":56},
-{"gametype_short":"ctf","map_name":"infinity","rating":23.5175,"games":95,"win_pct":38.9,"percentile":38},
+{"gametype_short":"ctf","map_name":"japanesecastles","rating":23.5897,"games":165,"win_pct":43,"percentile":57},
+{"gametype_short":"ctf","map_name":"infinity","rating":23.5175,"games":95,"win_pct":38.9,"percentile":39},
 {"gametype_short":"ctf","map_name":"spidercrossings","rating":20.4541,"games":17,"win_pct":35.3,"percentile":9},
 {"gametype_short":"ctf","map_name":"shiningforces","rating":18.0556,"games":24,"win_pct":33.3,"percentile":4},
 {"gametype_short":"tdm","map_name":"purgatory","rating":30.3933,"games":26,"win_pct":57.7,"percentile":90},
 {"gametype_short":"tdm","map_name":"limbus","rating":28.5319,"games":15,"win_pct":60,"percentile":78},
-{"gametype_short":"tdm","map_name":"deepinside","rating":25.6597,"games":21,"win_pct":57.1,"percentile":51},
+{"gametype_short":"tdm","map_name":"deepinside","rating":25.6597,"games":21,"win_pct":57.1,"percentile":52},
 {"gametype_short":"tdm","map_name":"hiddenfortress","rating":25.5164,"games":25,"win_pct":48,"percentile":58},
 {"gametype_short":"tdm","map_name":"dreadfulplace","rating":25.2612,"games":25,"win_pct":52,"percentile":56}
 ]
