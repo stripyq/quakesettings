@@ -24,23 +24,16 @@ players.forEach(p => {
 
 // Map recommendation names to hardware slugs
 const monitorSlugMap: Record<string, string[]> = {
-  "Asus ROG Swift PG27AQDP": ["asus-rog-swift-pg27aqdp"],
-  "Asus ROG Swift PG27AQWP-W": ["asus-pg27aqwp-w", "asus-rog-swift-pg27aqwp"],
-  "Asus ROG Swift OLED PG259QWS Ace": ["asus-rog-swift-oled-pg259qws-ace"],
+  "Asus PG27AQWP-W": ["asus-pg27aqwp-w", "asus-rog-swift-pg27aqwp"],
+  "Asus PG259QWS Ace": ["asus-rog-swift-oled-pg259qws-ace"],
   "LG 27GX790B": ["lg-ultragear-27gx790b"],
-  "MSI MAG 272QP X50 / MPG 271QR X50": ["msi-mag-272qp-qd-oled-x50"],
-  "G-Sync Pulsar 360Hz (Asus XG27AQNGV / MSI MPG 272QRF X36)": ["asus-rog-strix-pulsar-xg27aqngv", "msi-mpg-272qrf-x36"],
-  "Asus ROG Strix XG32UQWMS": ["asus-rog-strix-oled-xg32uqwms"],
-  "Gigabyte Aorus Elite FO32U24G": ["gigabyte-aorus-elite-fo32u24g"],
-  "Asus ROG Swift PG32UCWM": ["asus-rog-swift-oled-pg32ucwm"],
-  "Gigabyte MO27Q28GR / MO27Q28G": ["gigabyte-mo27q28gr", "gigabyte-mo27q28g"],
-  "Dell Alienware AW2725D": ["dell-alienware-aw2725d"],
+  "MSI MAG 272QP X50": ["msi-mag-272qp-qd-oled-x50"],
+  "Asus XG27AQNGV (Pulsar)": ["asus-rog-strix-pulsar-xg27aqngv"],
+  "Asus XG32UQWMS": ["asus-rog-strix-oled-xg32uqwms"],
+  "Gigabyte MO27Q28GR": ["gigabyte-mo27q28gr", "gigabyte-mo27q28g"],
   "Dell Alienware AW2726DM": ["dell-alienware-aw2726dm"],
-  "HyperX Omen 27Q": ["hyperx-omen-27q"],
   "BenQ Zowie XL2586X+": ["benq-zowie-xl2586x"],
   "Alienware AW2725DF": ["alienware-aw2725df", "dell-alienware-aw2725df"],
-  "MSI MAG 271QPX": ["msi-mag-271qpx"],
-  "LG 27GS95QE": ["lg-27gs95qe", "lg-ultragear-27gs95qe"],
   "ViewSonic XG2431": ["viewsonic-xg2431"],
 };
 
@@ -117,25 +110,20 @@ function sizeSortVal(data: any): number {
   return parseFloat(data.size) || 0;
 }
 
+// One model per row. Where reviewers recommend sibling models on the same panel
+// (MSI MPG 271QR X50, Gigabyte MO27Q28G matte, MSI MPG 272QRF X36 Pulsar), the row is the one they name first.
 const monitorData = [
-  { name: "Asus ROG Swift OLED PG259QWS Ace", price: "$$$$", mu: false, ot: true, tft: false, rt: false, tl: false },
-  { name: "Asus ROG Swift PG27AQWP-W", price: "$$$$", mu: true, ot: true, tft: true, rt: true, tl: false },
-  { name: "LG 27GX790B", price: "$$$$", mu: false, ot: false, tft: false, rt: true, tl: false },
-  { name: "BenQ Zowie XL2586X+", price: "$$$", mu: true, ot: false, tft: false, rt: true, tl: false },
-  { name: "MSI MAG 272QP X50 / MPG 271QR X50", price: "$$$", mu: true, ot: false, tft: true, rt: false, tl: false },
-  { name: "Asus ROG Swift PG27AQDP", price: "$$$$", mu: true, ot: false, tft: false, rt: true, tl: false },
-  { name: "Asus ROG Strix XG32UQWMS", price: "$$$", mu: true, ot: false, tft: true, rt: false, tl: true },
-  { name: "Gigabyte Aorus Elite FO32U24G", price: "$$$", mu: true, ot: false, tft: false, rt: false, tl: false },
-  { name: "Asus ROG Swift PG32UCWM", price: "$$$$", mu: false, ot: true, tft: true, rt: false, tl: false },
-  { name: "G-Sync Pulsar 360Hz (Asus XG27AQNGV / MSI MPG 272QRF X36)", price: "$$", mu: true, ot: false, tft: false, rt: false, tl: false },
-  { name: "Alienware AW2725DF", price: "$$$", mu: false, ot: true, tft: false, rt: true, tl: false },
-  { name: "MSI MAG 271QPX", price: "$$", mu: false, ot: false, tft: false, rt: false, tl: true },
-  { name: "Gigabyte MO27Q28GR / MO27Q28G", price: "$$", mu: true, ot: false, tft: true, rt: false, tl: false },
-  { name: "Dell Alienware AW2725D", price: "$$", mu: true, ot: false, tft: false, rt: false, tl: false },
-  { name: "Dell Alienware AW2726DM", price: "$", mu: true, ot: false, tft: false, rt: true, tl: false },
-  { name: "HyperX Omen 27Q", price: "$$", mu: false, ot: false, tft: false, rt: true, tl: false },
-  { name: "LG 27GS95QE", price: "$$$$", mu: false, ot: false, tft: false, rt: false, tl: true },
   { name: "ViewSonic XG2431", price: "$", mu: false, ot: false, tft: false, rt: false, tl: true },
+  { name: "BenQ Zowie XL2586X+", price: "$$$", mu: true, ot: false, tft: false, rt: true, tl: false },
+  { name: "Asus PG259QWS Ace", price: "$$$$", mu: false, ot: true, tft: false, rt: false, tl: false },
+  { name: "Dell Alienware AW2726DM", price: "$", mu: true, ot: false, tft: false, rt: true, tl: false },
+  { name: "Asus XG27AQNGV (Pulsar)", price: "$$", mu: true, ot: false, tft: false, rt: false, tl: false },
+  { name: "Gigabyte MO27Q28GR", price: "$$", mu: true, ot: false, tft: true, rt: false, tl: false },
+  { name: "MSI MAG 272QP X50", price: "$$$", mu: true, ot: false, tft: true, rt: false, tl: false },
+  { name: "Alienware AW2725DF", price: "$$$", mu: false, ot: true, tft: false, rt: true, tl: false },
+  { name: "Asus PG27AQWP-W", price: "$$$$", mu: true, ot: true, tft: true, rt: true, tl: false },
+  { name: "LG 27GX790B", price: "$$$$", mu: false, ot: false, tft: false, rt: true, tl: false },
+  { name: "Asus XG32UQWMS", price: "$$$", mu: true, ot: false, tft: true, rt: false, tl: true },
 ];
 
 // Default order: screen size (small to large), then price tier (cheap to expensive), then fastest mode first.
@@ -289,19 +277,22 @@ const schema = {
 
   /* Table layout, mobile stacking and the player dropdown are shared in global.css (.reviewer-table) */
   /* Monitor, Price, Size, Res, Hz, Panel, Coating, five reviewers, Players */
-  .reviewer-table th:nth-child(1) { width: 17%; }
-  .reviewer-table th:nth-child(2) { width: 7%; }
-  .reviewer-table th:nth-child(3) { width: 7%; }
+  @media (min-width: 769px) {
+    .reviewer-table td.monitor-name { white-space: nowrap; }
+  }
+  .reviewer-table th:nth-child(1) { width: 24%; }
+  .reviewer-table th:nth-child(2) { width: 6%; }
+  .reviewer-table th:nth-child(3) { width: 6%; }
   .reviewer-table th:nth-child(4) { width: 10%; }
-  .reviewer-table th:nth-child(5) { width: 9%; }
-  .reviewer-table th:nth-child(6) { width: 9%; }
-  .reviewer-table th:nth-child(7) { width: 11%; }
+  .reviewer-table th:nth-child(5) { width: 11%; }
+  .reviewer-table th:nth-child(6) { width: 8%; }
+  .reviewer-table th:nth-child(7) { width: 8%; }
   .reviewer-table th:nth-child(8) { width: 4%; }
   .reviewer-table th:nth-child(9) { width: 4%; }
   .reviewer-table th:nth-child(10) { width: 4%; }
   .reviewer-table th:nth-child(11) { width: 4%; }
   .reviewer-table th:nth-child(12) { width: 4%; }
-  .reviewer-table th:nth-child(13) { width: 10%; }
+  .reviewer-table th:nth-child(13) { width: 7%; }
 
   .back-link {
     margin-top: 2rem;
