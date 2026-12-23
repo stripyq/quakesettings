@@ -1,8 +1,8 @@
 [
 {"gametype_short":"ctf","map_name":"pillbox","rating":36.7162,"games":12,"win_pct":83.3,"percentile":99},
-{"gametype_short":"ctf","map_name":"infinity","rating":30.7004,"games":52,"win_pct":63.5,"percentile":93},
+{"gametype_short":"ctf","map_name":"infinity","rating":30.7004,"games":52,"win_pct":63.5,"percentile":94},
 {"gametype_short":"ctf","map_name":"shiningforces","rating":27.475,"games":12,"win_pct":66.7,"percentile":68},
-{"gametype_short":"ctf","map_name":"troubledwaters","rating":26.528,"games":36,"win_pct":52.8,"percentile":56},
+{"gametype_short":"ctf","map_name":"troubledwaters","rating":26.528,"games":36,"win_pct":52.8,"percentile":55},
 {"gametype_short":"ctf","map_name":"q3wcp9","rating":24.3368,"games":90,"win_pct":53.3,"percentile":58},
 {"gametype_short":"ctf","map_name":"ironworks","rating":22.8803,"games":67,"win_pct":43.3,"percentile":39},
 {"gametype_short":"ctf","map_name":"japanesecastles","rating":22.8304,"games":94,"win_pct":48.9,"percentile":50},
@@ -12,9 +12,9 @@
 {"gametype_short":"tdm","map_name":"limbus","rating":29.3191,"games":221,"win_pct":56.6,"percentile":84},
 {"gametype_short":"tdm","map_name":"hiddenfortress","rating":28.9733,"games":390,"win_pct":53.6,"percentile":84},
 {"gametype_short":"tdm","map_name":"intervention","rating":28.3298,"games":13,"win_pct":46.2,"percentile":63},
-{"gametype_short":"tdm","map_name":"purgatory","rating":27.8368,"games":414,"win_pct":50.7,"percentile":78},
+{"gametype_short":"tdm","map_name":"purgatory","rating":27.8368,"games":414,"win_pct":50.7,"percentile":79},
 {"gametype_short":"tdm","map_name":"terminatria","rating":26.8739,"games":11,"win_pct":54.5,"percentile":58},
-{"gametype_short":"tdm","map_name":"ragnarok","rating":26.8481,"games":143,"win_pct":49,"percentile":62},
+{"gametype_short":"tdm","map_name":"ragnarok","rating":26.8481,"games":143,"win_pct":49,"percentile":63},
 {"gametype_short":"tdm","map_name":"grimdungeons","rating":26.762,"games":54,"win_pct":53.7,"percentile":53},
 {"gametype_short":"tdm","map_name":"campgrounds","rating":21.5648,"games":31,"win_pct":48.4,"percentile":23},
 {"gametype_short":"tdm","map_name":"tornado","rating":19.9829,"games":15,"win_pct":40,"percentile":14}

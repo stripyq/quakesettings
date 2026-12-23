@@ -1,7 +1,7 @@
 [
   {
     "map": "purgatory",
-    "games": 5457,
+    "games": 5477,
     "avg_duration_sec": 1178,
     "avg_total_score": 288,
     "blue_win_rate_pct": 49.6,
@@ -26,22 +26,22 @@
         "avg_frags": 54.7
       },
       {
-        "sid": "76561198405968967",
-        "nick": "wisegenie",
-        "games": 3,
-        "avg_frags": 54.7
-      },
-      {
         "sid": "76561198088925347",
         "nick": "CUBA lumi",
         "games": 132,
         "avg_frags": 51.8
+      },
+      {
+        "sid": "76561198405968967",
+        "nick": "wisegenie",
+        "games": 4,
+        "avg_frags": 51.5
       }
     ]
   },
   {
     "map": "hiddenfortress",
-    "games": 4731,
+    "games": 4741,
     "avg_duration_sec": 1147,
     "avg_total_score": 378,
     "blue_win_rate_pct": 50.1,
@@ -81,7 +81,7 @@
   },
   {
     "map": "dreadfulplace",
-    "games": 3760,
+    "games": 3777,
     "avg_duration_sec": 1158,
     "avg_total_score": 301,
     "blue_win_rate_pct": 50.3,
@@ -121,8 +121,8 @@
   },
   {
     "map": "limbus",
-    "games": 3084,
-    "avg_duration_sec": 1170,
+    "games": 3089,
+    "avg_duration_sec": 1171,
     "avg_total_score": 300,
     "blue_win_rate_pct": 51.1,
     "red_win_rate_pct": 48.9,
@@ -161,10 +161,10 @@
   },
   {
     "map": "ragnarok",
-    "games": 2176,
+    "games": 2179,
     "avg_duration_sec": 1157,
     "avg_total_score": 300,
-    "blue_win_rate_pct": 48.8,
+    "blue_win_rate_pct": 48.7,
     "red_win_rate_pct": 51.2,
     "top_performers": [
       {
@@ -201,8 +201,8 @@
   },
   {
     "map": "deepinside",
-    "games": 1117,
-    "avg_duration_sec": 1157,
+    "games": 1121,
+    "avg_duration_sec": 1158,
     "avg_total_score": 258,
     "blue_win_rate_pct": 49.2,
     "red_win_rate_pct": 50.8,

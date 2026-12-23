@@ -1,14 +1,14 @@
 [
   {
     "map": "japanesecastles",
-    "games": 7584,
-    "pct_of_total": 26.6,
+    "games": 7691,
+    "pct_of_total": 26.5,
     "avg_duration_sec": 1239,
     "avg_total_score": 5,
     "blue_win_rate_pct": 50.1,
     "red_win_rate_pct": 49.9,
     "top_performer_metric": "win_rate",
-    "top_performer_min_games": 37,
+    "top_performer_min_games": 38,
     "top_performers": [
       {
         "sid": "76561197992793034",
@@ -47,19 +47,19 @@
         "avg_frags": 55.2
       },
       {
-        "sid": "76561198008234329",
-        "nick": "MAKIE",
-        "games": 753,
-        "wins": 444,
-        "win_rate_pct": 59,
-        "avg_score": 467.3,
-        "avg_frags": 58.2
+        "sid": "76561198275956025",
+        "nick": "Needy",
+        "games": 186,
+        "wins": 110,
+        "win_rate_pct": 59.1,
+        "avg_score": 475.6,
+        "avg_frags": 50
       }
     ]
   },
   {
     "map": "q3wcp9",
-    "games": 7090,
+    "games": 7189,
     "pct_of_total": 24.8,
     "avg_duration_sec": 1244,
     "avg_total_score": 5,
@@ -69,6 +69,15 @@
     "top_performer_min_games": 35,
     "top_performers": [
       {
+        "sid": "76561198239142044",
+        "nick": "SPART1E",
+        "games": 429,
+        "wins": 270,
+        "win_rate_pct": 62.9,
+        "avg_score": 528.4,
+        "avg_frags": 67.2
+      },
+      {
         "sid": "76561199057401683",
         "nick": "fps_daniel AKA mid-air Xpert",
         "games": 35,
@@ -76,15 +85,6 @@
         "win_rate_pct": 62.9,
         "avg_score": 232.8,
         "avg_frags": 42.6
-      },
-      {
-        "sid": "76561198239142044",
-        "nick": "SPART1E",
-        "games": 415,
-        "wins": 260,
-        "win_rate_pct": 62.7,
-        "avg_score": 526.9,
-        "avg_frags": 67.2
       },
       {
         "sid": "76561197977412349",
@@ -117,12 +117,12 @@
   },
   {
     "map": "ironworks",
-    "games": 5633,
-    "pct_of_total": 19.7,
-    "avg_duration_sec": 1218,
+    "games": 5731,
+    "pct_of_total": 19.8,
+    "avg_duration_sec": 1219,
     "avg_total_score": 5,
-    "blue_win_rate_pct": 51.4,
-    "red_win_rate_pct": 48.6,
+    "blue_win_rate_pct": 51.2,
+    "red_win_rate_pct": 48.7,
     "top_performer_metric": "win_rate",
     "top_performer_min_games": 30,
     "top_performers": [
@@ -147,11 +147,11 @@
       {
         "sid": "76561198001355736",
         "nick": "icemen",
-        "games": 295,
-        "wins": 191,
-        "win_rate_pct": 64.7,
-        "avg_score": 525.1,
-        "avg_frags": 51.6
+        "games": 298,
+        "wins": 193,
+        "win_rate_pct": 64.8,
+        "avg_score": 526.4,
+        "avg_frags": 51.7
       },
       {
         "sid": "76561197961473374",
@@ -175,9 +175,9 @@
   },
   {
     "map": "infinity",
-    "games": 3820,
+    "games": 3900,
     "pct_of_total": 13.4,
-    "avg_duration_sec": 1230,
+    "avg_duration_sec": 1229,
     "avg_total_score": 5,
     "blue_win_rate_pct": 51.9,
     "red_win_rate_pct": 48,
@@ -233,12 +233,12 @@
   },
   {
     "map": "troubledwaters",
-    "games": 2134,
+    "games": 2173,
     "pct_of_total": 7.5,
-    "avg_duration_sec": 1235,
+    "avg_duration_sec": 1236,
     "avg_total_score": 4,
-    "blue_win_rate_pct": 50.6,
-    "red_win_rate_pct": 49.4,
+    "blue_win_rate_pct": 50.7,
+    "red_win_rate_pct": 49.3,
     "top_performer_metric": "win_rate",
     "top_performer_min_games": 30,
     "top_performers": [
@@ -252,15 +252,6 @@
         "avg_frags": 50
       },
       {
-        "sid": "76561198037564581",
-        "nick": "eki22",
-        "games": 51,
-        "wins": 33,
-        "win_rate_pct": 64.7,
-        "avg_score": 264.5,
-        "avg_frags": 52.5
-      },
-      {
         "sid": "76561197971148249",
         "nick": "djinx",
         "games": 70,
@@ -270,44 +261,53 @@
         "avg_frags": 46.5
       },
       {
+        "sid": "76561198000088567",
+        "nick": "nvc",
+        "games": 91,
+        "wins": 57,
+        "win_rate_pct": 62.6,
+        "avg_score": 337.7,
+        "avg_frags": 66.3
+      },
+      {
         "sid": "76561198001355736",
         "nick": "icemen",
-        "games": 104,
-        "wins": 66,
-        "win_rate_pct": 63.5,
-        "avg_score": 400.8,
-        "avg_frags": 54
+        "games": 112,
+        "wins": 70,
+        "win_rate_pct": 62.5,
+        "avg_score": 400.2,
+        "avg_frags": 54.2
       },
       {
         "sid": "76561198004545167",
         "nick": "Morda",
-        "games": 126,
-        "wins": 79,
-        "win_rate_pct": 62.7,
-        "avg_score": 314.2,
-        "avg_frags": 45.7
+        "games": 133,
+        "wins": 82,
+        "win_rate_pct": 61.7,
+        "avg_score": 315.3,
+        "avg_frags": 46.2
       }
     ]
   },
   {
     "map": "courtyard",
-    "games": 995,
+    "games": 1001,
     "pct_of_total": 3.5,
-    "avg_duration_sec": 1250,
+    "avg_duration_sec": 1251,
     "avg_total_score": 4,
-    "blue_win_rate_pct": 53.1,
-    "red_win_rate_pct": 46.9,
+    "blue_win_rate_pct": 52.9,
+    "red_win_rate_pct": 47.1,
     "top_performer_metric": "win_rate",
     "top_performer_min_games": 30,
     "top_performers": [
       {
         "sid": "76561197972822622",
         "nick": "keks_",
-        "games": 30,
-        "wins": 21,
-        "win_rate_pct": 70,
-        "avg_score": 375.7,
-        "avg_frags": 44.6
+        "games": 32,
+        "wins": 22,
+        "win_rate_pct": 68.8,
+        "avg_score": 370.2,
+        "avg_frags": 45.7
       },
       {
         "sid": "76561197971148249",
@@ -408,7 +408,7 @@
   {
     "map": "pillbox",
     "games": 216,
-    "pct_of_total": 0.8,
+    "pct_of_total": 0.7,
     "avg_duration_sec": 1251,
     "avg_total_score": 4,
     "blue_win_rate_pct": 55.6,
@@ -465,12 +465,12 @@
   },
   {
     "map": "thedukesgarden",
-    "games": 165,
+    "games": 168,
     "pct_of_total": 0.6,
-    "avg_duration_sec": 1275,
+    "avg_duration_sec": 1273,
     "avg_total_score": 4,
-    "blue_win_rate_pct": 55.8,
-    "red_win_rate_pct": 44.2,
+    "blue_win_rate_pct": 56,
+    "red_win_rate_pct": 44,
     "top_performer_metric": "win_rate",
     "top_performer_min_games": 30,
     "top_performers": [
