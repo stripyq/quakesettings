@@ -324,7 +324,7 @@ const PROFILE_MAP_ALIASES: Record<string, string> = { q3wcp9: 'Spider Crossings'
 function prettyMapBadge(raw: string): string {
   if (!raw) return '';
   // Same rule as normalizeMapKey in scripts/lib/hoqstats.cjs.
-  const key = String(raw).toLowerCase().replace(/\s+/g, '').replace(/^(ctf|tdm)_/, '');
+  const key = String(raw).toLowerCase().replace(/\s+/g, '').replace(/^(ctf|tdm)_/, '').replace(/(.)[-_]?xmas$/, '$1');
   if (PROFILE_MAP_ALIASES[key]) return PROFILE_MAP_ALIASES[key];
   const stripped = String(raw).replace(/^(ctf|tdm)_?/, '').replace(/_/g, ' ');
   return stripped.charAt(0).toUpperCase() + stripped.slice(1);

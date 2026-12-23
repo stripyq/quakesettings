@@ -340,6 +340,7 @@ const CRITICAL = [
 // (measured over every archived 2026 match). Returns the reason, or null if unexplained.
 function explain(diff, matchDiffs) {
   const { field, a, b } = diff;
+  if (field === 'map' && H.normalizeMapKey(a) === b) return 'archived line predates the xmas map rule (normalized on read)';
   if (field === 'players.time_sec' && b === null) return 'upstream has no per-player play time (stored null)';
   if (field === 'players.nick') return 'upstream lists another alias of the same steamId (display only)';
   if (field === 'players.mr' && a === undefined) return 'archived line predates mr (add with --update-existing --fields mr)';

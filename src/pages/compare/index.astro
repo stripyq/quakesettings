@@ -123,7 +123,7 @@ function compareBadgeRibbon(tier: string): string {
 function compareMapName(raw: string): string {
   if (!raw) return '';
   // Same rule as normalizeMapKey in scripts/lib/hoqstats.cjs.
-  const key = String(raw).toLowerCase().replace(/\s+/g, '').replace(/^(ctf|tdm)_/, '');
+  const key = String(raw).toLowerCase().replace(/\s+/g, '').replace(/^(ctf|tdm)_/, '').replace(/(.)[-_]?xmas$/, '$1');
   if (COMPARE_MAP_ALIASES[key]) return COMPARE_MAP_ALIASES[key];
   const stripped = String(raw).replace(/^(ctf|tdm)_?/, '').replace(/_/g, ' ');
   return stripped.charAt(0).toUpperCase() + stripped.slice(1);
@@ -320,12 +320,13 @@ const schema = {
       var MAP_ALIASES = {
         q3wcp9: 'Spider Crossings',
       };
-      // Canonical map key: lowercase, whitespace removed, one leading ctf_/tdm_ dropped, so
-      // "Spider Crossings" and "spidercrossings" are one map. Same rule as normalizeMapKey in
+      // Canonical map key: lowercase, whitespace removed, one leading ctf_/tdm_ and a
+      // trailing xmas dropped, so "Spider Crossings" and "spidercrossings" are one map, and so
+      // are "q3wcp9xmas" and "q3wcp9". Same rule as normalizeMapKey in
       // scripts/lib/hoqstats.cjs, which keys the archive and every derived per-map file.
       function normalizeMapKey(raw) {
         if (raw == null) return '';
-        return String(raw).toLowerCase().replace(/\s+/g, '').replace(/^(ctf|tdm)_/, '');
+        return String(raw).toLowerCase().replace(/\s+/g, '').replace(/^(ctf|tdm)_/, '').replace(/(.)[-_]?xmas$/, '$1');
       }
       function prettyMapName(raw) {
         if (!raw) return 'Unknown';
