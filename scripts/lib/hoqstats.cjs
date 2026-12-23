@@ -10,6 +10,7 @@
  *
  * Exports:
  *   fetchText(srcPath, opts)        HTTPS GET (polite UA, 500 ms spacing, retries) + disk cache
+ *   fetchSeasonPage(opts)           text of the page that carries HOQ_MATCH_SEASONS
  *   extractAssignment(text, name)   JSON value assigned to window.<name>
  *   parseIndexRow(row)              positional match-index row -> object
  *   normalizeDetail(detail)         vercel detail record -> public/data/archive/<gt>.jsonl record
@@ -29,6 +30,12 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '../..');
 const BASE_URL = 'https://hoqstats.vercel.app';
+// The page whose inline script carries HOQ_MATCH_SEASONS, HOQ_UPDATE_LABEL, HOQ_UPDATE_TS and
+// HOQ_MATCH_PAIRWISE_FILES. The December 2026 redesign dropped them from /matches/ and kept the
+// previous page under /old/. The match index, detail chunks and pairwise files stay under /matches/.
+// Fallback if /old/ disappears: the period list seems to be in /stats-api/v/<rev>/data/config,
+// with the revision id from /stats-api/status (not used here, format not checked).
+const SEASON_PAGE = '/old/matches/';
 const USER_AGENT = 'quakesettings-bot/1.0 (+https://stripyq.github.io/quakesettings/)';
 const CACHE_DIR = path.join(ROOT, 'data-archive/hoqstats-cache');
 const REQUEST_GAP_MS = 500;
@@ -95,6 +102,11 @@ async function fetchText(srcPath, { refresh = false, maxAgeMs = Infinity } = {})
   fs.writeFileSync(tmp, text);
   fs.renameSync(tmp, file);
   return { text, fromCache: false };
+}
+
+/** Text of the season-list page; takes the fetchText options. */
+async function fetchSeasonPage(opts) {
+  return (await fetchText(SEASON_PAGE, opts)).text;
 }
 
 // ---------- literal extraction ----------
@@ -352,6 +364,7 @@ module.exports = {
   USER_AGENT,
   CACHE_DIR,
   fetchText,
+  fetchSeasonPage,
   extractAssignment,
   parseIndexRow,
   parseDuration,

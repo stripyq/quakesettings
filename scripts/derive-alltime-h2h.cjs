@@ -116,7 +116,7 @@ function mulberry32(a) {
 
 // Upstream rows: [iA, iB, sameW, sameL, sameD, vsW, vsL, vsD], results from A's side.
 async function crossCheck(pairs, n) {
-  const page = (await H.fetchText('/matches/', { refresh: REFRESH, maxAgeMs: 60 * 60 * 1000 })).text;
+  const page = await H.fetchSeasonPage({ refresh: REFRESH, maxAgeMs: 60 * 60 * 1000 });
   const scope = `${GT}|__all__`;
   const file = H.extractAssignment(page, 'HOQ_MATCH_PAIRWISE_FILES')[scope];
   if (!file) throw new Error(`No pairwise file for ${scope}`);
