@@ -53,7 +53,7 @@ qlrace:
     silver: 0
     bronze: 0
   speed_top: 1185
-  average_rank_pct: 24.2
+  average_rank_pct: 23.9
   best_record:
     map: ironworks
     rank: 6
@@ -66,7 +66,7 @@ qlrace:
     - {map: df_lickgirls, rank: 18, total: 98, time: 10568, rank_pct: 18.4}
     - {map: japanesecastles, rank: 46, total: 246, time: 11320, rank_pct: 18.7}
     - {map: spidercrossings, rank: 34, total: 128, time: 12544, rank_pct: 26.6}
-  fetched_at: '2026-08-15'
+  fetched_at: '2026-12-23'
 favorite_map: japanesecastles
 favorite_gametype: Capture the Flag
 favorite_weapon: Shotgun

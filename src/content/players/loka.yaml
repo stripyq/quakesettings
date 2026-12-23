@@ -56,18 +56,18 @@ qlrace:
     silver: 0
     bronze: 0
   speed_top: 1125
-  average_rank_pct: 82.3
+  average_rank_pct: 77.1
   best_record:
     map: run_un-dead_enter
     rank: 22
-    total: 30
+    total: 37
     time: 32808
-    rank_pct: 73.3
+    rank_pct: 59.5
   top_maps:
-    - {map: run_un-dead_enter, rank: 22, total: 30, time: 32808, rank_pct: 73.3}
-    - {map: ameisen-comp2, rank: 32, total: 39, time: 62768, rank_pct: 82.1}
+    - {map: run_un-dead_enter, rank: 22, total: 37, time: 32808, rank_pct: 59.5}
+    - {map: ameisen-comp2, rank: 33, total: 41, time: 62768, rank_pct: 80.5}
     - {map: lubricious, rank: 32, total: 35, time: 54664, rank_pct: 91.4}
-  fetched_at: '2026-08-15'
+  fetched_at: '2026-12-23'
 favorite_map: q3wcp9
 favorite_gametype: Capture the Flag
 favorite_weapon: Railgun

@@ -26,7 +26,7 @@ qlrace:
     rank_pct: 74.8
   top_maps:
     - {map: japanesecastles, rank: 163, total: 218, time: 13936, rank_pct: 74.8}
-  fetched_at: '2026-08-15'
+  fetched_at: '2026-12-23'
 ctfGames: 2105
 ctfRatingUpdated: "2026-12-23"
 qllrCtfRating: 20.84

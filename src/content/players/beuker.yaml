@@ -68,7 +68,7 @@ qlrace:
     rank_pct: 35.6
   top_maps:
     - {map: qzpractice2, rank: 212, total: 595, time: 25384, rank_pct: 35.6}
-  fetched_at: '2026-08-15'
+  fetched_at: '2026-12-23'
 favorite_map: q3wcp9
 favorite_gametype: Capture the Flag
 favorite_weapon: Railgun

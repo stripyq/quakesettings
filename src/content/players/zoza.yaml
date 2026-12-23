@@ -20,16 +20,16 @@ qlrace:
     silver: 0
     bronze: 0
   speed_top: 805
-  average_rank_pct: 18.1
+  average_rank_pct: 19.4
   best_record:
     map: infinity
-    rank: 13
+    rank: 14
     total: 72
     time: 9096
-    rank_pct: 18.1
+    rank_pct: 19.4
   top_maps:
-    - {map: infinity, rank: 13, total: 72, time: 9096, rank_pct: 18.1}
-  fetched_at: '2026-08-15'
+    - {map: infinity, rank: 14, total: 72, time: 9096, rank_pct: 19.4}
+  fetched_at: '2026-12-23'
 ctfRatingUpdated: "2026-12-23"
 qllrCtfRating: 32.51
 qllrCtfGames: 46

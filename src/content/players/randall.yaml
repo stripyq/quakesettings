@@ -65,13 +65,13 @@ qlrace:
   average_rank_pct: 100
   best_record:
     map: zeel-nezha
-    rank: 20
-    total: 20
+    rank: 22
+    total: 22
     time: 131120
     rank_pct: 100
   top_maps:
-    - {map: zeel-nezha, rank: 20, total: 20, time: 131120, rank_pct: 100}
-  fetched_at: '2026-08-15'
+    - {map: zeel-nezha, rank: 22, total: 22, time: 131120, rank_pct: 100}
+  fetched_at: '2026-12-23'
 favorite_map: q3wcp9
 favorite_gametype: Capture the Flag
 favorite_weapon: Railgun

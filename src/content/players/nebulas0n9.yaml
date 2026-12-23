@@ -20,16 +20,16 @@ qlrace:
     silver: 0
     bronze: 0
   speed_top: 2042
-  average_rank_pct: 26.1
+  average_rank_pct: 29.2
   best_record:
     map: r7-funky
-    rank: 6
-    total: 23
+    rank: 7
+    total: 24
     time: 26008
-    rank_pct: 26.1
+    rank_pct: 29.2
   top_maps:
-    - {map: r7-funky, rank: 6, total: 23, time: 26008, rank_pct: 26.1}
-  fetched_at: '2026-08-15'
+    - {map: r7-funky, rank: 7, total: 24, time: 26008, rank_pct: 29.2}
+  fetched_at: '2026-12-23'
 ctfRatingUpdated: "2026-08-15"
 qllrCtfRating: 16.21
 qllrCtfGames: 32

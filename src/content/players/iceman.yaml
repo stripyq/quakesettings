@@ -59,16 +59,16 @@ qlrace:
     silver: 0
     bronze: 0
   speed_top: 1157
-  average_rank_pct: 78.8
+  average_rank_pct: 79.4
   best_record:
     map: coldrun
-    rank: 26
-    total: 33
+    rank: 27
+    total: 34
     time: 20512
-    rank_pct: 78.8
+    rank_pct: 79.4
   top_maps:
-    - {map: coldrun, rank: 26, total: 33, time: 20512, rank_pct: 78.8}
-  fetched_at: '2026-08-15'
+    - {map: coldrun, rank: 27, total: 34, time: 20512, rank_pct: 79.4}
+  fetched_at: '2026-12-23'
 favorite_map: japanesecastles
 favorite_gametype: Capture the Flag
 favorite_weapon: Rocket Launcher

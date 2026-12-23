@@ -19,7 +19,7 @@ qlrace:
     silver: 0
     bronze: 0
   speed_top: 855
-  average_rank_pct: 44
+  average_rank_pct: 44.8
   best_record:
     map: bobo
     rank: 17
@@ -28,8 +28,8 @@ qlrace:
     rank_pct: 39.5
   top_maps:
     - {map: bobo, rank: 17, total: 43, time: 12136, rank_pct: 39.5}
-    - {map: bes-jumparound, rank: 15, total: 31, time: 37768, rank_pct: 48.4}
-  fetched_at: '2026-08-15'
+    - {map: bes-jumparound, rank: 16, total: 32, time: 37768, rank_pct: 50}
+  fetched_at: '2026-12-23'
 favorite_map: campgrounds
 favorite_gametype: Clan Arena
 favorite_weapon: Railgun

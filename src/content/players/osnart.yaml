@@ -73,7 +73,7 @@ qlrace:
     - {map: lick_again, rank: 7, total: 32, time: 2584, rank_pct: 21.9}
     - {map: marci4, rank: 5, total: 21, time: 11000, rank_pct: 23.8}
     - {map: lick_dead, rank: 2, total: 8, time: 37488, rank_pct: 25}
-  fetched_at: '2026-08-15'
+  fetched_at: '2026-12-23'
 favorite_map: q3wcp9
 favorite_gametype: Capture the Flag
 favorite_weapon: Railgun

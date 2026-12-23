@@ -14,14 +14,14 @@ tdmRating: 23.94
 tdmGames: 577
 qlrace:
   mode: 2
-  records: 190
-  wrs: 30
+  records: 223
+  wrs: 31
   medals:
-    gold: 30
-    silver: 43
-    bronze: 31
-  speed_top: 1822
-  average_rank_pct: 14.3
+    gold: 31
+    silver: 44
+    bronze: 32
+  speed_top: 2484
+  average_rank_pct: 19.6
   best_record:
     map: df_inferno
     rank: 1
@@ -31,10 +31,10 @@ qlrace:
   top_maps:
     - {map: df_inferno, rank: 1, total: 80, time: 44922, rank_pct: 1.3}
     - {map: df_lickgoogle, rank: 2, total: 103, time: 2820, rank_pct: 1.9}
-    - {map: campgrounds, rank: 9, total: 389, time: 19648, rank_pct: 2.3}
+    - {map: campgrounds, rank: 9, total: 392, time: 19648, rank_pct: 2.3}
     - {map: lick_max, rank: 1, total: 44, time: 5808, rank_pct: 2.3}
     - {map: tele_world, rank: 1, total: 42, time: 39335, rank_pct: 2.4}
-  fetched_at: '2026-08-15'
+  fetched_at: '2026-12-23'
 ctfRatingUpdated: "2026-04-29"
 qllrCtfRating: 21.72
 qllrCtfGames: 25

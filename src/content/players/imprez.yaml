@@ -52,7 +52,7 @@ qlrace:
     gold: 0
     silver: 0
     bronze: 0
-  average_rank_pct: 64.8
+  average_rank_pct: 64.9
   best_record:
     map: inder_failrun4
     rank: 26
@@ -64,8 +64,8 @@ qlrace:
     - {map: temple_in_perdition, rank: 16, total: 34, time: 75203, rank_pct: 47.1}
     - {map: theatreofpain, rank: 63, total: 91, time: 22531, rank_pct: 69.2}
     - {map: df_bardokstatik, rank: 116, total: 157, time: 24454, rank_pct: 73.9}
-    - {map: jlhc2, rank: 56, total: 73, time: 7825, rank_pct: 76.7}
-  fetched_at: '2026-08-15'
+    - {map: jlhc2, rank: 57, total: 74, time: 7825, rank_pct: 77}
+  fetched_at: '2026-12-23'
 favorite_map: trinity
 favorite_gametype: Clan Arena
 favorite_weapon: Railgun

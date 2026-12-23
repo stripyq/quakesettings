@@ -46,7 +46,26 @@ skates: Stock
 enemyModel: Keel
 gpuBrand: NVIDIA
 cpuBrand: Intel
-qlrace: null
+qlrace:
+  mode: 3
+  records: 2
+  wrs: 0
+  medals:
+    gold: 0
+    silver: 0
+    bronze: 0
+  speed_top: 1278
+  average_rank_pct: 63.2
+  best_record:
+    map: kool_mini6
+    rank: 34
+    total: 61
+    time: 46792
+    rank_pct: 55.7
+  top_maps:
+    - {map: kool_mini6, rank: 34, total: 61, time: 46792, rank_pct: 55.7}
+    - {map: diman-asda, rank: 24, total: 34, time: 58872, rank_pct: 70.6}
+  fetched_at: '2026-12-23'
 favorite_map: ironworks
 favorite_gametype: Capture the Flag
 favorite_weapon: Railgun

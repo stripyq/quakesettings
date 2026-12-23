@@ -47,16 +47,16 @@ qlrace:
     silver: 0
     bronze: 0
   speed_top: 1368
-  average_rank_pct: 47.4
+  average_rank_pct: 49.2
   best_record:
     map: regrelue04
-    rank: 27
-    total: 57
+    rank: 29
+    total: 59
     time: 47432
-    rank_pct: 47.4
+    rank_pct: 49.2
   top_maps:
-    - {map: regrelue04, rank: 27, total: 57, time: 47432, rank_pct: 47.4}
-  fetched_at: '2026-08-15'
+    - {map: regrelue04, rank: 29, total: 59, time: 47432, rank_pct: 49.2}
+  fetched_at: '2026-12-23'
 favorite_map: purgatory
 favorite_gametype: Team Deathmatch
 favorite_weapon: Railgun

@@ -64,7 +64,7 @@ qlrace:
   top_maps:
     - {map: reflux, rank: 35, total: 84, time: 12255, rank_pct: 41.7}
     - {map: df_licklonger, rank: 41, total: 57, time: 40521, rank_pct: 71.9}
-  fetched_at: '2026-08-15'
+  fetched_at: '2026-12-23'
 favorite_map: purgatory
 favorite_gametype: Team Deathmatch
 favorite_weapon: Shotgun

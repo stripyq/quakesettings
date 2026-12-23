@@ -59,16 +59,16 @@ qlrace:
     silver: 0
     bronze: 0
   speed_top: 517
-  average_rank_pct: 53.1
+  average_rank_pct: 52.9
   best_record:
     map: base1
-    rank: 17
-    total: 32
+    rank: 18
+    total: 34
     time: 8224
-    rank_pct: 53.1
+    rank_pct: 52.9
   top_maps:
-    - {map: base1, rank: 17, total: 32, time: 8224, rank_pct: 53.1}
-  fetched_at: '2026-08-15'
+    - {map: base1, rank: 18, total: 34, time: 8224, rank_pct: 52.9}
+  fetched_at: '2026-12-23'
 favorite_map: japanesecastles
 favorite_gametype: Capture the Flag
 favorite_weapon: Railgun

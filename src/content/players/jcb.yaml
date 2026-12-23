@@ -59,7 +59,7 @@ qlrace:
     silver: 3
     bronze: 3
   speed_top: 2018
-  average_rank_pct: 41.9
+  average_rank_pct: 41.8
   best_record:
     map: japanesecastles
     rank: 3
@@ -69,10 +69,10 @@ qlrace:
   top_maps:
     - {map: japanesecastles, rank: 3, total: 246, time: 7584, rank_pct: 1.2}
     - {map: chile21, rank: 1, total: 23, time: 4, rank_pct: 4.3}
-    - {map: ghost-luckr, rank: 2, total: 27, time: 29056, rank_pct: 7.4}
+    - {map: ghost-luckr, rank: 2, total: 28, time: 29056, rank_pct: 7.1}
     - {map: lick_again, rank: 4, total: 32, time: 2312, rank_pct: 12.5}
     - {map: ironwood, rank: 3, total: 21, time: 4032, rank_pct: 14.3}
-  fetched_at: '2026-08-15'
+  fetched_at: '2026-12-23'
 favorite_map: japanesecastles
 favorite_gametype: Capture the Flag
 favorite_weapon: Rocket Launcher

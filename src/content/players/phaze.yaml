@@ -23,18 +23,18 @@ qlrace:
     silver: 0
     bronze: 0
   speed_top: 1495
-  average_rank_pct: 15.6
+  average_rank_pct: 15.2
   best_record:
     map: lovet-mikendo
     rank: 9
-    total: 124
+    total: 126
     time: 19448
-    rank_pct: 7.3
+    rank_pct: 7.1
   top_maps:
-    - {map: lovet-mikendo, rank: 9, total: 124, time: 19448, rank_pct: 7.3}
-    - {map: cavesvq3, rank: 5, total: 62, time: 80168, rank_pct: 8.1}
-    - {map: hangtime-df, rank: 23, total: 73, time: 422200, rank_pct: 31.5}
-  fetched_at: '2026-08-15'
+    - {map: lovet-mikendo, rank: 9, total: 126, time: 19448, rank_pct: 7.1}
+    - {map: cavesvq3, rank: 5, total: 65, time: 80168, rank_pct: 7.7}
+    - {map: hangtime-df, rank: 23, total: 75, time: 422200, rank_pct: 30.7}
+  fetched_at: '2026-12-23'
 favorite_map: purgatory
 favorite_gametype: Team Deathmatch
 favorite_weapon: Railgun

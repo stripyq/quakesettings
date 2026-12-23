@@ -56,7 +56,7 @@ qlrace:
   top_maps:
     - {map: spacectf, rank: 175, total: 289, time: 7258, rank_pct: 60.6}
     - {map: df_dinirun3, rank: 22, total: 32, time: 194944, rank_pct: 68.8}
-  fetched_at: '2026-08-15'
+  fetched_at: '2026-12-23'
 favorite_map: hiddenfortress
 favorite_gametype: Clan Arena
 favorite_weapon: Railgun

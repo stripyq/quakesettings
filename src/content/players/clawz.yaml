@@ -21,16 +21,16 @@ qlrace:
     silver: 0
     bronze: 0
   speed_top: 871
-  average_rank_pct: 50
+  average_rank_pct: 51.4
   best_record:
     map: zdorov-fakir-re
-    rank: 18
-    total: 36
+    rank: 19
+    total: 37
     time: 45432
-    rank_pct: 50
+    rank_pct: 51.4
   top_maps:
-    - {map: zdorov-fakir-re, rank: 18, total: 36, time: 45432, rank_pct: 50}
-  fetched_at: '2026-08-15'
+    - {map: zdorov-fakir-re, rank: 19, total: 37, time: 45432, rank_pct: 51.4}
+  fetched_at: '2026-12-23'
 favorite_map: campgrounds
 favorite_gametype: Clan Arena
 favorite_weapon: Lightning Gun

@@ -69,7 +69,7 @@ qlrace:
     - {map: spacectf, rank: 76, total: 289, time: 4872, rank_pct: 26.3}
     - {map: rebound, rank: 63, total: 160, time: 8815, rank_pct: 39.4}
     - {map: r7_barkskin, rank: 22, total: 34, time: 21448, rank_pct: 64.7}
-  fetched_at: '2026-08-15'
+  fetched_at: '2026-12-23'
 favorite_map: japanesecastles
 favorite_gametype: Capture the Flag
 favorite_weapon: Shotgun
