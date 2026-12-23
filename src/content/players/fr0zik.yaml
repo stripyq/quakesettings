@@ -27,18 +27,18 @@ qlrace:
   top_maps:
     - {map: japanesecastles, rank: 163, total: 218, time: 13936, rank_pct: 74.8}
   fetched_at: '2026-08-15'
-ctfGames: 2047
-ctfRatingUpdated: "2026-11-28"
+ctfGames: 2105
+ctfRatingUpdated: "2026-12-23"
 qllrCtfRating: 20.84
 qllrCtfGames: 29
 
 
-ctfRating: 25.69
+ctfRating: 26.03
 favorite_map: japanesecastles
 favorite_gametype: Capture the Flag
 favorite_weapon: Railgun
 accuracy_rl: 41
 accuracy_rg: 51
 accuracy_lg: 33
-hoqCtfRating: 25.69047737121582
-hoqCtfGames: 2047
+hoqCtfRating: 26.031253814697266
+hoqCtfGames: 2105

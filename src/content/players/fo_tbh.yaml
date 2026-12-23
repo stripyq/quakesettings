@@ -8,11 +8,11 @@ team2026Shortname: wB
 country: GB-SCT
 team: wAnnaBees
 category: ctf
-hoqCtfRating: 32.910926818847656
-hoqCtfGames: 2541
+hoqCtfRating: 32.52281951904297
+hoqCtfGames: 2573
 lastUpdated: 2025-01
-ctfRating: 32.91
-ctfRatingUpdated: "2026-11-28"
+ctfRating: 32.52
+ctfRatingUpdated: "2026-12-23"
 qllrCtfRating: 34.49
 qllrCtfGames: 133
 
@@ -46,7 +46,7 @@ headset: drop-sennheiser-pc37x
 skates: Stock
 gpuBrand: NVIDIA
 cpuBrand: AMD
-ctfGames: 2541
+ctfGames: 2573
 qlrace: null
 favorite_map: q3wcp9
 favorite_gametype: Capture the Flag

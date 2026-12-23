@@ -4,15 +4,15 @@ aliases: []
 team2024: Flappy Flags
 country: Unknown
 category: ctf
-hoqCtfRating: 14.278923034667969
-hoqCtfGames: 5794
+hoqCtfRating: 14.092631340026855
+hoqCtfGames: 5856
 hoqTdmRating: 20.951059341430664
 hoqTdmGames: 1
 lastUpdated: 2025-01
 tdmRating: 20.95
 tdmRatingUpdated: "2026-04-29"
-ctfRating: 14.28
-ctfRatingUpdated: "2026-11-28"
+ctfRating: 14.09
+ctfRatingUpdated: "2026-12-23"
 dataSource: player
 dpi: 1600
 sensitivity: 1.15
@@ -40,7 +40,7 @@ enemyModel: Keel
 crosshairColor: Yellow
 gpuBrand: NVIDIA
 cpuBrand: Intel
-ctfGames: 5794
+ctfGames: 5856
 tdmGames: 1
 qlrace: null
 favorite_map: japanesecastles

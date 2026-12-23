@@ -1,7 +1,7 @@
 {
   "version": "2.0",
-  "generatedAt": "2026-11-28",
-  "totalPlayers": 2338,
+  "generatedAt": "2026-12-23",
+  "totalPlayers": 2344,
   "playersWithProfiles": 149,
   "players": [
     {
@@ -48,22 +48,6 @@
       },
       "gamesPlayed": {
         "ctf": 2,
-        "tdm": null,
-        "2v2": null
-      }
-    },
-    {
-      "steamId": "76561198014174194",
-      "name": "- nEu . dibbe -",
-      "slug": null,
-      "hasProfile": false,
-      "ratings": {
-        "ctf": 6.029365539550781,
-        "tdm": null,
-        "2v2": null
-      },
-      "gamesPlayed": {
-        "ctf": 5,
         "tdm": null,
         "2v2": null
       }
@@ -661,6 +645,22 @@
       }
     },
     {
+      "steamId": "76561198014174194",
+      "name": "[nEu]DiBBE",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 5.536911487579346,
+        "tdm": null,
+        "2v2": null
+      },
+      "gamesPlayed": {
+        "ctf": 77,
+        "tdm": null,
+        "2v2": null
+      }
+    },
+    {
       "steamId": "76561198258228494",
       "name": "[pvn]::The Reliable",
       "slug": null,
@@ -890,12 +890,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 6.887735366821289,
+        "ctf": 9.21219253540039,
         "tdm": null,
         "2v2": 24.756311416625977
       },
       "gamesPlayed": {
-        "ctf": 297,
+        "ctf": 386,
         "tdm": null,
         "2v2": 2
       }
@@ -1234,22 +1234,6 @@
         "ctf": null,
         "tdm": null,
         "2v2": 2
-      }
-    },
-    {
-      "steamId": "76561198139018619",
-      "name": "★ Lambaro ⭕⃤",
-      "slug": null,
-      "hasProfile": false,
-      "ratings": {
-        "ctf": 10.060281753540039,
-        "tdm": 14.58281421661377,
-        "2v2": null
-      },
-      "gamesPlayed": {
-        "ctf": 297,
-        "tdm": 23,
-        "2v2": null
       }
     },
     {
@@ -2298,12 +2282,12 @@
       "slug": "abso",
       "hasProfile": true,
       "ratings": {
-        "ctf": 34.480995178222656,
+        "ctf": 35.2525749206543,
         "tdm": 34.9581413269043,
         "2v2": 30.90233039855957
       },
       "gamesPlayed": {
-        "ctf": 624,
+        "ctf": 633,
         "tdm": 637,
         "2v2": 3
       }
@@ -2362,12 +2346,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 4.989743709564209,
+        "ctf": 4.138731479644775,
         "tdm": 12.446815490722656,
         "2v2": 13.347748756408691
       },
       "gamesPlayed": {
-        "ctf": 1852,
+        "ctf": 1901,
         "tdm": 123,
         "2v2": 8
       }
@@ -3403,12 +3387,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": null,
-        "tdm": 17.844877243041992,
+        "tdm": 14.966564178466797,
         "2v2": 25.1848087310791
       },
       "gamesPlayed": {
         "ctf": null,
-        "tdm": 24,
+        "tdm": 34,
         "2v2": 59
       }
     },
@@ -3418,12 +3402,12 @@
       "slug": "ani",
       "hasProfile": true,
       "ratings": {
-        "ctf": 26.275718688964844,
+        "ctf": 26.653703689575195,
         "tdm": 24.129335403442383,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 340,
+        "ctf": 346,
         "tdm": 43,
         "2v2": null
       }
@@ -3546,12 +3530,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 19.541120529174805,
+        "ctf": 19.939605712890625,
         "tdm": 30.616172790527344,
         "2v2": 31.748558044433594
       },
       "gamesPlayed": {
-        "ctf": 427,
+        "ctf": 433,
         "tdm": 1626,
         "2v2": 29
       }
@@ -3610,12 +3594,12 @@
       "slug": "antosh",
       "hasProfile": true,
       "ratings": {
-        "ctf": 26.774808883666992,
+        "ctf": 26.683122634887695,
         "tdm": 25.09501838684082,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 656,
+        "ctf": 663,
         "tdm": 80,
         "2v2": null
       }
@@ -3674,12 +3658,12 @@
       "slug": "apex",
       "hasProfile": true,
       "ratings": {
-        "ctf": 25.297367095947266,
+        "ctf": 24.19657325744629,
         "tdm": 20.342716217041016,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 2414,
+        "ctf": 2460,
         "tdm": 1,
         "2v2": null
       }
@@ -3690,12 +3674,12 @@
       "slug": "aph3x",
       "hasProfile": true,
       "ratings": {
-        "ctf": 27.192890167236328,
+        "ctf": 25.847909927368164,
         "tdm": 22.130783081054688,
         "2v2": 25.705507278442383
       },
       "gamesPlayed": {
-        "ctf": 6688,
+        "ctf": 6730,
         "tdm": 18,
         "2v2": 2
       }
@@ -3866,12 +3850,12 @@
       "slug": "artemis4",
       "hasProfile": true,
       "ratings": {
-        "ctf": 29.699718475341797,
+        "ctf": 29.656536102294922,
         "tdm": 14.230545997619629,
         "2v2": 14.986865997314453
       },
       "gamesPlayed": {
-        "ctf": 1865,
+        "ctf": 1929,
         "tdm": 27,
         "2v2": 15
       }
@@ -4155,12 +4139,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": 8.812715530395508,
-        "tdm": 13.707860946655273,
+        "tdm": 14.438995361328125,
         "2v2": 19.37390899658203
       },
       "gamesPlayed": {
         "ctf": 2,
-        "tdm": 2378,
+        "tdm": 2412,
         "2v2": 342
       }
     },
@@ -4187,12 +4171,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": 3.25726318359375,
-        "tdm": 22.144071578979492,
+        "tdm": 21.98853302001953,
         "2v2": 18.27177619934082
       },
       "gamesPlayed": {
         "ctf": 11,
-        "tdm": 2374,
+        "tdm": 2387,
         "2v2": 42
       }
     },
@@ -4386,6 +4370,22 @@
         "ctf": 1837,
         "tdm": 1,
         "2v2": null
+      }
+    },
+    {
+      "steamId": "76561198405968967",
+      "name": "baldwin",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 15.930192947387695,
+        "tdm": 25.41714859008789,
+        "2v2": 20.356449127197266
+      },
+      "gamesPlayed": {
+        "ctf": 2,
+        "tdm": 15,
+        "2v2": 2
       }
     },
     {
@@ -5387,12 +5387,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": null,
-        "tdm": 14.840115547180176,
+        "tdm": 14.37088394165039,
         "2v2": null
       },
       "gamesPlayed": {
         "ctf": null,
-        "tdm": 2644,
+        "tdm": 2654,
         "2v2": null
       }
     },
@@ -6011,12 +6011,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": null,
-        "tdm": 13.793688774108887,
+        "tdm": 14.886922836303711,
         "2v2": null
       },
       "gamesPlayed": {
         "ctf": null,
-        "tdm": 156,
+        "tdm": 195,
         "2v2": null
       }
     },
@@ -6283,12 +6283,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": 15,
-        "tdm": 22.548803329467773,
+        "tdm": 22.526363372802734,
         "2v2": 17.44993019104004
       },
       "gamesPlayed": {
         "ctf": 2,
-        "tdm": 588,
+        "tdm": 592,
         "2v2": 17
       }
     },
@@ -6538,12 +6538,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 13.402888298034668,
+        "ctf": 13.390972137451172,
         "tdm": 21.076871871948242,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 5204,
+        "ctf": 5249,
         "tdm": 3,
         "2v2": null
       }
@@ -6570,12 +6570,12 @@
       "slug": "cham",
       "hasProfile": true,
       "ratings": {
-        "ctf": 10.145071983337402,
+        "ctf": 9.328705787658691,
         "tdm": 14.932188987731934,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 2822,
+        "ctf": 2857,
         "tdm": 8,
         "2v2": null
       }
@@ -6714,12 +6714,12 @@
       "slug": "cherrypoff",
       "hasProfile": true,
       "ratings": {
-        "ctf": 35.2929801940918,
+        "ctf": 35.535850524902344,
         "tdm": 38.979637145996094,
         "2v2": 38.63105773925781
       },
       "gamesPlayed": {
-        "ctf": 1024,
+        "ctf": 1027,
         "tdm": 1038,
         "2v2": 80
       }
@@ -6730,12 +6730,12 @@
       "slug": "cheto",
       "hasProfile": true,
       "ratings": {
-        "ctf": 12.217066764831543,
+        "ctf": 10.729696273803711,
         "tdm": 14.553378105163574,
         "2v2": 18.15122413635254
       },
       "gamesPlayed": {
-        "ctf": 4385,
+        "ctf": 4440,
         "tdm": 161,
         "2v2": 6
       }
@@ -6907,12 +6907,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": -1.0117342472076416,
-        "tdm": 23.859678268432617,
+        "tdm": 23.978403091430664,
         "2v2": null
       },
       "gamesPlayed": {
         "ctf": 8,
-        "tdm": 130,
+        "tdm": 137,
         "2v2": null
       }
     },
@@ -7637,6 +7637,22 @@
       }
     },
     {
+      "steamId": "76561197973979196",
+      "name": "Cykarine Blyatovitch",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 7,
+        "tdm": null,
+        "2v2": null
+      },
+      "gamesPlayed": {
+        "ctf": 0,
+        "tdm": null,
+        "2v2": null
+      }
+    },
+    {
       "steamId": "76561197960714015",
       "name": "cYmoZz",
       "slug": null,
@@ -7802,13 +7818,13 @@
       "slug": "d1z",
       "hasProfile": true,
       "ratings": {
-        "ctf": 20.541505813598633,
-        "tdm": 23.68977165222168,
+        "ctf": 20.86234474182129,
+        "tdm": 23.86580467224121,
         "2v2": 25.12097930908203
       },
       "gamesPlayed": {
-        "ctf": 424,
-        "tdm": 391,
+        "ctf": 463,
+        "tdm": 394,
         "2v2": 197
       }
     },
@@ -8017,6 +8033,22 @@
       "gamesPlayed": {
         "ctf": null,
         "tdm": 3,
+        "2v2": null
+      }
+    },
+    {
+      "steamId": "76561198266573381",
+      "name": "dan",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 10.736028671264648,
+        "tdm": null,
+        "2v2": null
+      },
+      "gamesPlayed": {
+        "ctf": 10,
+        "tdm": null,
         "2v2": null
       }
     },
@@ -8746,12 +8778,12 @@
       "slug": "dem0n",
       "hasProfile": true,
       "ratings": {
-        "ctf": 43.871585845947266,
+        "ctf": 43.87579345703125,
         "tdm": 32.66770553588867,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 1544,
+        "ctf": 1546,
         "tdm": 40,
         "2v2": null
       }
@@ -9114,13 +9146,13 @@
       "slug": "dimebag",
       "hasProfile": true,
       "ratings": {
-        "ctf": 24.844650268554688,
-        "tdm": 23.418195724487305,
+        "ctf": 12,
+        "tdm": 23.851137161254883,
         "2v2": 21.377410888671875
       },
       "gamesPlayed": {
         "ctf": 2,
-        "tdm": 4193,
+        "tdm": 4213,
         "2v2": 91
       }
     },
@@ -9338,12 +9370,12 @@
       "slug": "dloobiq",
       "hasProfile": true,
       "ratings": {
-        "ctf": 23.852069854736328,
+        "ctf": 23.644573211669922,
         "tdm": 23.557117462158203,
         "2v2": 24.192970275878906
       },
       "gamesPlayed": {
-        "ctf": 4896,
+        "ctf": 4920,
         "tdm": 685,
         "2v2": 192
       }
@@ -9371,12 +9403,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": null,
-        "tdm": 18.821447372436523,
+        "tdm": 17.278181076049805,
         "2v2": 19.61696434020996
       },
       "gamesPlayed": {
         "ctf": null,
-        "tdm": 146,
+        "tdm": 194,
         "2v2": 50
       }
     },
@@ -9706,12 +9738,12 @@
       "slug": "drayan",
       "hasProfile": true,
       "ratings": {
-        "ctf": 34.441593170166016,
+        "ctf": 35.77326202392578,
         "tdm": 28.867467880249023,
         "2v2": 25.319597244262695
       },
       "gamesPlayed": {
-        "ctf": 7453,
+        "ctf": 7682,
         "tdm": 1546,
         "2v2": 108
       }
@@ -9946,7 +9978,7 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 22.488956451416016,
+        "ctf": 7,
         "tdm": null,
         "2v2": null
       },
@@ -10298,12 +10330,12 @@
       "slug": "edd1",
       "hasProfile": true,
       "ratings": {
-        "ctf": 38.7553825378418,
+        "ctf": 39.40969467163086,
         "tdm": 38.51369857788086,
         "2v2": 27.186119079589844
       },
       "gamesPlayed": {
-        "ctf": 984,
+        "ctf": 1056,
         "tdm": 141,
         "2v2": 12
       }
@@ -10378,12 +10410,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 15.349431037902832,
+        "ctf": 14.527362823486328,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 554,
+        "ctf": 639,
         "tdm": null,
         "2v2": null
       }
@@ -10538,12 +10570,12 @@
       "slug": "enesy",
       "hasProfile": true,
       "ratings": {
-        "ctf": 40.90225601196289,
+        "ctf": 40.369380950927734,
         "tdm": 35.35633087158203,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 1971,
+        "ctf": 1983,
         "tdm": 225,
         "2v2": null
       }
@@ -10763,12 +10795,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": 11.806781768798828,
-        "tdm": 25.543315887451172,
+        "tdm": 25.159183502197266,
         "2v2": 31.944461822509766
       },
       "gamesPlayed": {
         "ctf": 487,
-        "tdm": 5356,
+        "tdm": 5384,
         "2v2": 5
       }
     },
@@ -11322,12 +11354,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": null,
+        "ctf": 21.820484161376953,
         "tdm": 30.31077003479004,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": null,
+        "ctf": 2,
         "tdm": 40,
         "2v2": null
       }
@@ -11562,12 +11594,12 @@
       "slug": "fizzy",
       "hasProfile": true,
       "ratings": {
-        "ctf": 3.1188883781433105,
+        "ctf": 4.2252583503723145,
         "tdm": null,
         "2v2": 21.40668487548828
       },
       "gamesPlayed": {
-        "ctf": 2207,
+        "ctf": 2261,
         "tdm": null,
         "2v2": 1
       }
@@ -11866,12 +11898,12 @@
       "slug": "fo_tbh",
       "hasProfile": true,
       "ratings": {
-        "ctf": 32.910926818847656,
+        "ctf": 32.52281951904297,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 2541,
+        "ctf": 2573,
         "tdm": null,
         "2v2": null
       }
@@ -12042,12 +12074,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 12.665101051330566,
+        "ctf": 10.683300018310547,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 6,
+        "ctf": 9,
         "tdm": null,
         "2v2": null
       }
@@ -12058,12 +12090,12 @@
       "slug": "fr0zik",
       "hasProfile": true,
       "ratings": {
-        "ctf": 25.69047737121582,
+        "ctf": 26.031253814697266,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 2047,
+        "ctf": 2105,
         "tdm": null,
         "2v2": null
       }
@@ -12203,12 +12235,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": 18.45163917541504,
-        "tdm": 29.1121883392334,
+        "tdm": 28.85778045654297,
         "2v2": 28.057424545288086
       },
       "gamesPlayed": {
         "ctf": 3,
-        "tdm": 491,
+        "tdm": 492,
         "2v2": 143
       }
     },
@@ -12459,12 +12491,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": 22.545732498168945,
-        "tdm": 25.491283416748047,
+        "tdm": 25.65918731689453,
         "2v2": 24.51687240600586
       },
       "gamesPlayed": {
         "ctf": 176,
-        "tdm": 2206,
+        "tdm": 2207,
         "2v2": 8
       }
     },
@@ -13130,12 +13162,12 @@
       "slug": "gog",
       "hasProfile": true,
       "ratings": {
-        "ctf": 19.0456600189209,
+        "ctf": 19.472455978393555,
         "tdm": 22.905427932739258,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 2547,
+        "ctf": 2549,
         "tdm": 566,
         "2v2": null
       }
@@ -13274,13 +13306,13 @@
       "slug": "grandbolus",
       "hasProfile": true,
       "ratings": {
-        "ctf": 19.645170211791992,
-        "tdm": 20.976457595825195,
+        "ctf": 19.342308044433594,
+        "tdm": 20.968244552612305,
         "2v2": 20.8646240234375
       },
       "gamesPlayed": {
-        "ctf": 3622,
-        "tdm": 1111,
+        "ctf": 3697,
+        "tdm": 1113,
         "2v2": 72
       }
     },
@@ -13445,6 +13477,22 @@
       }
     },
     {
+      "steamId": "76561197971196522",
+      "name": "GunnerKes",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 8,
+        "tdm": null,
+        "2v2": null
+      },
+      "gamesPlayed": {
+        "ctf": 0,
+        "tdm": null,
+        "2v2": null
+      }
+    },
+    {
       "steamId": "76561198378609031",
       "name": "Guru",
       "slug": null,
@@ -13506,6 +13554,22 @@
         "ctf": null,
         "tdm": 2,
         "2v2": 3
+      }
+    },
+    {
+      "steamId": "76561199823502432",
+      "name": "gzz.memph1s",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 4.8390960693359375,
+        "tdm": null,
+        "2v2": null
+      },
+      "gamesPlayed": {
+        "ctf": 434,
+        "tdm": null,
+        "2v2": null
       }
     },
     {
@@ -13755,12 +13819,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": 27.369613647460938,
-        "tdm": 16.15605354309082,
+        "tdm": 17.031539916992188,
         "2v2": null
       },
       "gamesPlayed": {
         "ctf": 6,
-        "tdm": 673,
+        "tdm": 683,
         "2v2": null
       }
     },
@@ -13898,13 +13962,13 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 9.844328880310059,
-        "tdm": 13.445648193359375,
+        "ctf": 9.609901428222656,
+        "tdm": 13.17098331451416,
         "2v2": 12.436087608337402
       },
       "gamesPlayed": {
-        "ctf": 1375,
-        "tdm": 277,
+        "ctf": 1418,
+        "tdm": 278,
         "2v2": 4
       }
     },
@@ -14010,12 +14074,12 @@
       "slug": "headz",
       "hasProfile": true,
       "ratings": {
-        "ctf": 23.509628295898438,
+        "ctf": 24.23653793334961,
         "tdm": 21.47291374206543,
         "2v2": 17.973339080810547
       },
       "gamesPlayed": {
-        "ctf": 3862,
+        "ctf": 3889,
         "tdm": 703,
         "2v2": 78
       }
@@ -14779,12 +14843,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": 26.140064239501953,
-        "tdm": 23.05235481262207,
+        "tdm": 23.93848991394043,
         "2v2": 27.5998592376709
       },
       "gamesPlayed": {
         "ctf": 230,
-        "tdm": 553,
+        "tdm": 577,
         "2v2": 145
       }
     },
@@ -14906,14 +14970,30 @@
       "slug": "iceman",
       "hasProfile": true,
       "ratings": {
-        "ctf": 39.07188415527344,
+        "ctf": 38.701839447021484,
         "tdm": 31.182283401489258,
         "2v2": 21.50189208984375
       },
       "gamesPlayed": {
-        "ctf": 1272,
+        "ctf": 1297,
         "tdm": 196,
         "2v2": 9
+      }
+    },
+    {
+      "steamId": "76561197961049026",
+      "name": "Iceman_",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": null,
+        "tdm": 16.082687377929688,
+        "2v2": null
+      },
+      "gamesPlayed": {
+        "ctf": null,
+        "tdm": 2,
+        "2v2": null
       }
     },
     {
@@ -15450,14 +15530,30 @@
       "slug": "ion",
       "hasProfile": true,
       "ratings": {
-        "ctf": 30.03078269958496,
+        "ctf": 30.22806167602539,
         "tdm": 27.716245651245117,
         "2v2": 23.484004974365234
       },
       "gamesPlayed": {
-        "ctf": 1335,
+        "ctf": 1348,
         "tdm": 31,
         "2v2": 14
+      }
+    },
+    {
+      "steamId": "76561199890789917",
+      "name": "ion",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 30.060306549072266,
+        "tdm": null,
+        "2v2": null
+      },
+      "gamesPlayed": {
+        "ctf": 1,
+        "tdm": null,
+        "2v2": null
       }
     },
     {
@@ -15482,12 +15578,12 @@
       "slug": "iorek",
       "hasProfile": true,
       "ratings": {
-        "ctf": 27.60387420654297,
+        "ctf": 26.76523780822754,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 2388,
+        "ctf": 2439,
         "tdm": null,
         "2v2": null
       }
@@ -15754,12 +15850,12 @@
       "slug": "janti",
       "hasProfile": true,
       "ratings": {
-        "ctf": 18.240062713623047,
+        "ctf": 17.778045654296875,
         "tdm": 14.50886058807373,
         "2v2": 24.46600341796875
       },
       "gamesPlayed": {
-        "ctf": 10604,
+        "ctf": 10814,
         "tdm": 67,
         "2v2": 2
       }
@@ -15818,12 +15914,12 @@
       "slug": "jcb",
       "hasProfile": true,
       "ratings": {
-        "ctf": 38.672813415527344,
+        "ctf": 38.0828971862793,
         "tdm": 29.552019119262695,
         "2v2": 29.496658325195312
       },
       "gamesPlayed": {
-        "ctf": 2110,
+        "ctf": 2137,
         "tdm": 9,
         "2v2": 34
       }
@@ -15947,12 +16043,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": 0.9013370871543884,
-        "tdm": 13.653829574584961,
+        "tdm": 13.665291786193848,
         "2v2": 15.193938255310059
       },
       "gamesPlayed": {
         "ctf": 7,
-        "tdm": 680,
+        "tdm": 686,
         "2v2": 38
       }
     },
@@ -16203,12 +16299,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": null,
-        "tdm": 26.539058685302734,
+        "tdm": 27.610151290893555,
         "2v2": 27.748985290527344
       },
       "gamesPlayed": {
         "ctf": null,
-        "tdm": 1407,
+        "tdm": 1455,
         "2v2": 98
       }
     },
@@ -16363,12 +16459,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": 12.219375610351562,
-        "tdm": 17.484241485595703,
+        "tdm": 17.038179397583008,
         "2v2": 15.902669906616211
       },
       "gamesPlayed": {
         "ctf": 17,
-        "tdm": 479,
+        "tdm": 497,
         "2v2": 4
       }
     },
@@ -16466,6 +16562,22 @@
         "ctf": 83,
         "tdm": 3,
         "2v2": null
+      }
+    },
+    {
+      "steamId": "76561197963388994",
+      "name": "K1LEM",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 28.161762237548828,
+        "tdm": 17.981966018676758,
+        "2v2": 30.896509170532227
+      },
+      "gamesPlayed": {
+        "ctf": 3175,
+        "tdm": 10,
+        "2v2": 2
       }
     },
     {
@@ -16811,12 +16923,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": 18.30742073059082,
-        "tdm": 13.97437858581543,
+        "tdm": 14.074042320251465,
         "2v2": 29.721342086791992
       },
       "gamesPlayed": {
         "ctf": 6,
-        "tdm": 155,
+        "tdm": 157,
         "2v2": 4
       }
     },
@@ -16938,12 +17050,12 @@
       "slug": "keks_",
       "hasProfile": true,
       "ratings": {
-        "ctf": 17.160125732421875,
+        "ctf": 16.842918395996094,
         "tdm": 20.847105026245117,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 1029,
+        "ctf": 1118,
         "tdm": 90,
         "2v2": null
       }
@@ -17306,12 +17418,12 @@
       "slug": "kirson",
       "hasProfile": true,
       "ratings": {
-        "ctf": 30.835243225097656,
+        "ctf": 31.167930603027344,
         "tdm": 29.156415939331055,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 1466,
+        "ctf": 1475,
         "tdm": 212,
         "2v2": null
       }
@@ -17445,33 +17557,17 @@
       }
     },
     {
-      "steamId": "76561197963388994",
-      "name": "klm",
-      "slug": null,
-      "hasProfile": false,
-      "ratings": {
-        "ctf": 27.424646377563477,
-        "tdm": 17.981966018676758,
-        "2v2": 30.896509170532227
-      },
-      "gamesPlayed": {
-        "ctf": 3053,
-        "tdm": 10,
-        "2v2": 2
-      }
-    },
-    {
       "steamId": "76561198014873490",
       "name": "Knetic",
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 11.061522483825684,
+        "ctf": 10.273117065429688,
         "tdm": 11.465130805969238,
         "2v2": 22.892847061157227
       },
       "gamesPlayed": {
-        "ctf": 22,
+        "ctf": 23,
         "tdm": 1,
         "2v2": 13
       }
@@ -17562,12 +17658,12 @@
       "slug": "knz",
       "hasProfile": true,
       "ratings": {
-        "ctf": 26.39603614807129,
+        "ctf": 26.465452194213867,
         "tdm": 19.41094207763672,
         "2v2": 24.64003562927246
       },
       "gamesPlayed": {
-        "ctf": 2956,
+        "ctf": 3036,
         "tdm": 18,
         "2v2": 4
       }
@@ -17706,12 +17802,12 @@
       "slug": "konek",
       "hasProfile": true,
       "ratings": {
-        "ctf": 7.77894926071167,
+        "ctf": 7.4609174728393555,
         "tdm": 4.999775409698486,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 768,
+        "ctf": 838,
         "tdm": 45,
         "2v2": null
       }
@@ -18234,12 +18330,12 @@
       "slug": "kung",
       "hasProfile": true,
       "ratings": {
-        "ctf": 16.500268936157227,
+        "ctf": 15.778977394104004,
         "tdm": 22.450349807739258,
         "2v2": 26.638957977294922
       },
       "gamesPlayed": {
-        "ctf": 1612,
+        "ctf": 1653,
         "tdm": 256,
         "2v2": 3
       }
@@ -18346,12 +18442,12 @@
       "slug": "l1nkin",
       "hasProfile": true,
       "ratings": {
-        "ctf": 34.21474838256836,
+        "ctf": 33.703121185302734,
         "tdm": null,
         "2v2": 28.108322143554688
       },
       "gamesPlayed": {
-        "ctf": 135,
+        "ctf": 142,
         "tdm": null,
         "2v2": 1
       }
@@ -18469,6 +18565,22 @@
       }
     },
     {
+      "steamId": "76561198139018619",
+      "name": "Lambaro",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 12.158669471740723,
+        "tdm": 14.58281421661377,
+        "2v2": null
+      },
+      "gamesPlayed": {
+        "ctf": 400,
+        "tdm": 23,
+        "2v2": null
+      }
+    },
+    {
       "steamId": "76561197960394642",
       "name": "LANdersoN el pana que fra0",
       "slug": null,
@@ -18506,12 +18618,12 @@
       "slug": "lanf3ust",
       "hasProfile": true,
       "ratings": {
-        "ctf": 9.633964538574219,
+        "ctf": 8.746650695800781,
         "tdm": 15.133600234985352,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 270,
+        "ctf": 291,
         "tdm": 14,
         "2v2": null
       }
@@ -18970,12 +19082,12 @@
       "slug": "lihensior",
       "hasProfile": true,
       "ratings": {
-        "ctf": 33.917579650878906,
+        "ctf": 33.98557662963867,
         "tdm": 25.858665466308594,
         "2v2": 20.494752883911133
       },
       "gamesPlayed": {
-        "ctf": 1704,
+        "ctf": 1727,
         "tdm": 119,
         "2v2": 8
       }
@@ -19050,12 +19162,12 @@
       "slug": "lithz",
       "hasProfile": true,
       "ratings": {
-        "ctf": 30.512414932250977,
+        "ctf": 29.102989196777344,
         "tdm": 34.62229537963867,
         "2v2": 30.879310607910156
       },
       "gamesPlayed": {
-        "ctf": 408,
+        "ctf": 439,
         "tdm": 46,
         "2v2": 9
       }
@@ -19178,12 +19290,12 @@
       "slug": "loka",
       "hasProfile": true,
       "ratings": {
-        "ctf": 9.208747863769531,
+        "ctf": 8.890660285949707,
         "tdm": 14.09441089630127,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 2622,
+        "ctf": 2645,
         "tdm": 3,
         "2v2": null
       }
@@ -19402,12 +19514,12 @@
       "slug": "lumi",
       "hasProfile": true,
       "ratings": {
-        "ctf": 31.020662307739258,
+        "ctf": 31.881254196166992,
         "tdm": 33.6572151184082,
         "2v2": 31.8214054107666
       },
       "gamesPlayed": {
-        "ctf": 963,
+        "ctf": 1111,
         "tdm": 405,
         "2v2": 31
       }
@@ -20026,12 +20138,12 @@
       "slug": "manty",
       "hasProfile": true,
       "ratings": {
-        "ctf": 21.314191818237305,
+        "ctf": 21.225114822387695,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 2198,
+        "ctf": 2299,
         "tdm": null,
         "2v2": null
       }
@@ -20346,13 +20458,13 @@
       "slug": "matr1x",
       "hasProfile": true,
       "ratings": {
-        "ctf": 18.740564346313477,
-        "tdm": 26.791383743286133,
+        "ctf": 19.59355926513672,
+        "tdm": 26.539392471313477,
         "2v2": 27.54652976989746
       },
       "gamesPlayed": {
-        "ctf": 2639,
-        "tdm": 1013,
+        "ctf": 2730,
+        "tdm": 1014,
         "2v2": 1
       }
     },
@@ -20379,12 +20491,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": null,
-        "tdm": 11.981809616088867,
+        "tdm": 11.424154281616211,
         "2v2": 14.806657791137695
       },
       "gamesPlayed": {
         "ctf": null,
-        "tdm": 23,
+        "tdm": 24,
         "2v2": 9
       }
     },
@@ -20577,22 +20689,6 @@
       "gamesPlayed": {
         "ctf": null,
         "tdm": 1,
-        "2v2": null
-      }
-    },
-    {
-      "steamId": "76561199823502432",
-      "name": "memph1s",
-      "slug": null,
-      "hasProfile": false,
-      "ratings": {
-        "ctf": 5.025811672210693,
-        "tdm": null,
-        "2v2": null
-      },
-      "gamesPlayed": {
-        "ctf": 362,
-        "tdm": null,
         "2v2": null
       }
     },
@@ -21178,12 +21274,12 @@
       "slug": "morda",
       "hasProfile": true,
       "ratings": {
-        "ctf": 12.338662147521973,
+        "ctf": 10.882342338562012,
         "tdm": 10.83851146697998,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 1131,
+        "ctf": 1226,
         "tdm": 40,
         "2v2": null
       }
@@ -21706,12 +21802,12 @@
       "slug": "mutant",
       "hasProfile": true,
       "ratings": {
-        "ctf": 22.559045791625977,
+        "ctf": 22.439186096191406,
         "tdm": 31.107351303100586,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 1364,
+        "ctf": 1439,
         "tdm": 118,
         "2v2": null
       }
@@ -22203,12 +22299,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": 10.390388488769531,
-        "tdm": 21.38022232055664,
+        "tdm": 21.177547454833984,
         "2v2": 18.465330123901367
       },
       "gamesPlayed": {
         "ctf": 15,
-        "tdm": 4627,
+        "tdm": 4628,
         "2v2": 47
       }
     },
@@ -22250,12 +22346,12 @@
       "slug": "needy",
       "hasProfile": true,
       "ratings": {
-        "ctf": 14.958921432495117,
+        "ctf": 15.791918754577637,
         "tdm": 12.287792205810547,
         "2v2": 24.470840454101562
       },
       "gamesPlayed": {
-        "ctf": 640,
+        "ctf": 698,
         "tdm": 19,
         "2v2": 51
       }
@@ -22853,6 +22949,22 @@
       }
     },
     {
+      "steamId": "76561198146349598",
+      "name": "nixon",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 9.603827476501465,
+        "tdm": 4.4822587966918945,
+        "2v2": null
+      },
+      "gamesPlayed": {
+        "ctf": 67,
+        "tdm": 3,
+        "2v2": null
+      }
+    },
+    {
       "steamId": "76561198055276085",
       "name": "NJ",
       "slug": null,
@@ -23322,29 +23434,13 @@
       "slug": "nvc",
       "hasProfile": true,
       "ratings": {
-        "ctf": 21.2185115814209,
+        "ctf": 20.85326385498047,
         "tdm": 24.328203201293945,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 1109,
+        "ctf": 1111,
         "tdm": 19,
-        "2v2": null
-      }
-    },
-    {
-      "steamId": "76561198146349598",
-      "name": "nxn",
-      "slug": null,
-      "hasProfile": false,
-      "ratings": {
-        "ctf": 8.316071510314941,
-        "tdm": 7.339657783508301,
-        "2v2": null
-      },
-      "gamesPlayed": {
-        "ctf": 24,
-        "tdm": 2,
         "2v2": null
       }
     },
@@ -23370,12 +23466,12 @@
       "slug": "nyxgirlpower-thequeen-",
       "hasProfile": true,
       "ratings": {
-        "ctf": 14.769332885742188,
+        "ctf": 14.957425117492676,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 3057,
+        "ctf": 3113,
         "tdm": null,
         "2v2": null
       }
@@ -23434,7 +23530,7 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 4.067351341247559,
+        "ctf": 7,
         "tdm": null,
         "2v2": null
       },
@@ -23685,22 +23781,6 @@
       }
     },
     {
-      "steamId": "76561198256352933",
-      "name": "om3n",
-      "slug": null,
-      "hasProfile": false,
-      "ratings": {
-        "ctf": 28.675676345825195,
-        "tdm": 35.57758712768555,
-        "2v2": 28.982173919677734
-      },
-      "gamesPlayed": {
-        "ctf": 197,
-        "tdm": 1840,
-        "2v2": 39
-      }
-    },
-    {
       "steamId": "76561197971167139",
       "name": "OmegaBOOM",
       "slug": null,
@@ -23738,12 +23818,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 3.139176368713379,
+        "ctf": 2.0514256954193115,
         "tdm": 18.73387336730957,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 195,
+        "ctf": 214,
         "tdm": 1,
         "2v2": null
       }
@@ -23962,12 +24042,12 @@
       "slug": "osnart",
       "hasProfile": true,
       "ratings": {
-        "ctf": 22.652095794677734,
+        "ctf": 22.543540954589844,
         "tdm": 24.81673812866211,
         "2v2": 23.993549346923828
       },
       "gamesPlayed": {
-        "ctf": 2248,
+        "ctf": 2253,
         "tdm": 335,
         "2v2": 51
       }
@@ -24218,13 +24298,13 @@
       "slug": "paine",
       "hasProfile": true,
       "ratings": {
-        "ctf": 15.714958190917969,
-        "tdm": 11.658458709716797,
+        "ctf": 16.689640045166016,
+        "tdm": 13.98944091796875,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 443,
-        "tdm": 7,
+        "ctf": 487,
+        "tdm": 13,
         "2v2": null
       }
     },
@@ -24507,12 +24587,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": 20.892818450927734,
-        "tdm": 37.45524597167969,
+        "tdm": 37.71310043334961,
         "2v2": 39.46566390991211
       },
       "gamesPlayed": {
         "ctf": 4,
-        "tdm": 403,
+        "tdm": 404,
         "2v2": 261
       }
     },
@@ -24602,13 +24682,13 @@
       "slug": "pecka",
       "hasProfile": true,
       "ratings": {
-        "ctf": 19.564369201660156,
-        "tdm": 29.55202293395996,
+        "ctf": 21.68741798400879,
+        "tdm": 29.347248077392578,
         "2v2": 16.080665588378906
       },
       "gamesPlayed": {
-        "ctf": 1065,
-        "tdm": 2594,
+        "ctf": 1174,
+        "tdm": 2599,
         "2v2": 30
       }
     },
@@ -24826,13 +24906,13 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 9.726256370544434,
-        "tdm": 23.493144989013672,
+        "ctf": 9.803532600402832,
+        "tdm": 23.511945724487305,
         "2v2": 20.689252853393555
       },
       "gamesPlayed": {
-        "ctf": 1359,
-        "tdm": 3381,
+        "ctf": 1382,
+        "tdm": 3409,
         "2v2": 693
       }
     },
@@ -24842,12 +24922,12 @@
       "slug": "pettern",
       "hasProfile": true,
       "ratings": {
-        "ctf": 14.278923034667969,
+        "ctf": 14.092631340026855,
         "tdm": 20.951059341430664,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 5794,
+        "ctf": 5856,
         "tdm": 1,
         "2v2": null
       }
@@ -25562,13 +25642,13 @@
       "slug": "prozac",
       "hasProfile": true,
       "ratings": {
-        "ctf": 20.287057876586914,
-        "tdm": 29.070194244384766,
+        "ctf": 18.887638092041016,
+        "tdm": 27.615201950073242,
         "2v2": 23.6519718170166
       },
       "gamesPlayed": {
-        "ctf": 22,
-        "tdm": 326,
+        "ctf": 24,
+        "tdm": 332,
         "2v2": 24
       }
     },
@@ -26074,12 +26154,12 @@
       "slug": "r3cke",
       "hasProfile": true,
       "ratings": {
-        "ctf": 16.671510696411133,
+        "ctf": 16.384225845336914,
         "tdm": 17.25713539123535,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 5811,
+        "ctf": 5982,
         "tdm": 67,
         "2v2": null
       }
@@ -26474,13 +26554,13 @@
       "slug": "randall",
       "hasProfile": true,
       "ratings": {
-        "ctf": 23.14094352722168,
-        "tdm": 32.30796813964844,
+        "ctf": 23.599979400634766,
+        "tdm": 32.47339630126953,
         "2v2": 31.343130111694336
       },
       "gamesPlayed": {
-        "ctf": 2679,
-        "tdm": 1880,
+        "ctf": 2700,
+        "tdm": 1889,
         "2v2": 71
       }
     },
@@ -26490,12 +26570,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 7.099693775177002,
+        "ctf": 4.698246479034424,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 4,
+        "ctf": 5,
         "tdm": null,
         "2v2": null
       }
@@ -26506,12 +26586,12 @@
       "slug": "rasharn",
       "hasProfile": true,
       "ratings": {
-        "ctf": 27.232006072998047,
+        "ctf": 27.332008361816406,
         "tdm": 20.73134994506836,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 3904,
+        "ctf": 3905,
         "tdm": 44,
         "2v2": null
       }
@@ -26650,12 +26730,12 @@
       "slug": "re4",
       "hasProfile": true,
       "ratings": {
-        "ctf": 17.30544090270996,
+        "ctf": 17.227514266967773,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 3530,
+        "ctf": 3541,
         "tdm": null,
         "2v2": null
       }
@@ -27034,12 +27114,12 @@
       "slug": "rindo",
       "hasProfile": true,
       "ratings": {
-        "ctf": 10.387452125549316,
+        "ctf": 9.817534446716309,
         "tdm": 6.899965286254883,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 840,
+        "ctf": 888,
         "tdm": 18,
         "2v2": null
       }
@@ -27098,12 +27178,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": -1.440950870513916,
+        "ctf": -6.7076873779296875,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 3,
+        "ctf": 29,
         "tdm": null,
         "2v2": null
       }
@@ -27594,12 +27674,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": -1.2753145694732666,
+        "ctf": -1.0261170864105225,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 73,
+        "ctf": 76,
         "tdm": null,
         "2v2": null
       }
@@ -27995,12 +28075,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": 9.85237979888916,
-        "tdm": 18.984540939331055,
+        "tdm": 19.205093383789062,
         "2v2": 17.856536865234375
       },
       "gamesPlayed": {
         "ctf": 7,
-        "tdm": 1385,
+        "tdm": 1394,
         "2v2": 158
       }
     },
@@ -29290,12 +29370,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 19.49772834777832,
+        "ctf": 19.47118377685547,
         "tdm": 20.656417846679688,
         "2v2": 30.97295570373535
       },
       "gamesPlayed": {
-        "ctf": 2383,
+        "ctf": 2528,
         "tdm": 371,
         "2v2": 2
       }
@@ -29626,12 +29706,12 @@
       "slug": "sno",
       "hasProfile": true,
       "ratings": {
-        "ctf": 22.97047996520996,
+        "ctf": 22.312923431396484,
         "tdm": 19.292423248291016,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 2694,
+        "ctf": 2719,
         "tdm": 1,
         "2v2": null
       }
@@ -29690,12 +29770,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 2.2168471813201904,
+        "ctf": 0.13686861097812653,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 739,
+        "ctf": 744,
         "tdm": null,
         "2v2": null
       }
@@ -29706,12 +29786,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": -2.70927357673645,
+        "ctf": -0.8807477951049805,
         "tdm": 7.259414196014404,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 180,
+        "ctf": 312,
         "tdm": 45,
         "2v2": null
       }
@@ -29834,12 +29914,12 @@
       "slug": "sophia",
       "hasProfile": true,
       "ratings": {
-        "ctf": 8.961579322814941,
+        "ctf": 8.579401016235352,
         "tdm": 16.724321365356445,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 6927,
+        "ctf": 6975,
         "tdm": 807,
         "2v2": null
       }
@@ -30042,12 +30122,12 @@
       "slug": "spart1e",
       "hasProfile": true,
       "ratings": {
-        "ctf": 40.46791458129883,
+        "ctf": 40.48760986328125,
         "tdm": 35.98180389404297,
         "2v2": 32.2625732421875
       },
       "gamesPlayed": {
-        "ctf": 1816,
+        "ctf": 1893,
         "tdm": 417,
         "2v2": 9
       }
@@ -30235,12 +30315,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": null,
-        "tdm": 25.1986026763916,
+        "tdm": 24.940292358398438,
         "2v2": 26.902925491333008
       },
       "gamesPlayed": {
         "ctf": null,
-        "tdm": 765,
+        "tdm": 766,
         "2v2": 1942
       }
     },
@@ -30395,12 +30475,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": 19.770828247070312,
-        "tdm": 25.41875457763672,
+        "tdm": 25.30358123779297,
         "2v2": 26.329275131225586
       },
       "gamesPlayed": {
         "ctf": 4,
-        "tdm": 1847,
+        "tdm": 1855,
         "2v2": 232
       }
     },
@@ -30603,12 +30683,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": 9.792500495910645,
-        "tdm": 8.73015022277832,
+        "tdm": 8.496541023254395,
         "2v2": 13.358929634094238
       },
       "gamesPlayed": {
         "ctf": 17,
-        "tdm": 2300,
+        "tdm": 2307,
         "2v2": 5
       }
     },
@@ -30778,13 +30858,13 @@
       "slug": "stripy",
       "hasProfile": true,
       "ratings": {
-        "ctf": 25.07447052001953,
-        "tdm": 27.236413955688477,
+        "ctf": 25.239974975585938,
+        "tdm": 26.977794647216797,
         "2v2": 29.0613956451416
       },
       "gamesPlayed": {
-        "ctf": 2927,
-        "tdm": 318,
+        "ctf": 2961,
+        "tdm": 319,
         "2v2": 88
       }
     },
@@ -31658,12 +31738,12 @@
       "slug": "tenbit",
       "hasProfile": true,
       "ratings": {
-        "ctf": 2.764986515045166,
+        "ctf": 3.3192455768585205,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 98,
+        "ctf": 125,
         "tdm": null,
         "2v2": null
       }
@@ -32133,6 +32213,22 @@
       }
     },
     {
+      "steamId": "76561198045354825",
+      "name": "Tim",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 7,
+        "tdm": null,
+        "2v2": null
+      },
+      "gamesPlayed": {
+        "ctf": 0,
+        "tdm": null,
+        "2v2": null
+      }
+    },
+    {
       "steamId": "76561197986340499",
       "name": "Timmy",
       "slug": null,
@@ -32250,12 +32346,12 @@
       "slug": "tk",
       "hasProfile": true,
       "ratings": {
-        "ctf": 17.84856414794922,
+        "ctf": 18.05754852294922,
         "tdm": 22.113611221313477,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 234,
+        "ctf": 237,
         "tdm": 5,
         "2v2": null
       }
@@ -33787,12 +33883,12 @@
       "hasProfile": true,
       "ratings": {
         "ctf": 11.436339378356934,
-        "tdm": 27.3166561126709,
+        "tdm": 26.766948699951172,
         "2v2": 28.821388244628906
       },
       "gamesPlayed": {
         "ctf": 1,
-        "tdm": 2027,
+        "tdm": 2071,
         "2v2": 313
       }
     },
@@ -34634,12 +34730,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 5.003515720367432,
+        "ctf": 5.546308517456055,
         "tdm": null,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 63,
+        "ctf": 91,
         "tdm": null,
         "2v2": null
       }
@@ -34850,22 +34946,6 @@
         "ctf": null,
         "tdm": 2,
         "2v2": null
-      }
-    },
-    {
-      "steamId": "76561198405968967",
-      "name": "wisegenie",
-      "slug": null,
-      "hasProfile": false,
-      "ratings": {
-        "ctf": 15.930192947387695,
-        "tdm": 26.49553680419922,
-        "2v2": 20.356449127197266
-      },
-      "gamesPlayed": {
-        "ctf": 2,
-        "tdm": 14,
-        "2v2": 2
       }
     },
     {
@@ -35834,12 +35914,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 7.877627372741699,
+        "ctf": 7.231117248535156,
         "tdm": 11.02017879486084,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 584,
+        "ctf": 610,
         "tdm": 3,
         "2v2": null
       }
@@ -35866,12 +35946,12 @@
       "slug": null,
       "hasProfile": false,
       "ratings": {
-        "ctf": 17.837390899658203,
+        "ctf": 17.814212799072266,
         "tdm": 18.10679817199707,
         "2v2": null
       },
       "gamesPlayed": {
-        "ctf": 746,
+        "ctf": 836,
         "tdm": 2,
         "2v2": null
       }
@@ -36458,12 +36538,12 @@
       "slug": "zoza",
       "hasProfile": true,
       "ratings": {
-        "ctf": 28.64309310913086,
+        "ctf": 28.82158660888672,
         "tdm": 28.092857360839844,
         "2v2": 24.22974967956543
       },
       "gamesPlayed": {
-        "ctf": 2696,
+        "ctf": 2729,
         "tdm": 1275,
         "2v2": 50
       }
@@ -36523,12 +36603,12 @@
       "hasProfile": false,
       "ratings": {
         "ctf": 18.53911018371582,
-        "tdm": 22.284326553344727,
+        "tdm": 23.558252334594727,
         "2v2": 28.108322143554688
       },
       "gamesPlayed": {
         "ctf": 1,
-        "tdm": 53,
+        "tdm": 61,
         "2v2": 1
       }
     },
@@ -37074,6 +37154,22 @@
         "ctf": null,
         "tdm": null,
         "2v2": 2
+      }
+    },
+    {
+      "steamId": "76561198256352933",
+      "name": "румяный пирожок",
+      "slug": null,
+      "hasProfile": false,
+      "ratings": {
+        "ctf": 28.675676345825195,
+        "tdm": 36.15363693237305,
+        "2v2": 28.982173919677734
+      },
+      "gamesPlayed": {
+        "ctf": 197,
+        "tdm": 1843,
+        "2v2": 39
       }
     },
     {

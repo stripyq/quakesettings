@@ -2,17 +2,17 @@ name: proZaC
 steamId: "76561197993233912"
 country: Unknown
 category: tdm
-hoqCtfRating: 20.287057876586914
-hoqCtfGames: 22
-hoqTdmRating: 29.070194244384766
-hoqTdmGames: 326
+hoqCtfRating: 18.887638092041016
+hoqCtfGames: 24
+hoqTdmRating: 27.615201950073242
+hoqTdmGames: 332
 lastUpdated: 2025-01
 duelRating: 1372
 duelRatingUpdated: "2026-01-31"
-tdmRating: 29.07
-tdmRatingUpdated: "2026-04-29"
-ctfRating: 20.29
-ctfRatingUpdated: "2026-04-29"
+tdmRating: 27.62
+tdmRatingUpdated: "2026-12-23"
+ctfRating: 18.89
+ctfRatingUpdated: "2026-12-23"
 dataSource: player
 dpi: 800
 m_cpi: 800
@@ -40,8 +40,8 @@ enemyModel: Keel
 crosshairColor: Blue
 gpuBrand: NVIDIA
 cpuBrand: AMD
-ctfGames: 22
-tdmGames: 326
+ctfGames: 24
+tdmGames: 332
 qlrace: null
 favorite_map: deepinside
 favorite_gametype: Team Deathmatch

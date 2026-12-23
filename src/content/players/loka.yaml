@@ -4,15 +4,15 @@ aliases:
   - loka
 country: HR
 category: ctf
-hoqCtfRating: 9.208747863769531
-hoqCtfGames: 2622
+hoqCtfRating: 8.890660285949707
+hoqCtfGames: 2645
 hoqTdmRating: 14.09441089630127
 hoqTdmGames: 3
 lastUpdated: "2026-04-23"
 tdmRating: 14.09
 tdmRatingUpdated: "2026-04-29"
-ctfRating: 9.21
-ctfRatingUpdated: "2026-11-28"
+ctfRating: 8.89
+ctfRatingUpdated: "2026-12-23"
 duelRating: 1431
 duelRatingSource: qlstats
 duelGames: 12
@@ -45,7 +45,7 @@ enemyModel: Keel
 crosshairColor: White
 gpuBrand: NVIDIA
 cpuBrand: Intel
-ctfGames: 2622
+ctfGames: 2645
 tdmGames: 3
 qlrace:
   mode: 3

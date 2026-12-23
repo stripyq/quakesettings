@@ -6,8 +6,8 @@ team2026Shortname: CZE
 country: Unknown
 team: Czesnecka
 category: ctf
-hoqCtfRating: 14.958921432495117
-hoqCtfGames: 640
+hoqCtfRating: 15.791918754577637
+hoqCtfGames: 698
 hoqTdmRating: 12.287792205810547
 hoqTdmGames: 19
 lastUpdated: 2025-01
@@ -15,8 +15,8 @@ duelRating: 1356
 duelRatingUpdated: "2026-01-31"
 tdmRating: 12.29
 tdmRatingUpdated: "2026-04-29"
-ctfRating: 14.96
-ctfRatingUpdated: "2026-11-28"
+ctfRating: 15.79
+ctfRatingUpdated: "2026-12-23"
 qllrCtfRating: 23.9
 qllrCtfGames: 19
 
@@ -48,7 +48,7 @@ enemyModel: Keel
 crosshairColor: Yellow
 gpuBrand: AMD
 cpuBrand: AMD
-ctfGames: 640
+ctfGames: 698
 tdmGames: 19
 qlrace: null
 favorite_map: q3wcp9

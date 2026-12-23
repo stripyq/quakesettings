@@ -9,13 +9,13 @@ team2024: wAnnaBees
 team2026: Czesnecka
 team2026Shortname: CZE
 published: false
-ctfRating: 23.85
-ctfRatingUpdated: "2026-11-28"
+ctfRating: 23.64
+ctfRatingUpdated: "2026-12-23"
 qllrCtfRating: 28.56
 qllrCtfGames: 28
 
 
-ctfGames: 4896
+ctfGames: 4920
 tdmRating: 23.56
 tdmGames: 685
 qlrace: null
@@ -26,7 +26,7 @@ favorite_weapon: Rocket Launcher
 accuracy_rl: 37
 accuracy_rg: 46
 accuracy_lg: 30
-hoqCtfRating: 23.852069854736328
-hoqCtfGames: 4896
+hoqCtfRating: 23.644573211669922
+hoqCtfGames: 4920
 hoqTdmRating: 23.557117462158203
 hoqTdmGames: 685

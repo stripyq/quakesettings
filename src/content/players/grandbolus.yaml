@@ -2,15 +2,15 @@ name: Grandbolus
 steamId: "76561198255736445"
 country: NL
 category: ctf
-hoqCtfRating: 19.645170211791992
-hoqCtfGames: 3622
-hoqTdmRating: 20.976457595825195
-hoqTdmGames: 1111
+hoqCtfRating: 19.342308044433594
+hoqCtfGames: 3697
+hoqTdmRating: 20.968244552612305
+hoqTdmGames: 1113
 lastUpdated: 2025-01
-tdmRating: 20.98
-tdmRatingUpdated: "2026-11-28"
-ctfRating: 19.65
-ctfRatingUpdated: "2026-11-28"
+tdmRating: 20.97
+tdmRatingUpdated: "2026-12-23"
+ctfRating: 19.34
+ctfRatingUpdated: "2026-12-23"
 qllrCtfRating: 18.39
 qllrCtfGames: 10
 dataSource: player
@@ -41,8 +41,8 @@ enemyModel: Keel
 crosshairColor: Yellow
 gpuBrand: NVIDIA
 cpuBrand: Intel
-ctfGames: 3622
-tdmGames: 1111
+ctfGames: 3697
+tdmGames: 1113
 qlrace: null
 favorite_map: japanesecastles
 favorite_gametype: Capture the Flag
