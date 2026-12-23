@@ -4,7 +4,7 @@
  *
  * The 88.x HoQ server the archive was scraped from is dead; hoqstats.vercel.app republishes the
  * same matches as static JS (see scripts/lib/hoqstats.cjs). This script is index-driven:
- *   1. fetch /matches/ (seasons), matches.js and the route's complete index (<route>-full.js)
+ *   1. fetch the season page, matches.js and the route's complete index (<route>-full.js)
  *   2. require ROUTE_META[route].full === true and unique matchIds === count, else abort
  *   3. compare every indexed matchId with the local archive and report
  *      indexed / already present / missing / present locally but not indexed
@@ -102,7 +102,7 @@ const archivePath = gt => path.join(ARCHIVE_DIR, `${gt}.jsonl`);
 // ---------- upstream ----------
 
 async function loadUpstream() {
-  const page = (await H.fetchText('/matches/', { refresh: REFRESH, maxAgeMs: INDEX_MAX_AGE_MS })).text;
+  const page = await H.fetchSeasonPage({ refresh: REFRESH, maxAgeMs: INDEX_MAX_AGE_MS });
   const seasons = H.extractAssignment(page, 'HOQ_MATCH_SEASONS');
   const updateLabel = H.extractAssignment(page, 'HOQ_UPDATE_LABEL');
   const updateTs = H.extractAssignment(page, 'HOQ_UPDATE_TS');

@@ -39,18 +39,20 @@ function makeRoot() {
     fs.copyFileSync(path.join(REPO, rel), path.join(root, rel));
   }
   fs.mkdirSync(path.join(root, 'public/data/archive'), { recursive: true });
-  const cache = path.join(root, 'data-archive/hoqstats-cache/matches');
+  const cache = path.join(root, 'data-archive/hoqstats-cache');
   const put = (rel, text) => {
     fs.mkdirSync(path.dirname(path.join(cache, rel)), { recursive: true });
     fs.writeFileSync(path.join(cache, rel), text);
   };
-  put('index.html', '<script>window.HOQ_MATCH_SEASONS=[{"id":"all-time","startTs":0,"endTs":"Infinity"}];' +
+  // As on the live site since December 2026: /matches/ has no season list, /old/matches/ does.
+  put('matches/index.html', '<script>window.hoqConfig={};</script>');
+  put('old/matches/index.html', '<script>window.HOQ_MATCH_SEASONS=[{"id":"all-time","startTs":0,"endTs":"Infinity"}];' +
     'window.HOQ_UPDATE_LABEL="fixture";window.HOQ_UPDATE_TS=1793100000000;</script>');
-  put('matches.js', 'window.HOQ_MATCH_ROUTE_META["all"]={"key":"all","count":2,"full":false,"detailChunkCount":1};');
+  put('matches/matches.js', 'window.HOQ_MATCH_ROUTE_META["all"]={"key":"all","count":2,"full":false,"detailChunkCount":1};');
   const rows = MATCHES.map(m => [m.id, m.ts, 'ctf', m.arena, '20:00', m.red, m.blue, m.winner, 20, CHUNK, m.id]);
-  put('data/ctf-full.js', 'window.HOQ_MATCH_ROUTE_META["ctf"]={"key":"ctf","count":2,"full":true};' +
+  put('matches/data/ctf-full.js', 'window.HOQ_MATCH_ROUTE_META["ctf"]={"key":"ctf","count":2,"full":true};' +
     `window.HOQ_MATCH_INDEX_RAW=${JSON.stringify(rows)};`);
-  put(CHUNK, `window.HOQ_MATCH_DETAIL_CHUNKS[${JSON.stringify(CHUNK)}]=${JSON.stringify(MATCHES.map(detail))};`);
+  put(`matches/${CHUNK}`, `window.HOQ_MATCH_DETAIL_CHUNKS[${JSON.stringify(CHUNK)}]=${JSON.stringify(MATCHES.map(detail))};`);
   return root;
 }
 

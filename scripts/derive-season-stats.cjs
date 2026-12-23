@@ -3,7 +3,7 @@
  * Derive the current HoQ season's per-player stats from the local match archive.
  * Replaces scripts/_legacy/fetch-season-stats.cjs (the 77.90.2.137 season API it called is dead).
  *
- * The season list comes from hoqstats.vercel.app (window.HOQ_MATCH_SEASONS on /matches/);
+ * The season list comes from hoqstats.vercel.app (window.HOQ_MATCH_SEASONS, H.fetchSeasonPage);
  * the default season is the dated one still open (endTs "Infinity", not all-time).
  * Matches are read from public/data/archive/{ctf,tdm}.jsonl (kept current by
  * sync-hoqstats-archive.cjs) and filtered to [startTs, endTs).
@@ -235,7 +235,7 @@ function buildMode(gt, a, name, generatedAt) {
 }
 
 async function main() {
-  const page = (await H.fetchText('/matches/', { refresh: REFRESH, maxAgeMs: 60 * 60 * 1000 })).text;
+  const page = await H.fetchSeasonPage({ refresh: REFRESH, maxAgeMs: 60 * 60 * 1000 });
   const seasons = H.extractAssignment(page, 'HOQ_MATCH_SEASONS');
   let season;
   if (seasonArg) {
