@@ -13,7 +13,7 @@ ctfRatingUpdated: "2026-12-23"
 qllrCtfRating: 23.1
 qllrCtfGames: 25
 tdmRatingUpdated: "2026-12-23"
-lastUpdated: "2026-11"
+lastUpdated: "2026-12-23"
 dataSource: player
 duelRating: 1041
 ctfGames: 1174
@@ -40,11 +40,12 @@ right: f
 jump: space
 crouch: alt
 attack: mouse1
+zoom: mouse2
 mouse: logitech-g-pro-x-superlight-ii
 mousepad: lethal-gaming-gear-saturn-pro
 mousepadBase: Soft
 mousepadSize: XL
-keyboard: aula-win68-he-max
+keyboard: logitech-g-pro-x-tkl-rapid
 monitor: lg-27gx790a-b
 headset: logitech-g335
 skates: Stock
