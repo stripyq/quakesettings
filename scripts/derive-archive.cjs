@@ -19,6 +19,7 @@
 const fs = require('fs');
 const path = require('path');
 const readline = require('readline');
+const { normalizeMapKey } = require('./lib/hoqstats.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const SUPPORTED_GT = new Set(['ctf', 'tdm', 'tdm2v2', 'ft', 'ca', 'ad']);
@@ -141,7 +142,7 @@ async function deriveOne(gt) {
     totalMatches++;
 
     // map stats
-    const map = getMap(m.map || 'unknown');
+    const map = getMap(normalizeMapKey(m.map) || 'unknown');
     map.games++;
     if (Number.isFinite(m.duration_sec)) map.dur_sum += m.duration_sec;
     if (m.scores) map.total_score_sum += (m.scores.blue || 0) + (m.scores.red || 0);
@@ -223,7 +224,7 @@ async function deriveOne(gt) {
         } else if (A.team && B.team) {
           rec.as_opp++;
           // per-map opponent record (lazy init)
-          const mapName = m.map || 'unknown';
+          const mapName = normalizeMapKey(m.map) || 'unknown';
           if (!rec.maps) rec.maps = {};
           let mm = rec.maps[mapName];
           if (!mm) {

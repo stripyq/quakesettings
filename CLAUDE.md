@@ -59,7 +59,7 @@ from `main` (site https://stripyq.github.io/quakesettings, base `/quakesettings`
 - `published: false` means ratings-only; such players must not be linked from any page.
 - Rating 0 or negative is a valid TrueSkill value; use `== null` checks, never `||` or truthiness.
 - Hardware fields must match a filename in the corresponding `src/content/<type>/` directory.
-- Map keys: lowercase, no spaces, no `ctf_`/`tdm_` prefix (`normalizeMapKey` in `scripts/lib/hoqstats.cjs`; the compare
+- Map keys: lowercase, no spaces, no `ctf_`/`tdm_` prefix, no `xmas` suffix (`normalizeMapKey` in `scripts/lib/hoqstats.cjs`; the compare
   and player pages inline the same rule).
 
 ## Privacy

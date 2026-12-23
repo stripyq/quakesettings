@@ -130,7 +130,7 @@ async function readSeason(gt, startSec, endSec, aggs, archiveDir = ARCHIVE_DIR) 
       }
       for (const [k, v] of Object.entries(p.medals || {})) if (v) a.medals[k] = (a.medals[k] || 0) + v;
 
-      const mapName = m.map || 'unknown';
+      const mapName = H.normalizeMapKey(m.map) || 'unknown';
       let mp = a.maps.get(mapName);
       if (!mp) { mp = { matches: 0, wins: 0, losses: 0, kills: null, deaths: null, dmg: null, minutes: 0 }; a.maps.set(mapName, mp); }
       mp.matches++;

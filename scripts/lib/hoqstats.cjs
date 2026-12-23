@@ -15,7 +15,8 @@
  *   parseIndexRow(row)              positional match-index row -> object
  *   normalizeDetail(detail)         vercel detail record -> public/data/archive/<gt>.jsonl record
  *                                   (players carry the optional per-map rating `mr`)
- *   normalizeMapKey(name)           canonical map key: lowercase, no spaces, no ctf_/tdm_ prefix
+ *   normalizeMapKey(name)           canonical map key: lowercase, no spaces, no ctf_/tdm_ prefix,
+ *                                   no xmas suffix
  *   weaponHitsShots(w)              archive weapon record -> { hits, shots } for accuracy sums
  *   seasonWindowSec(season)         [startSec, endSec) for a HOQ_MATCH_SEASONS entry
  *
@@ -208,12 +209,16 @@ const NO_SCORE = -999;
 /**
  * Canonical map key, used for archive records and every per-map file derived from them:
  * lowercase, whitespace removed, one leading ctf_/tdm_ dropped ("Spider Crossings" and
- * "ctf_spidercrossings" both become "spidercrossings"). src/pages/compare/index.astro inlines
- * the same function for its client-side merge; keep the two in step.
+ * "ctf_spidercrossings" both become "spidercrossings"), and a trailing xmas dropped: the
+ * Christmas version is the same map ("q3wcp9xmas" -> "q3wcp9"), as in upstream's per-map game
+ * counts. Archive lines written before that rule still carry the xmas name, so scripts that group
+ * by map pass m.map through here. src/pages/compare/index.astro and src/pages/players/[id].astro
+ * inline the same rule; keep them in step.
  */
 function normalizeMapKey(name) {
   if (name == null) return null;
-  return String(name).toLowerCase().replace(/\s+/g, '').replace(/^(ctf|tdm)_/, '') || null;
+  return String(name).toLowerCase().replace(/\s+/g, '').replace(/^(ctf|tdm)_/, '')
+    .replace(/(.)[-_]?xmas$/, '$1') || null;
 }
 
 // The archive stores counters the HoQ scoreboard left blank (zero) as null.

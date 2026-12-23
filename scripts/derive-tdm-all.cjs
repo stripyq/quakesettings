@@ -16,6 +16,7 @@
 const fs = require('fs');
 const path = require('path');
 const readline = require('readline');
+const { normalizeMapKey } = require('./lib/hoqstats.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const ARCHIVE = path.join(ROOT, 'public/data/archive/tdm.jsonl');
@@ -140,7 +141,7 @@ async function main() {
     totalMatches++;
 
     // ---- map stats ----
-    const map = getMap(m.map || 'unknown');
+    const map = getMap(normalizeMapKey(m.map) || 'unknown');
     map.games++;
     if (Number.isFinite(m.duration_sec)) map.dur_sum += m.duration_sec;
     if (m.scores) {

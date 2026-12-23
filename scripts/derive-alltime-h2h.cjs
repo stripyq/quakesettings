@@ -93,7 +93,7 @@ async function derive(registry) {
           continue;
         }
         r.as_opp++;
-        const mapName = m.map || 'unknown';
+        const mapName = H.normalizeMapKey(m.map) || 'unknown';
         if (!r.maps) r.maps = {};
         const mm = r.maps[mapName] || (r.maps[mapName] = { a_wins: 0, b_wins: 0, opp: 0 });
         mm.opp++;
